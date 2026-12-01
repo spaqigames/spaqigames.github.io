@@ -82,7 +82,7 @@ const GAMES = [
    title:"Scorebloom – Music Notation and Sheet Music Editor for Android",
    genre:["Music","Sheet music","Notation"],
    meta:"Write sheet music by touch on Android: 52 instruments, band and orchestra templates, dynamics, lyrics, real-instrument playback, printed parts, and MusicXML, MIDI, PDF and WAV export. One price, no ads."},
-  {id:"sketchbloom", name:"Sketchbloom", pkg:"sketchbloom", status:"soon", app:true, category:"DesignApplication", price:"2.49",
+  {id:"sketchbloom", name:"Sketchbloom", pkg:"sketchbloom", yt:"o82c7_bNX-I", status:"soon", app:true, category:"DesignApplication", price:"2.49",
    links:[["guide.html","User guide"],["terms.html","Terms of use"]],
    title:"Sketchbloom – Drawing and Painting App for Android Tablets",
    genre:["Art & Design","Drawing","Painting"],
