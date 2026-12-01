@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scorebloom User Guide</title>
+<meta name="description" content="How to use Scorebloom, the touch-first sheet-music editor for Android: writing notes, dynamics, instruments, playback, printing parts and MusicXML.">
+<style>
+  :root { --bg: #ffffff; --text: #1d1f27; --muted: #5b6070; --accent: #3f5fe0; --rule: #e3e6ef; --card: #f5f6fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14161d; --text: #e8eaf2; --muted: #a3a8b8; --accent: #8fa6ff; --rule: #2a2e3a; --card: #1c1f28; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; }
+  h2 { margin-top: 2.4em; padding-top: .6em; border-top: 1px solid var(--rule); }
+  h3 { margin-top: 1.6em; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); }
+  code { background: var(--card); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+  .toc { background: var(--card); border-radius: 12px; padding: 14px 20px; margin: 20px 0; }
+  .toc ol { margin: 6px 0 0; padding-left: 22px; }
+  .tw { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: .95em; }
+  th, td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--rule); }
+  th { background: var(--card); }
+  footer { margin-top: 48px; color: var(--muted); font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Scorebloom User Guide</h1>
+<p class="muted">Version 1.0.0 (build 7) · Updated November 30, 2026</p>
+<nav class="toc"><strong>Contents</strong><ol><li><a href="#welcome-to-scorebloom">Welcome to Scorebloom</a></li><li><a href="#the-score-screen">The score screen</a></li><li><a href="#writing-notes">Writing notes</a></li><li><a href="#markings-dynamics-articulations-text-and-tempo">Markings: dynamics, articulations, text and tempo</a></li><li><a href="#instruments-parts-and-transposition">Instruments, parts and transposition</a></li><li><a href="#playback-mixing-and-audio-files">Playback, mixing and audio files</a></li><li><a href="#files-printing-and-sharing">Files, printing and sharing</a></li><li><a href="#settings-tips-and-troubleshooting">Settings, tips and troubleshooting</a></li></ol></nav>
+<h2 id="welcome-to-scorebloom">Welcome to Scorebloom</h2>
+<p>Scorebloom is a sheet-music editor for Android, built for fingers on a touchscreen. You write notes by tapping the staff, hear them played back with real instrument samples, and share your music as MusicXML, MIDI, PDF or an audio file. It opens scores from MuseScore, Finale, Sibelius and Dorico. This guide covers version 1.0.0 (build 7).</p>
+<h3 id="installing">Installing</h3>
+<p>Get Scorebloom from the Google Play Store on your Android phone, tablet or Chromebook. Updates come through Play, and your scores are kept.</p>
+<h3 id="the-library">The library</h3>
+<p>Scorebloom opens on the library. It has:</p>
+<ul><li><strong>＋ New score</strong> and <strong>Open file…</strong> (for MusicXML files).</li><li><strong>My scores</strong>: everything you've written. Tap a score to open it, or tap its menu for <strong>Open</strong>, <strong>Make a copy</strong>, <strong>Share as MusicXML</strong> and <strong>Delete</strong>.</li><li><strong>Examples</strong>: Ode to Joy, Minuet in G and Amazing Grace, to explore or play with.</li><li><strong>⚙</strong> Settings.</li></ul>
+<h3 id="your-first-score">Your first score</h3>
+<ol><li>Tap <strong>＋ New score</strong>.</li><li>Type a <strong>Title</strong>, and optionally a <strong>Composer</strong> and a starting <strong>Tempo</strong> (quarter notes per minute).</li><li>Under <strong>Start from</strong>, pick a template, or leave it on "Choose instruments yourself" and tap <strong>＋ Add instrument</strong>. Use ↑ to reorder and ✕ to remove.</li><li>Choose the <strong>Key</strong>, <strong>Time</strong> signature, an optional <strong>Pickup</strong> (upbeat) and how many <strong>Measures</strong> to start with (16 by default; you can add more later).</li><li>Tap <strong>Create</strong>. The score opens ready for writing notes.</li></ol>
+<h3 id="templates">Templates</h3>
+<div class="tw"><table><thead><tr><th>Template</th><th>Instruments</th></tr></thead><tbody><tr><td>Solo piano</td><td>Piano</td></tr><tr><td>Voice and piano</td><td>Voice, Piano</td></tr><tr><td>SATB choir</td><td>Soprano, Alto, Tenor, Bass</td></tr><tr><td>Choir and piano</td><td>SATB plus Piano</td></tr><tr><td>String quartet</td><td>2 Violins, Viola, Cello</td></tr><tr><td>Brass quintet</td><td>2 Trumpets, Horn, Trombone, Tuba</td></tr><tr><td>Woodwind quintet</td><td>Flute, Oboe, Clarinet, Horn, Bassoon</td></tr><tr><td>Jazz / rock band</td><td>Alto sax, Trumpet, Guitar, Piano, Bass guitar, Drum set</td></tr><tr><td>Bluegrass</td><td>Mandolin, Guitar, Violin, Double bass</td></tr><tr><td>Orchestra</td><td>15 staves: woodwinds, brass, timpani, strings</td></tr><tr><td>Concert band</td><td>21 staves: woodwinds, saxes, brass, percussion</td></tr><tr><td>Marching band</td><td>19 staves including tenors, marching bass drums and mallets</td></tr></tbody></table></div>
+<h2 id="the-score-screen">The score screen</h2>
+<p>The score fills the middle of the screen, with a title bar on top and two rows of tool buttons along the bottom. The music reflows to fit your screen width, so systems break differently on a phone and a tablet.</p>
+<h3 id="top-bar">Top bar</h3>
+<p><strong>‹</strong> back to the library, the score's title, <strong>↶ Undo</strong>, <strong>↷ Redo</strong>, <strong>▶ Play</strong> and <strong>⋮ Menu</strong>.</p>
+<h3 id="two-modes-writing-and-selecting">Two modes: writing and selecting</h3>
+<p>The <strong>✎</strong> button (bottom left) switches between them.</p>
+<ul><li><strong>Writing mode</strong> (✎ lit): tapping the staff puts notes in. A cursor shows where the next note goes.</li><li><strong>Selecting mode</strong> (✎ off): tapping picks things so you can change them.</li></ul>
+<h3 id="bottom-tool-rows">Bottom tool rows</h3>
+<div class="tw"><table><thead><tr><th>Row</th><th>Buttons</th></tr></thead><tbody><tr><td>First</td><td>✎ mode, note lengths (whole, half, quarter, eighth, 16th, 32nd), dot, rest</td></tr><tr><td>Second</td><td>♭ flat, ♮ natural, ♯ sharp, tie, <strong>3</strong> triplet, <strong>V1/V2</strong> voice, ⌨ piano keyboard, <strong>mf</strong> dynamics, <strong>⊞</strong> palette, ⌫ delete</td></tr><tr><td>Selection (shows when a note is selected)</td><td>▲ ▼ up/down a semitone, ◀ ▶ previous/next note, Copy, Paste, Lyr (lyrics), C7 (chord symbol), ⋯ more</td></tr></tbody></table></div>
+<p>The <strong>⋯</strong> button holds <strong>Up an octave</strong>, <strong>Down an octave</strong>, <strong>Flip stem</strong>, <strong>Respell</strong> (G♭ ↔ F♯), <strong>Staff text</strong>, <strong>Cut</strong> and <strong>Deselect</strong>.</p>
+<h3 id="selecting-things">Selecting things</h3>
+<ul><li><strong>A note</strong>: tap it. Drag it up or down to change its pitch, or use ▲ ▼.</li><li><strong>From one note to another</strong>: select the first note, then long-press the second. Use this for slurs and hairpins.</li><li><strong>A measure</strong>: tap an empty part of a staff.</li><li><strong>Several measures</strong>: long-press and drag across them.</li></ul>
+<h3 id="the-palette">The palette (⊞)</h3>
+<p>The palette is a sheet of tabs with everything that isn't a plain note: <strong>Marks</strong>, <strong>Dynamics</strong>, <strong>Lines</strong>, <strong>Clefs</strong>, <strong>Keys</strong>, <strong>Time</strong>, <strong>Bars</strong>, <strong>Text</strong>, <strong>Tempo</strong> and <strong>Measures</strong>. A note at the bottom of each tab says what it applies to: the selected note, or the selected measure. The following sections cover each tab.</p>
+<h3 id="moving-around">Moving around</h3>
+<ul><li><strong>Scroll</strong> with one finger to move through the score.</li><li><strong>Pinch</strong> with two fingers to zoom. Scorebloom remembers the size, or set it in Settings › Staff size.</li><li>Android's <strong>Back</strong> button closes the open panel, then leaves writing mode, then clears the selection, then goes back to the library.</li></ul>
+<h2 id="writing-notes">Writing notes</h2>
+<p>In writing mode, pick a length, then tap the staff where the note goes. Scorebloom fills each measure in order and moves the cursor on, carrying notes over the barline with ties when they don't fit.</p>
+<h3 id="tapping-in-notes">Tapping in notes</h3>
+<ol><li>Tap <strong>✎</strong> to start writing.</li><li>Tap a length: whole, half, quarter, eighth, 16th or 32nd.</li><li>Tap the staff at the line or space you want. The note goes in at the cursor.</li><li><strong>To pick the pitch precisely</strong>, keep your finger down for a moment, then slide up or down. A big label above your finger shows the note name (like F♯4). Let go to place it.</li></ol>
+<p>The length you choose stays selected until you change it. Writing over existing music replaces it, as in MuseScore.</p>
+<h3 id="rests-dots-triplets-and-ties">Rests, dots, triplets and ties</h3>
+<ul><li><strong>Rest</strong> (𝄽): writes a rest of the current length.</li><li><strong>Dot</strong>: makes the next note dotted (half as long again).</li><li><strong>3</strong>: starts a triplet: three notes of the chosen length in the time of two.</li><li><strong>Tie</strong>: adds a tied copy of the last note.</li></ul>
+<h3 id="sharps-flats-and-naturals">Sharps, flats and naturals</h3>
+<p>Tap <strong>♯</strong>, <strong>♭</strong> or <strong>♮</strong> right after writing a note, or with a note selected. Notes follow the key signature automatically, and accidentals carry through the measure as in printed music.</p>
+<h3 id="chords">Chords</h3>
+<ul><li><strong>Tap again</strong>: after writing a note, tap above or below it in the same spot. The new note joins it as a chord.</li><li><strong>Piano keyboard</strong> (⌨): opens a two-octave keyboard. Tap keys to enter notes; press several keys at once to write a chord. Use <strong>◀ 8va</strong> and <strong>8va ▶</strong> to move up or down an octave.</li></ul>
+<h3 id="two-voices-on-one-staff">Two voices on one staff</h3>
+<p>Tap <strong>V1</strong> to switch to <strong>V2</strong>. Voice 2 writes a second line of music on the same staff with stems down, useful for piano or a choir part shared by two singers. <strong>⊞ › Measures › Clear voice 2</strong> removes it from selected measures.</p>
+<h3 id="fixing-mistakes">Fixing mistakes</h3>
+<ul><li><strong>Undo</strong> and <strong>Redo</strong> in the top bar.</li><li><strong>⌫ Delete</strong> in writing mode takes back the last note you wrote (it becomes a rest and the cursor steps back). In selecting mode it turns the selected note into a rest, removes one note from a chord, or empties the selected measures.</li><li>Select a note and drag it, or use <strong>▲ ▼</strong>, to change its pitch.</li><li>To change a note's length, select it and tap a new length.</li><li><strong>⋯ › Respell</strong> changes G♭ to F♯ and so on without changing the sound.</li></ul>
+<h3 id="copy-and-paste">Copy and paste</h3>
+<p>Select notes or measures, tap <strong>Copy</strong>, select where they should go, and tap <strong>Paste</strong>.</p>
+<h3 id="adding-and-removing-measures">Adding and removing measures</h3>
+<p><strong>⊞ › Measures</strong> has <strong>Insert before</strong>, <strong>Insert after</strong>, <strong>Add at end</strong> (+1, +4 or +8) and <strong>Delete</strong>. Deleting measures removes them from every staff.</p>
+<h3 id="hearing-what-you-write">Hearing what you write</h3>
+<p>With <strong>Settings › Play notes as you write them</strong> on, each note sounds as you place it. Settings also has <strong>Vibrate on each step</strong> for a little buzz when a press-and-slide locks onto a pitch.</p>
+<h3 id="keyboard-shortcuts">Keyboard shortcuts</h3>
+<p>For Chromebooks or tablets with a keyboard:</p>
+<div class="tw"><table><thead><tr><th>Key</th><th>Does</th></tr></thead><tbody><tr><td>N</td><td>Switch writing / selecting</td></tr><tr><td>A–G</td><td>Enter that note (nearest octave). Shift adds it to a chord</td></tr><tr><td>1–7</td><td>Length: 32nd, 16th, eighth, quarter, half, whole, double whole</td></tr><tr><td>.</td><td>Dot</td></tr><tr><td>0</td><td>Rest</td></tr><tr><td>+</td><td>Tie</td></tr><tr><td>↑ ↓</td><td>Up or down a semitone (with Ctrl: an octave)</td></tr><tr><td>← →</td><td>Previous or next note</td></tr><tr><td>Space</td><td>Play or stop</td></tr><tr><td>Ctrl+Z, Ctrl+Y</td><td>Undo, redo</td></tr><tr><td>Ctrl+C, Ctrl+V</td><td>Copy, paste</td></tr><tr><td>Delete</td><td>Delete</td></tr><tr><td>Esc</td><td>Leave writing mode, or clear the selection</td></tr></tbody></table></div>
+<h2 id="markings-dynamics-articulations-text-and-tempo">Markings: dynamics, articulations, text and tempo</h2>
+<p>Markings attach to a selected note, or to a selected measure for things like tempo and repeats. Playback follows almost all of them.</p>
+<h3 id="dynamics-how-loud">Dynamics (how loud)</h3>
+<p>Tap <strong>mf</strong> in the tool row, or open <strong>⊞ › Dynamics</strong>, with a note selected. In writing mode with nothing selected, the dynamic goes where the next note will be.</p>
+<div class="tw"><table><thead><tr><th>Mark</th><th>Means</th></tr></thead><tbody><tr><td>ppp</td><td>softest</td></tr><tr><td>pp</td><td>very soft</td></tr><tr><td>p</td><td>soft</td></tr><tr><td>mp</td><td>medium soft</td></tr><tr><td>mf</td><td>medium loud</td></tr><tr><td>f</td><td>loud</td></tr><tr><td>ff</td><td>very loud</td></tr><tr><td>fff</td><td>loudest</td></tr><tr><td>sfz, sf</td><td>sudden accent</td></tr><tr><td>fp</td><td>loud then soft</td></tr><tr><td>rfz</td><td>stronger</td></tr></tbody></table></div>
+<p>A dynamic stays in force for every note after it until the next one. With no dynamic, music plays at mf. The Dynamics tab highlights the mark in force at the selected note, and <strong>✕ Remove</strong> takes one off.</p>
+<h3 id="crescendo-and-diminuendo-hairpins">Crescendo and diminuendo (hairpins)</h3>
+<ol><li>Select the note where the change starts.</li><li>Long-press the note where it ends.</li><li>Open <strong>⊞ › Dynamics</strong> (or Lines) and tap <strong>Crescendo</strong> or <strong>Diminuendo</strong>.</li></ol>
+<p>With only one note selected, the hairpin runs a few notes to the right within the measure. Playback gets gradually louder or softer up to the next dynamic. Hairpins stop short of any dynamic in their way and shrink to fit short spans. The words <strong>cresc.</strong>, <strong>dim.</strong> and <strong>poco a poco cresc.</strong> are on the same tab.</p>
+<h3 id="marks-articulations-and-ornaments">Marks (articulations and ornaments)</h3>
+<p><strong>⊞ › Marks</strong>: Staccato, Accent, Tenuto, Marcato, Staccatissimo, Fermata, Trill, Mordent and Turn. Tap one to add it to the selected notes; tap it again to remove it.</p>
+<h3 id="lines">Lines</h3>
+<p><strong>⊞ › Lines</strong>: <strong>Slur</strong>, <strong>Crescendo</strong>, <strong>Diminuendo</strong>, <strong>Pedal</strong> and <strong>8va line</strong>, chosen with the same two-note selection as hairpins. With one note selected, a slur goes to the next note. This tab also has <strong>Remove lines</strong>, <strong>Stem up / down / auto</strong>, and <strong>Break beam</strong>, <strong>Join beam</strong> and <strong>Beam auto</strong> for regrouping eighth notes.</p>
+<h3 id="text-on-the-staff">Text on the staff</h3>
+<p><strong>⊞ › Text</strong> holds ready-made words with a plain-English hint under each:</p>
+<ul><li><strong>Strings</strong>: arco, pizz., trem., col legno, sul pont., sul tasto, div. and more.</li><li><strong>Mutes</strong>: con sord., senza sord., muted, open, stopped.</li><li><strong>Who plays</strong>: solo, tutti, soli, a 2.</li><li><strong>Style</strong>: dolce, espressivo, cantabile, legato, leggiero, marcato, staccato, sim., l.v.</li><li><strong>Louder / softer</strong>: cresc., dim., decresc., poco a poco cresc., sempre, subito.</li></ul>
+<p><strong>Type your own</strong> adds any words. Playback follows pizz., arco, trem. and mutes: string parts switch to plucked or tremolo sounds, and a muted trumpet changes sound.</p>
+<h3 id="lyrics-and-chord-symbols">Lyrics and chord symbols</h3>
+<ul><li><strong>Lyrics</strong>: select the first note, then <strong>Lyr</strong> (or ⊞ › Text › Lyrics). Type a syllable; <strong>Space</strong> or <strong>▶</strong> moves to the next note, and <strong>-</strong> splits a word across notes. Tap <strong>✓</strong> when done.</li><li><strong>Chord symbols</strong>: select a note, then <strong>C7</strong> and type the chord (like Am7 or F#dim). Chord symbols move with Transpose.</li></ul>
+<h3 id="tempo">Tempo</h3>
+<p>Select a measure, then open <strong>⊞ › Tempo</strong>.</p>
+<ul><li><strong>Tempo names</strong> fill in a usual speed: Grave 40, Largo 50, Lento 56, Adagio 70, Andante 88, Moderato 108, Allegretto 116, Allegro 132, Vivace 160, Presto 180, Prestissimo 200.</li><li><strong>Set speed…</strong> chooses the words, the beat (quarter, half, dotted quarter and so on) and beats per minute. 60 means one beat a second. In 6/8 the beat is a dotted quarter; in 2/2 it's a half note.</li><li><strong>Changing speed</strong>: rit., rall., poco rit., molto rit. and accel. change speed gradually until the next tempo or <strong>a tempo</strong>. Also meno mosso, più mosso, Tempo I and rubato.</li></ul>
+<h3 id="clefs-keys-and-time-signatures">Clefs, keys and time signatures</h3>
+<p>Select a measure, then use the <strong>Clefs</strong> (Treble, Bass, Alto, Tenor, Treble 8vb, Bass 8vb), <strong>Keys</strong> (all 15 major/minor keys) or <strong>Time</strong> tabs. The change starts at that measure. <strong>Time › Other</strong> accepts anything like 7/8 or 5/16, and existing notes are rebarred to fit.</p>
+<h3 id="bars-repeats-and-endings">Bars, repeats and endings</h3>
+<p><strong>⊞ › Bars</strong>, with measures selected: Start repeat, End repeat, Double bar, Final bar, Normal bar, 1st and 2nd endings, D.C. al Fine, D.S. al Coda, Fine, To Coda, Segno, Coda, Line break and Rehearsal mark (A, B, Verse…). Playback follows repeats, endings and jumps.</p>
+<h2 id="instruments-parts-and-transposition">Instruments, parts and transposition</h2>
+<p>Scorebloom has 52 instruments, and each plays back with its own sampled sound. Drums are synthesized.</p>
+<h3 id="the-instruments">The instruments</h3>
+<div class="tw"><table><thead><tr><th>Group</th><th>Instruments</th></tr></thead><tbody><tr><td>Keyboards</td><td>Piano, Organ, Harpsichord, Celesta</td></tr><tr><td>Voices</td><td>Voice, Soprano, Alto, Tenor, Bass</td></tr><tr><td>Strings</td><td>Violin, Viola, Cello, Double bass, Strings, Harp</td></tr><tr><td>Woodwinds</td><td>Piccolo, Flute, Oboe, English horn, Clarinet, Bass clarinet, Bassoon, Contrabassoon</td></tr><tr><td>Saxophones</td><td>Soprano, Alto, Tenor, Baritone</td></tr><tr><td>Brass</td><td>Trumpet, Cornet, Flugelhorn, Horn, Mellophone, Trombone, Euphonium, Tuba, Sousaphone</td></tr><tr><td>Pitched percussion</td><td>Timpani, Glockenspiel, Bells, Xylophone, Marimba, Vibraphone, Chimes</td></tr><tr><td>Drums</td><td>Snare, Tenors, Bass drum, Marching bass drums, Cymbals, Drum set</td></tr><tr><td>Guitars</td><td>Guitar, Mandolin, Bass guitar</td></tr></tbody></table></div>
+<h3 id="adding-removing-and-reordering">Adding, removing and reordering</h3>
+<p><strong>⋮ › Instruments</strong> lists every part. Rename a part by typing in its name box, use <strong>↑</strong> to move it up, <strong>✕</strong> to remove it (and everything written for it), and <strong>＋ Add instrument</strong> to add one.</p>
+<h3 id="drums">Drums</h3>
+<p>On drum staves, each line or space is a different drum or cymbal, and cymbals use x-shaped noteheads. Tap where the drum sits on the staff, just like a pitched note.</p>
+<h3 id="written-pitch-and-concert-pitch">Written pitch and concert pitch</h3>
+<p>Some instruments read different notes from the ones they sound: clarinets, saxophones, trumpets, horns and mellophones ("transposing instruments"). Piccolo, guitar and double bass read an octave away.</p>
+<ul><li><strong>Normally</strong>, each staff shows the notes that player reads, as on a printed part.</li><li><strong>⋮ › Concert pitch</strong> shows how everything actually sounds, so all parts can be compared in the same key. Octave instruments keep their usual octave.</li><li>Tap it again to switch back. The music itself doesn't change, only how it's shown.</li></ul>
+<h3 id="transpose">Transpose</h3>
+<p><strong>⋮ › Transpose…</strong> moves music up or down by a semitone, whole tone, minor or major 3rd, 4th, 5th or octave.</p>
+<ul><li>With <strong>measures selected</strong>, only those measures move.</li><li>With <strong>nothing selected</strong>, the whole score moves, key signature and chord symbols included. Drum parts are left alone.</li></ul>
+<h3 id="printing-parts">Printing parts</h3>
+<p><strong>⋮ › Parts</strong> prints one player's music on its own, in the notes they read, with runs of empty measures joined into multi-measure rests. Tap <strong>Print</strong> beside a part, or <strong>Print all parts</strong> for every part in one go. Printing can also save to PDF (see Files, printing and sharing).</p>
+<h2 id="playback-mixing-and-audio-files">Playback, mixing and audio files</h2>
+<p>Tap <strong>▶</strong> to hear your score. A line follows the music and the page scrolls along with it. Tap <strong>■</strong> to stop.</p>
+<h3 id="where-playback-starts">Where playback starts</h3>
+<ul><li>With <strong>measures selected</strong>: plays just those measures.</li><li>In <strong>writing mode</strong>: from the measure with the cursor.</li><li>With a <strong>note selected</strong>: from that note's measure.</li><li>Otherwise: from the beginning.</li></ul>
+<p>Playback follows repeats, 1st and 2nd endings, D.C. and D.S. jumps, dynamics, hairpins, tempo changes, rit. and accel., articulations, and string and mute instructions.</p>
+<h3 id="the-play-bar">The play bar</h3>
+<p>While playing, a bar appears under the title:</p>
+<ul><li><strong>Click</strong>: a metronome click on each beat.</li><li><strong>Count-in</strong>: a measure's worth of clicks before the music starts.</li><li><strong>Loop</strong>: repeats the selection (or the whole score) until you stop it. Handy for practising a passage.</li><li><strong>Speed</strong>: 40% to 160% of the written tempo, without changing the score.</li></ul>
+<p>The first play can take a moment while sounds load ("Loading sounds…").</p>
+<h3 id="mixer">Mixer</h3>
+<p><strong>⋮ › Mixer</strong> has a volume slider and a <strong>mute</strong> box for each part.</p>
+<ul><li><strong>Concert hall reverb</strong> (on by default) adds the sound of a room around the music.</li><li>Parts are spread left to right as they would sit on a concert stage, so headphones give a real stereo picture.</li><li>Violin, viola, cello and double bass parts have a <strong>section</strong> box. Ticked, the part sounds like a whole string section instead of one player.</li></ul>
+<h3 id="export-audio-wav">Export audio (WAV)</h3>
+<p><strong>⋮ › Export audio</strong> records the whole score into a WAV file you can play anywhere, send to someone, or put into a video.</p>
+<ol><li>The dialog shows the length and roughly how big the file will be (about 10 MB a minute).</li><li>Tap <strong>Save to…</strong> and choose where to save it (Downloads, Google Drive and so on).</li><li>A progress bar shows the recording. The screen stays on until it finishes.</li></ol>
+<p>The file is CD-quality stereo (44.1 kHz, 16-bit) with the same sounds as playback, including repeats and reverb. Tap <strong>Cancel</strong> to stop part-way.</p>
+<h3 id="export-midi">Export MIDI</h3>
+<p><strong>⋮ › Export MIDI</strong> makes a .mid file for a keyboard, a DAW like GarageBand or FL Studio, or another notation app. Choose <strong>Save to…</strong> or <strong>Share…</strong>.</p>
+<h2 id="files-printing-and-sharing">Files, printing and sharing</h2>
+<h3 id="saving">Saving</h3>
+<p>There is no Save button. Scorebloom saves every change by itself within a second, and again when you leave a score or switch apps. Scores live inside the app under <strong>My scores</strong>.</p>
+<h3 id="musicxml-working-with-other-apps">MusicXML: working with other apps</h3>
+<p>MusicXML is the standard file format that notation apps use to swap music.</p>
+<ul><li><strong>Export</strong>: <strong>⋮ › Export MusicXML</strong>, then <strong>Save to…</strong> or <strong>Share…</strong>. The file opens in MuseScore, Finale, Sibelius, Dorico, Noteworthy Composer (with its import tool) and most other notation apps. From the library, a score's menu also has <strong>Share as MusicXML</strong>.</li><li><strong>Import</strong>: in the library, tap <strong>Open file…</strong> and pick a <code>.musicxml</code>, <code>.xml</code> or <code>.mxl</code> file. It's added to My scores and opens straight away.</li></ul>
+<p>Transposing parts keep their written notes and transposition both ways. Line breaks from the original file are ignored, because Scorebloom reflows music to fit your screen.</p>
+<h3 id="print-or-save-as-pdf">Print or save as PDF</h3>
+<p><strong>⋮ › Print or save as PDF</strong> lays the full score out on Letter-size pages and opens Android's print screen. Choose a printer, or choose <strong>Save as PDF</strong> to keep a PDF file. For one player's music, use <strong>⋮ › Parts</strong> instead.</p>
+<h3 id="share-as-picture">Share as picture</h3>
+<p><strong>⋮ › Share as picture</strong> makes a sharp PNG of the first page and opens Android's share menu, for a quick text or social post.</p>
+<h3 id="score-details">Score details</h3>
+<p><strong>⋮ › Title, composer, tempo…</strong> edits the title, subtitle, composer, lyricist, tempo text and speed, copyright line and pickup (upbeat). These print at the top of the first page.</p>
+<h3 id="managing-scores">Managing scores</h3>
+<p>In the library, tap a score's menu for <strong>Make a copy</strong> (good before big changes), <strong>Share as MusicXML</strong> or <strong>Delete</strong>. Deleting can't be undone.</p>
+<h3 id="keeping-your-music-safe">Keeping your music safe</h3>
+<p>Scores are stored only on this device. If the app is uninstalled, they're gone. Export anything important as MusicXML and keep it somewhere safe, such as Google Drive.</p>
+<h2 id="settings-tips-and-troubleshooting">Settings, tips and troubleshooting</h2>
+<p>Open Settings from <strong>⚙</strong> in the library or <strong>⋮ › Settings</strong> in a score. The version and build number are shown at the bottom.</p>
+<div class="tw"><table><thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead><tbody><tr><td>Play notes as you write them</td><td>On</td><td>Each note sounds as you place it</td></tr><tr><td>Vibrate on each step</td><td>On</td><td>A small buzz when a press-and-slide locks onto a pitch</td></tr><tr><td>Staff size</td><td>Fits the screen</td><td>How big the music is drawn (pinching changes it too)</td></tr><tr><td>Show tips again</td><td>—</td><td><strong>Reset tips</strong> brings back the one-time hints</td></tr></tbody></table></div>
+<p><strong>⋮ › How to use</strong> has a one-page reminder of the main gestures inside the app.</p>
+<h3 id="handy-tips">Handy tips</h3>
+<ul><li><strong>Start from an example</strong>: open Ode to Joy from Examples and play with it to learn the controls.</li><li><strong>Fast entry</strong>: keep one length selected and tap a whole phrase, then go back and fix rhythms.</li><li><strong>Practise a passage</strong>: select those measures, turn on <strong>Loop</strong> and lower the <strong>Speed</strong>.</li><li><strong>Concert band or orchestra</strong>: write in concert pitch to compare chords across parts, then switch back to print parts.</li><li><strong>Before sharing with a MuseScore user</strong>: Export MusicXML rather than MIDI, so dynamics, lyrics and articulations come through.</li></ul>
+<h3 id="troubleshooting">Troubleshooting</h3>
+<div class="tw"><table><thead><tr><th>Problem</th><th>Try this</th></tr></thead><tbody><tr><td>Tapping the staff selects instead of writing</td><td>Tap <strong>✎</strong> so it's lit (writing mode)</td></tr><tr><td>Notes land on the wrong line</td><td>Hold for a moment and slide; watch the name label above your finger</td></tr><tr><td>"Select a note first"</td><td>Tap a note in selecting mode, then use the palette</td></tr><tr><td>"Select two notes" for a slur or hairpin</td><td>Tap the first note, then long-press the last</td></tr><tr><td>Clarinet or trumpet notes look wrong</td><td>They show the notes the player reads. Turn on <strong>Concert pitch</strong> to see sounding notes</td></tr><tr><td>First playback is silent for a moment</td><td>Sounds are loading. Wait for "Loading sounds…" to finish</td></tr><tr><td>Imported file looks different</td><td>Line breaks reflow to fit your screen; the music is the same</td></tr><tr><td>A file won't open</td><td>Scorebloom reads MusicXML (.musicxml, .xml, .mxl), not MuseScore's own .mscz. Export MusicXML from MuseScore first</td></tr></tbody></table></div>
+<h3 id="not-in-this-version-yet">Not in this version yet</h3>
+<p>MIDI import, grace notes, tremolo marks, playing in from a MIDI keyboard, and single-line percussion staves.</p>
+<h3 id="credits">Credits</h3>
+<p>Music font: Bravura (SIL Open Font License). Instrument sounds: FluidR3 GM by Frank Wen (CC BY 3.0).</p>
+<footer>Questions or ideas: <a href="mailto:SpaqiGames@gmail.com">SpaqiGames@gmail.com</a> · <a href="privacy.html">Privacy policy</a> · <a href="https://spaqigames.github.io/">SpaqiGames</a></footer>
+</main>
+</body>
+</html>
