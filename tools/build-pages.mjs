@@ -67,7 +67,11 @@ const GAMES = [
    title:"DateWake – Alarm Clock for Specific Dates, with Calendar",
    genre:["Productivity","Alarm clock","Calendar"],
    meta:"An Android alarm clock that rings at different times on different dates: shifts, flights, every-other-week trash day. Calendar, birthdays, holidays. No ads, no tracking."},
-];
+  {id:"scorebloom", name:"Scorebloom", pkg:"scorebloom", yt:"G2iwVVErqb0", status:"soon", app:true, category:"MultimediaApplication", price:"2.49",
+   links:[["guide.html","User guide"],["terms.html","Terms of use"]],
+   title:"Scorebloom – Music Notation and Sheet Music Editor for Android",
+   genre:["Music","Sheet music","Notation"],
+   meta:"Write sheet music by touch on Android: 52 instruments, band and orchestra templates, dynamics, lyrics, real-instrument playback, printed parts, and MusicXML, MIDI, PDF and WAV export. One price, no ads."},];
 
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
@@ -158,7 +162,7 @@ function page(g) {
     ...(g.app ? {} : {genre: g.genre, gamePlatform:"Android"}),
     author:{"@type":"Organization", name:"SpaqiGames", url:`${SITE}/`},
     publisher:{"@type":"Organization", name:"SpaqiGames", url:`${SITE}/`},
-    ...(g.status==="live" ? {installUrl: playUrl(g), offers:{"@type":"Offer", price:"0", priceCurrency:"USD"}} : {}),
+    ...(g.status==="live" ? {installUrl: playUrl(g), offers:{"@type":"Offer", price:g.price ?? "0", priceCurrency:"USD"}} : {}),
     ...(g.yt ? {trailer:{"@type":"VideoObject", name:`${g.name} trailer`, description:g.meta,
        thumbnailUrl:`https://i.ytimg.com/vi/${g.yt}/maxresdefault.jpg`, embedUrl:`https://www.youtube.com/embed/${g.yt}`,
        contentUrl:`https://www.youtube.com/watch?v=${g.yt}`, uploadDate:"2026-11-01"}} : {}),
@@ -215,7 +219,7 @@ ${descHtml(txt)}
 <h2>More games from SpaqiGames</h2>
 <ul>${others}</ul>
 </section>
-<footer><a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:SpaqiGames@gmail.com">SpaqiGames@gmail.com</a> · <a href="${YT_CHANNEL}" rel="noopener">YouTube</a></footer>
+<footer>${(g.links||[]).map(([h,t]) => `<a href="${h}">${esc(t)}</a> · `).join("")}<a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:SpaqiGames@gmail.com">SpaqiGames@gmail.com</a> · <a href="${YT_CHANNEL}" rel="noopener">YouTube</a></footer>
 </main>
 <script>${VIDEO_JS}</script>
 </body>

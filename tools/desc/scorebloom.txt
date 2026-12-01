@@ -1,0 +1,38 @@
+Scorebloom is a sheet-music editor made for touchscreens. Tap notes onto the staff, hear them played back by real instruments, and print beautiful parts for your band, choir or orchestra.
+
+WRITE MUSIC BY TOUCH
+• Tap the staff to put a note there. Hold and slide to pick the exact pitch, with the note name shown above your finger
+• Tap again to build chords, or play them on the on-screen piano
+• Whole notes to 32nds, dots, rests, ties, triplets and two voices per staff
+• Sharps, flats and naturals that follow the key signature
+• Copy, paste, transpose, and drag notes up and down
+• Keyboard shortcuts on Chromebooks and tablets with a keyboard
+
+EVERY MARKING YOU NEED
+• Dynamics from ppp to fff, crescendo and diminuendo hairpins
+• Staccato, accent, tenuto, marcato, fermata, trills and more
+• Slurs, pedal and 8va lines
+• Lyrics and chord symbols
+• Tempo marks, rit., accel. and a tempo
+• Repeats, 1st and 2nd endings, D.C., D.S., Coda and rehearsal marks
+• Ready-made staff text with plain-English hints: pizz., arco, con sord., dolce and lots more
+
+52 INSTRUMENTS
+• Piano, organ, voices and choir, strings, woodwinds, saxes, brass, guitars, mallets and drums
+• Templates for string quartet, brass and woodwind quintets, SATB choir, jazz band, bluegrass, orchestra, concert band and marching band
+• Transposing instruments show the notes the player reads; switch to concert pitch any time
+
+HEAR IT PLAYED
+• Real sampled instruments with concert hall reverb and stereo seating
+• Playback follows dynamics, hairpins, tempo changes, repeats and jumps
+• Strings play pizzicato and tremolo; muted trumpets sound muted
+• Metronome, count-in, loop and slow-down for practice
+• Mixer with volume, mute and full string sections
+
+SHARE YOUR MUSIC
+• MusicXML in and out: works with MuseScore, Finale, Sibelius, Dorico and Noteworthy Composer
+• Print the full score or each player's part, or save as PDF
+• Export MIDI, or a CD-quality WAV audio file of the whole piece
+• Share a picture of your score
+
+One price, everything included: no ads, no subscriptions, no in-app purchases. No accounts. No internet needed: your music stays on your device.
