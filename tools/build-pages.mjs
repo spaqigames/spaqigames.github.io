@@ -68,7 +68,17 @@ const GAMES = [
    genre:["Productivity","Alarm clock","Calendar"],
    meta:"An Android alarm clock that rings at different times on different dates: shifts, flights, every-other-week trash day. Calendar, birthdays, holidays. No ads, no tracking."},
   {id:"scorebloom", name:"Scorebloom", pkg:"scorebloom", yt:"G2iwVVErqb0", status:"soon", app:true, category:"MultimediaApplication", price:"2.49",
-   links:[["guide.html","User guide"],["terms.html","Terms of use"]],
+   links:[["#tutorials","Video tutorials"],["guide.html","User guide"],["terms.html","Terms of use"]],
+   tutorials:{list:"PLQL9aCaOWSgg", title:"Learn Scorebloom", note:"Nine short videos, from your first score to sharing it. There's no narration: on-screen captions walk you through each step while the music plays.", eps:[
+     ["xjxTyVUxXrQ","Your first score in 2 minutes"],
+     ["xB53NCXMnyM","Writing notes by touch"],
+     ["2WbeOsNkZ5E","Chords, the piano and two voices"],
+     ["QXwU4gAgADQ","Fixing mistakes and moving things around"],
+     ["GBOnbrIFkHo","How loud? Dynamics and hairpins"],
+     ["Nm3GMEBoeKA","Articulations, slurs, text and lyrics"],
+     ["-_ZjZEx1qIA","Tempo, repeats and endings"],
+     ["35cNqWpydus","Band and orchestra: instruments, concert pitch and parts"],
+     ["_EFe0PkNr8c","Hear it, practise it, share it"]]},
    title:"Scorebloom – Music Notation and Sheet Music Editor for Android",
    genre:["Music","Sheet music","Notation"],
    meta:"Write sheet music by touch on Android: 52 instruments, band and orchestra templates, dynamics, lyrics, real-instrument playback, printed parts, and MusicXML, MIDI, PDF and WAV export. One price, no ads."},];
@@ -129,6 +139,9 @@ ol.beta-note{padding-left:1.3rem}ol.beta-note li{margin:.25rem 0}
 .vid .pl{position:absolute;inset:0;margin:auto;width:72px;height:50px;border-radius:12px;background:var(--yt);display:grid;place-items:center}
 .vid .pl::after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:4px}
 iframe.vid{border:0}
+.tuts{margin:28px 0}.tut-grid{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.tut-grid .vid{border-radius:10px}.tut-grid .pl{width:52px;height:36px;border-radius:9px}.tut-grid .pl::after{border-left-width:14px;border-top-width:8px;border-bottom-width:8px}
+.tut-grid .tt{display:block;margin-top:6px;font-size:.95em;line-height:1.35}
 .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--w,380px),1fr));gap:10px;margin:18px 0}
 .shots.tall{--w:180px}
 @media (max-width:420px){.shots{--w:100%}.shots.tall{--w:150px}}
@@ -177,6 +190,14 @@ function page(g) {
   const video = g.yt
     ? `<button class="vid" aria-label="Play the ${esc(g.name)} trailer" data-yt="${g.yt}"><img alt="${esc(g.name)} trailer" src="https://i.ytimg.com/vi/${g.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${g.yt}/hqdefault.jpg'"><span class="pl"></span></button>`
     : "";
+  const tut = g.tutorials;
+  const tutorials = tut ? `<section class="tuts" id="tutorials">
+<h2>${esc(tut.title)}</h2>
+<p>${esc(tut.note)} <a href="https://www.youtube.com/playlist?list=${tut.list}" rel="noopener">Watch them all as a YouTube playlist →</a></p>
+<ol class="tut-grid">
+${tut.eps.map(([id,t],i) => `<li><button class="vid" aria-label="Play episode ${i+1}: ${esc(t)}" data-yt="${id}"><img alt="" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" loading="lazy"><span class="pl"></span></button><span class="tt"><b>${i+1}.</b> ${esc(t)}</span></li>`).join("\n")}
+</ol>
+</section>` : "";
   const others = GAMES.filter(o => o !== g).map(o => `<li><a href="../${o.id}/">${esc(o.name)}</a> – ${esc(o.genre[0].toLowerCase())}</li>`).join("");
   return `<!doctype html>
 <html lang="en">
@@ -215,6 +236,7 @@ ${shots.map((f,i) => `<img src="../img/${g.id}/${f}" alt="${esc(g.name)} screens
 <article>
 ${descHtml(txt)}
 </article>
+${tutorials}
 <section class="more">
 <h2>More games from SpaqiGames</h2>
 <ul>${others}</ul>
