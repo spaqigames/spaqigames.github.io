@@ -84,7 +84,7 @@ const GAMES = [
    meta:"Write sheet music by touch on Android: 52 instruments, band and orchestra templates, dynamics, lyrics, real-instrument playback, printed parts, and MusicXML, MIDI, PDF and WAV export. One price, no ads."},
   {id:"sketchbloom", name:"Sketchbloom", pkg:"sketchbloom", yt:"o82c7_bNX-I", status:"soon", app:true, category:"DesignApplication", price:"2.49",
    links:[["#tutorials","Video tutorials"],["guide.html","User guide"],["terms.html","Terms of use"]],
-   tutorials:{title:"Learn Sketchbloom", note:"Eleven short videos, from your first drawing to saving and sharing it, with on-screen captions for each step.", eps:[
+   tutorials:{list:"PLPGio_J1P6O4", title:"Learn Sketchbloom", note:"Eleven short videos, from your first drawing to saving and sharing it, with on-screen captions for each step.", eps:[
      ["SYZdLJEnscI","Your first drawing"],
      ["wzpkX8ZTPzA","Brushes: pencils, paint and ink"],
      ["VjV0cozNjGA","Wet paint and blending"],
