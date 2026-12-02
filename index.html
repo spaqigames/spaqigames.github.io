@@ -79,6 +79,10 @@ footer ul{columns:2 220px;padding-left:1.1rem;margin:.4rem 0 1rem}
   <p class="sub" data-for="later">Finished games still in testing.</p>
   <div class="grid" id="later"></div>
 
+  <h2 data-for="coming">Coming soon</h2>
+  <p class="sub" data-for="coming">Finished and on the way to Google Play. Watch the trailers, and subscribe on YouTube to hear when they're out.</p>
+  <div class="grid" id="coming"></div>
+
   <footer>
     <strong>All games</strong>
     <ul>
@@ -98,6 +102,15 @@ footer ul{columns:2 220px;padding-left:1.1rem;margin:.4rem 0 1rem}
       <li><a href="datewake/">DateWake</a></li>
       <li><a href="scorebloom/">Scorebloom</a></li>
       <li><a href="sketchbloom/">Sketchbloom</a></li>
+      <li><a href="element-quest/">Element Quest</a></li>
+      <li><a href="formula-quest/">Formula Quest</a></li>
+      <li><a href="body-quest/">Body Quest</a></li>
+      <li><a href="orbit-quest/">Orbit Quest</a></li>
+      <li><a href="note-quest/">Note Quest</a></li>
+      <li><a href="clock-coin/">Clock &amp; Coin Quest</a></li>
+      <li><a href="times-quest/">Times Table Quest</a></li>
+      <li><a href="spelling-quest/">Spelling Quest</a></li>
+      <li><a href="liberty-quest/">Liberty Quest</a></li>
     </ul>
     <strong>Privacy policies</strong>
     <ul>
@@ -117,13 +130,22 @@ footer ul{columns:2 220px;padding-left:1.1rem;margin:.4rem 0 1rem}
       <li><a href="prism-wings/privacy.html">Prism Wings</a></li>
       <li><a href="scorebloom/privacy.html">Scorebloom</a></li>
       <li><a href="sketchbloom/privacy.html">Sketchbloom</a></li>
+      <li><a href="element-quest/privacy.html">Element Quest</a></li>
+      <li><a href="formula-quest/privacy.html">Formula Quest</a></li>
+      <li><a href="body-quest/privacy.html">Body Quest</a></li>
+      <li><a href="orbit-quest/privacy.html">Orbit Quest</a></li>
+      <li><a href="note-quest/privacy.html">Note Quest</a></li>
+      <li><a href="clock-coin/privacy.html">Clock &amp; Coin Quest</a></li>
+      <li><a href="times-quest/privacy.html">Times Table Quest</a></li>
+      <li><a href="spelling-quest/privacy.html">Spelling Quest</a></li>
+      <li><a href="liberty-quest/privacy.html">Liberty Quest</a></li>
     </ul>
     Contact: <a href="mailto:SpaqiGames@gmail.com">SpaqiGames@gmail.com</a> · <a href="https://www.youtube.com/channel/UCo7da2hQ9MoqaId3OvBrw-Q" target="_blank" rel="noopener">YouTube</a>
   </footer>
 </main>
 
 <script>
-// status: "live" = public on Play, "soon" = early access in review, "later" = still testing.
+// status: "live" = public on Play, "soon" = early access in review, "later" = still testing, "coming" = not on Play yet (no beta links).
 // When a game goes live, change its status to "live". The Play button appears automatically.
 const GAMES = [
   {id:"big-bass-chuck", name:"Big Bass Chuck", pkg:"bigbasschuck", yt:"lF2-GQLeyz8", status:"live",
@@ -157,7 +179,25 @@ const GAMES = [
   {id:"scorebloom", name:"Scorebloom", pkg:"scorebloom", yt:"G2iwVVErqb0", status:"soon",
    text:"Write sheet music by touch, hear it played by 52 real instruments, and print parts for your band, choir or orchestra. One price, no ads."},
   {id:"sketchbloom", name:"Sketchbloom", pkg:"sketchbloom", yt:"o82c7_bNX-I", status:"soon",
-   text:"Draw and paint with 38 real brushes, layers, pixel art and animation, plus a simple kids mode and coloring pages. One price, no ads."}
+   text:"Draw and paint with 38 real brushes, layers, pixel art and animation, plus a simple kids mode and coloring pages. One price, no ads."},
+  {id:"element-quest", name:"Element Quest", pkg:"elementquest", yt:"iMkUx6Yh_Vk", status:"coming",
+   text:"Learn the periodic table one step at a time: symbols, names, families, and build your own atoms."},
+  {id:"formula-quest", name:"Formula Quest", pkg:"formulaquest", yt:"DQ8O64IkThc", status:"coming",
+   text:"Balance equations, build compounds and learn formulas and pH, one step at a time."},
+  {id:"body-quest", name:"Body Quest", pkg:"bodyquest", yt:"kQdASx9Kgfc", status:"coming",
+   text:"Explore a 3D human body and learn the bones, organs, muscles and body systems."},
+  {id:"orbit-quest", name:"Orbit Quest", pkg:"orbitquest", yt:"js23uRTZwJE", status:"coming",
+   text:"Fly through a 3D solar system and learn the planets, their moons and the dwarf planets."},
+  {id:"note-quest", name:"Note Quest", pkg:"notequest", yt:"17cywMU-11k", status:"coming",
+   text:"Learn to read music: treble and bass clef notes, rhythms and symbols, with a game of Note Rush."},
+  {id:"clock-coin", name:"Clock & Coin Quest", pkg:"clockcoin", yt:"Hl0NF5yAcUU", status:"coming",
+   text:"Learn to tell time and count money with real clocks and real U.S. coins."},
+  {id:"times-quest", name:"Times Table Quest", pkg:"timesquest", yt:"nObLc8MQn_I", status:"coming",
+   text:"Beat monsters with your times tables! Plus division, skip counting, Roman numerals and fractions."},
+  {id:"spelling-quest", name:"Spelling Quest", pkg:"spellingquest", yt:"YDxxuSoBavQ", status:"coming",
+   text:"Practice this week's spelling list: hear each word, then spell it. Share lists with a code."},
+  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"coming",
+   text:"Learn the presidents in order, the 13 colonies, the Bill of Rights and more."}
 ];
 const PLAY_ICON='<svg viewBox="0 0 24 24"><path d="M4 2.6v18.8c0 .4.4.7.8.5L21 12.5c.4-.2.4-.8 0-1L4.8 2.1c-.4-.2-.8.1-.8.5Z"/></svg>';
 const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
@@ -165,19 +205,20 @@ const BETA_ICON='<svg viewBox="0 0 24 24"><path d="M9 2h6v2h-1v5.2l5.6 9.7A2 2 0
 const betaHref=g=>"mailto:SpaqiGames@gmail.com?subject="+encodeURIComponent("Beta tester: "+g.name)+"&body="+encodeURIComponent("Hi SpaqiGames,\n\nI'd like to beta test "+g.name+".\n\nThe Google account email I use on the Play Store (needed to add me as a tester):\n\nMy device (phone/tablet model, optional):\n\nThanks!");
 const GROUP="https://groups.google.com/g/spaqigames"; // the beta testers' Google Group: joining it is what lets Play's closed tests accept them (all beta games)
 const testHref=g=>"https://play.google.com/apps/testing/com.spaqigames."+g.pkg; // Play closed-test opt-in: works once the tester's Google account is on the list
-const tags={live:["Out now","live"],soon:["Early access soon",""],later:["Coming later",""]};
+const tags={live:["Out now","live"],soon:["Early access soon",""],later:["Coming later",""],coming:["Coming soon",""]};
 for (const g of GAMES) {
   const el=document.createElement("article"); el.className="card"; el.id=g.id;
   const video = g.yt
     ? `<button class="vid" aria-label="Play the ${esc(g.name)} trailer" data-yt="${g.yt}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${g.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${g.yt}/mqdefault.jpg'"><span class="pl"></span></button>`
     : `<div class="novid">Trailer coming soon</div>`;
-  const play = g.status==="live"
+  const play = g.status==="coming" ? ""
+    : g.status==="live"
     ? `<a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.spaqigames.${g.pkg}" target="_blank" rel="noopener">${PLAY_ICON}Get it on Google Play</a>`
     : `<a class="btn btn-beta" href="${GROUP}" target="_blank" rel="noopener">${BETA_ICON}Become a beta tester</a>`;
-  el.innerHTML = `${video}<div class="body"><div class="head"><img src="img/${g.id}.png" alt=""><div><h3><a href="${g.id}/">${esc(g.name)}</a></h3><span class="tag ${tags[g.status][1]}">${tags[g.status][0]}</span></div></div><p>${esc(g.text)}</p><div class="acts">${play}<a class="muted" href="${g.id}/">More about ${esc(g.name)} →</a></div>${g.status==="live" ? "" : `<p class="beta-link">Joined the beta group? <a href="${testHref(g)}" target="_blank" rel="noopener">Install the beta →</a></p>`}</div>`;
+  el.innerHTML = `${video}<div class="body"><div class="head"><img src="img/${g.id}.png" alt=""><div><h3><a href="${g.id}/">${esc(g.name)}</a></h3><span class="tag ${tags[g.status][1]}">${tags[g.status][0]}</span></div></div><p>${esc(g.text)}</p><div class="acts">${play}<a class="muted" href="${g.id}/">More about ${esc(g.name)} →</a></div>${g.status==="live"||g.status==="coming" ? "" : `<p class="beta-link">Joined the beta group? <a href="${testHref(g)}" target="_blank" rel="noopener">Install the beta →</a></p>`}</div>`;
   document.getElementById(g.status).appendChild(el);
 }
-for (const id of ["soon","later"]) if (!document.getElementById(id).children.length)
+for (const id of ["soon","later","coming"]) if (!document.getElementById(id).children.length)
   document.querySelectorAll(`#${id},[data-for="${id}"]`).forEach(e=>e.hidden=true);
 document.addEventListener("click",e=>{
   const b=e.target.closest(".vid[data-yt]"); if(!b) return;

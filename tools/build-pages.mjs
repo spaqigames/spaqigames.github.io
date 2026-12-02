@@ -98,7 +98,43 @@ const GAMES = [
      ["aS6hwDaekBo","Saving, exporting and backing up"]]},
    title:"Sketchbloom – Drawing and Painting App for Android Tablets",
    genre:["Art & Design","Drawing","Painting"],
-   meta:"Draw and paint on your Android tablet with 38 real brushes, stylus pressure, layers, pixel art, animation, coloring pages and kids mode. One price, no ads, no internet needed."},];
+   meta:"Draw and paint on your Android tablet with 38 real brushes, stylus pressure, layers, pixel art, animation, coloring pages and kids mode. One price, no ads, no internet needed."},
+  {id:"element-quest", name:"Element Quest", pkg:"elementquest", yt:"iMkUx6Yh_Vk", status:"coming", app:false,
+   title:"Element Quest – Periodic Table Quiz and Atom Builder for Android",
+   genre:["Educational","Trivia","Chemistry"],
+   meta:"Learn the periodic table: element symbols, names, families and atoms, step by step. Atom builder, trends, daily challenge and custom class lists. Android."},
+  {id:"formula-quest", name:"Formula Quest", pkg:"formulaquest", yt:"DQ8O64IkThc", status:"coming", app:false,
+   title:"Formula Quest – Chemistry Equations and Formulas Practice for Android",
+   genre:["Educational","Trivia","Chemistry"],
+   meta:"Balance chemical equations, build compounds, learn formulas, ions and pH, one step at a time. Chemistry practice for students on Android."},
+  {id:"body-quest", name:"Body Quest", pkg:"bodyquest", yt:"kQdASx9Kgfc", status:"coming", app:false,
+   title:"Body Quest – Human Body 3D Anatomy Quiz for Android",
+   genre:["Educational","Trivia","Science"],
+   meta:"Explore a 3D human body and learn bones, organs, muscles and body systems. Turn it, tap it, then quiz yourself. Anatomy for kids and students on Android."},
+  {id:"orbit-quest", name:"Orbit Quest", pkg:"orbitquest", yt:"js23uRTZwJE", status:"coming", app:false,
+   title:"Orbit Quest – 3D Solar System and Space Quiz for Android",
+   genre:["Educational","Trivia","Space"],
+   meta:"Fly through a 3D solar system and learn the planets, moons and dwarf planets. Space facts, quizzes and a daily challenge for kids and students on Android."},
+  {id:"note-quest", name:"Note Quest", pkg:"notequest", yt:"17cywMU-11k", status:"coming", app:false,
+   title:"Note Quest – Learn to Read Music: Treble and Bass Clef Notes",
+   genre:["Educational","Music","Trivia"],
+   meta:"Learn to read music: treble and bass clef notes, ledger lines, sharps and flats, rhythms and music symbols. Note Rush game and a piano that plays every note."},
+  {id:"clock-coin", name:"Clock & Coin Quest", pkg:"clockcoin", yt:"Hl0NF5yAcUU", status:"coming", app:false,
+   title:"Clock & Coin Quest – Learn to Tell Time and Count Money",
+   genre:["Educational","Math","Kids"],
+   meta:"Learn to tell time and count money with real clocks and real U.S. coins and bills. Set the clock, shop with coins and make change, with questions read aloud. A kids' math game on Android."},
+  {id:"times-quest", name:"Times Table Quest", pkg:"timesquest", yt:"nObLc8MQn_I", status:"coming", app:false,
+   title:"Times Table Quest – Multiplication Practice Game for Kids",
+   genre:["Educational","Math","Kids"],
+   meta:"Beat monsters with your times tables! Multiplication and division practice plus skip counting, Roman numerals and fractions. A math game for kids on Android."},
+  {id:"spelling-quest", name:"Spelling Quest", pkg:"spellingquest", yt:"YDxxuSoBavQ", status:"coming", app:false,
+   title:"Spelling Quest – Weekly Spelling List Practice for Kids",
+   genre:["Educational","Spelling","Kids"],
+   meta:"Practice this week's spelling list: hear each word read aloud, then spell it. Teacher and parent word lists with share codes, plus Dolch and Fry sight words."},
+  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"coming", app:false,
+   title:"Liberty Quest – U.S. Presidents and American History Quiz",
+   genre:["Educational","Trivia","History"],
+   meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, amendments and key dates of American history. Quiz game for students on Android."},];
 
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
@@ -121,7 +157,7 @@ function descHtml(txt) {
 }
 
 const playUrl = g => `https://play.google.com/store/apps/details?id=com.spaqigames.${g.pkg}`;
-const statusText = {live:"Out now on Google Play", soon:"Early access on Google Play very soon", later:"Coming to Google Play later"};
+const statusText = {live:"Out now on Google Play", soon:"Early access on Google Play very soon", later:"Coming to Google Play later", coming:"Coming soon to Google Play"};
 const PLAY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.6v18.8c0 .4.4.7.8.5L21 12.5c.4-.2.4-.8 0-1L4.8 2.1c-.4-.2-.8.1-.8.5Z"/></svg>';
 const BETA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6v2h-1v5.2l5.6 9.7A2 2 0 0 1 17.9 22H6.1a2 2 0 0 1-1.7-3.1L10 9.2V4H9Zm3 9.6L8.5 17h7Z"/></svg>';
 const GROUP = "https://groups.google.com/g/spaqigames"; // the beta testers' Google Group: joining it is what lets Play's closed tests accept them (all beta games)
@@ -200,10 +236,11 @@ function page(g) {
   const crumbs = {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[
     {"@type":"ListItem",position:1,name:"SpaqiGames",item:`${SITE}/`},
     {"@type":"ListItem",position:2,name:g.name,item:url}]};
-  const btn = g.status==="live"
+  const btn = g.status==="coming" ? ""
+    : g.status==="live"
     ? `<a class="btn btn-play" href="${playUrl(g)}" rel="noopener">${PLAY_ICON}Get it on Google Play</a>`
     : `<a class="btn btn-beta" href="${GROUP}" rel="noopener">${BETA_ICON}Become a beta tester</a><a class="btn btn-beta" href="${testHref(g)}" rel="noopener">${PLAY_ICON}Install the beta</a>`;
-  const betaNote = g.status==="live" ? "" : `<ol class="beta-note"><li>Tap <b>Become a beta tester</b> and join the SpaqiGames beta group with the Google account you use on the Play Store. It's instant, free, and covers all our beta games.</li><li>Tap <b>Install the beta</b>, signed in with that same account, then <b>Become a tester</b> and install ${esc(g.name)} from Google Play. It can take a few minutes after you join before Google Play lets you in.</li></ol><p class="beta-note">Trouble joining? <a href="${betaHref(g)}">Email us</a> and we'll add you by hand.</p>`;
+  const betaNote = g.status==="live"||g.status==="coming" ? "" : `<ol class="beta-note"><li>Tap <b>Become a beta tester</b> and join the SpaqiGames beta group with the Google account you use on the Play Store. It's instant, free, and covers all our beta games.</li><li>Tap <b>Install the beta</b>, signed in with that same account, then <b>Become a tester</b> and install ${esc(g.name)} from Google Play. It can take a few minutes after you join before Google Play lets you in.</li></ol><p class="beta-note">Trouble joining? <a href="${betaHref(g)}">Email us</a> and we'll add you by hand.</p>`;
   const video = g.yt
     ? `<button class="vid" aria-label="Play the ${esc(g.name)} trailer" data-yt="${g.yt}"><img alt="${esc(g.name)} trailer" src="https://i.ytimg.com/vi/${g.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${g.yt}/hqdefault.jpg'"><span class="pl"></span></button>`
     : "";
