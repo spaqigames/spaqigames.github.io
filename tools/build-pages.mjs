@@ -83,7 +83,19 @@ const GAMES = [
    genre:["Music","Sheet music","Notation"],
    meta:"Write sheet music by touch on Android: 52 instruments, band and orchestra templates, dynamics, lyrics, real-instrument playback, printed parts, and MusicXML, MIDI, PDF and WAV export. One price, no ads."},
   {id:"sketchbloom", name:"Sketchbloom", pkg:"sketchbloom", yt:"o82c7_bNX-I", status:"soon", app:true, category:"DesignApplication", price:"2.49",
-   links:[["guide.html","User guide"],["terms.html","Terms of use"]],
+   links:[["#tutorials","Video tutorials"],["guide.html","User guide"],["terms.html","Terms of use"]],
+   tutorials:{title:"Learn Sketchbloom", note:"Eleven short videos, from your first drawing to saving and sharing it, with on-screen captions for each step.", eps:[
+     ["SYZdLJEnscI","Your first drawing"],
+     ["wzpkX8ZTPzA","Brushes: pencils, paint and ink"],
+     ["VjV0cozNjGA","Wet paint and blending"],
+     ["rjnikRHfdwg","Layers made easy"],
+     ["0Jk0xN3FzH4","Colours, palettes and harmony"],
+     ["WB99xUyTZ_Q","Symmetry and perspective"],
+     ["AsSmyRUAbeE","Pixel art from scratch"],
+     ["kB9HDmEDriQ","Animate it: frames, onion skin and GIFs"],
+     ["-LOQj5f-sVU","Turn into… any art style"],
+     ["dNfkljsScos","For kids: Simple mode, coloring pages and lessons"],
+     ["aS6hwDaekBo","Saving, exporting and backing up"]]},
    title:"Sketchbloom – Drawing and Painting App for Android Tablets",
    genre:["Art & Design","Drawing","Painting"],
    meta:"Draw and paint on your Android tablet with 38 real brushes, stylus pressure, layers, pixel art, animation, coloring pages and kids mode. One price, no ads, no internet needed."},];
@@ -198,7 +210,7 @@ function page(g) {
   const tut = g.tutorials;
   const tutorials = tut ? `<section class="tuts" id="tutorials">
 <h2>${esc(tut.title)}</h2>
-<p>${esc(tut.note)} <a href="https://www.youtube.com/playlist?list=${tut.list}" rel="noopener">Watch them all as a YouTube playlist →</a></p>
+<p>${esc(tut.note)}${tut.list ? ` <a href="https://www.youtube.com/playlist?list=${tut.list}" rel="noopener">Watch them all as a YouTube playlist →</a>` : ""}</p>
 <ol class="tut-grid">
 ${tut.eps.map(([id,t],i) => `<li><button class="vid" aria-label="Play episode ${i+1}: ${esc(t)}" data-yt="${id}"><img alt="" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" loading="lazy"><span class="pl"></span></button><span class="tt"><b>${i+1}.</b> ${esc(t)}</span></li>`).join("\n")}
 </ol>
