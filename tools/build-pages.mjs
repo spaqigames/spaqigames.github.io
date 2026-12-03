@@ -111,7 +111,7 @@ const GAMES = [
    title:"Body Quest – Human Body 3D Anatomy Quiz for Android",
    genre:["Educational","Trivia","Science"],
    meta:"Explore a 3D human body and learn bones, organs, muscles and body systems. Turn it, tap it, then quiz yourself. Anatomy for kids and students on Android."},
-  {id:"orbit-quest", name:"Orbit Quest", pkg:"orbitquest", yt:"js23uRTZwJE", status:"coming", app:false,
+  {id:"orbit-quest", name:"Orbit Quest", pkg:"orbitquest", yt:"js23uRTZwJE", status:"later", app:false,
    title:"Orbit Quest – 3D Solar System and Space Quiz for Android",
    genre:["Educational","Trivia","Space"],
    meta:"Fly through a 3D solar system and learn the planets, moons and dwarf planets. Space facts, quizzes and a daily challenge for kids and students on Android."},
