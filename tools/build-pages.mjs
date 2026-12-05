@@ -123,7 +123,7 @@ const GAMES = [
    title:"Clock & Coin Quest – Learn to Tell Time and Count Money",
    genre:["Educational","Math","Kids"],
    meta:"Learn to tell time and count money with real clocks and real U.S. coins and bills. Set the clock, shop with coins and make change, with questions read aloud. A kids' math game on Android."},
-  {id:"times-quest", name:"Times Table Quest", pkg:"timesquest", yt:"nObLc8MQn_I", status:"coming", app:false,
+  {id:"times-quest", name:"Times Table Quest", pkg:"timesquest", yt:"nObLc8MQn_I", status:"soon", app:false,
    title:"Times Table Quest – Multiplication Practice Game for Kids",
    genre:["Educational","Math","Kids"],
    meta:"Beat monsters with your times tables! Multiplication and division practice plus skip counting, Roman numerals and fractions. A math game for kids on Android."},
