@@ -127,7 +127,7 @@ const GAMES = [
    title:"Times Table Quest – Multiplication Practice Game for Kids",
    genre:["Educational","Math","Kids"],
    meta:"Beat monsters with your times tables! Multiplication and division practice plus skip counting, Roman numerals and fractions. A math game for kids on Android."},
-  {id:"spelling-quest", name:"Spelling Quest", pkg:"spellingquest", yt:"YDxxuSoBavQ", status:"coming", app:false,
+  {id:"spelling-quest", name:"Spelling Quest", pkg:"spellingquest", yt:"YDxxuSoBavQ", status:"soon", app:false,
    title:"Spelling Quest – Weekly Spelling List Practice for Kids",
    genre:["Educational","Spelling","Kids"],
    meta:"Practice this week's spelling list: hear each word read aloud, then spell it. Teacher and parent word lists with share codes, plus Dolch and Fry sight words."},
