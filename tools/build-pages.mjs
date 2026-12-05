@@ -131,7 +131,7 @@ const GAMES = [
    title:"Spelling Quest – Weekly Spelling List Practice for Kids",
    genre:["Educational","Spelling","Kids"],
    meta:"Practice this week's spelling list: hear each word read aloud, then spell it. Teacher and parent word lists with share codes, plus Dolch and Fry sight words."},
-  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"coming", app:false,
+  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", app:false,
    title:"Liberty Quest – U.S. Presidents and American History Quiz",
    genre:["Educational","Trivia","History"],
    meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, amendments and key dates of American history. Quiz game for students on Android."},];
