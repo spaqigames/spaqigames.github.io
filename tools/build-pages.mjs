@@ -99,6 +99,10 @@ const GAMES = [
    title:"Sketchbloom – Drawing and Painting App for Android Tablets",
    genre:["Art & Design","Drawing","Painting"],
    meta:"Draw and paint on your Android tablet with 38 real brushes, stylus pressure, layers, pixel art, animation, coloring pages and kids mode. One price, no ads, no internet needed."},
+  {id:"mach-strike", name:"Mach Strike", pkg:"machstrike", status:"later", app:false,
+   title:"Mach Strike – Fighter Jet Combat Game with 140+ Real Jets for Android",
+   genre:["Action","Flight","Shooter"],
+   meta:"Fly 140+ real fighter jets, bombers and drones: dogfight any air force, fly two campaigns and a near-future air war. 3D arcade jet combat for Android, plays offline."},
   {id:"element-quest", name:"Element Quest", pkg:"elementquest", yt:"iMkUx6Yh_Vk", status:"later", app:false,
    title:"Element Quest – Periodic Table Quiz and Atom Builder for Android",
    genre:["Educational","Trivia","Chemistry"],
@@ -195,6 +199,7 @@ iframe.vid{border:0}
 .tuts{margin:28px 0}.tut-grid{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
 .tut-grid .vid{border-radius:10px}.tut-grid .pl{width:52px;height:36px;border-radius:9px}.tut-grid .pl::after{border-left-width:14px;border-top-width:8px;border-bottom-width:8px}
 .tut-grid .tt{display:block;margin-top:6px;font-size:.95em;line-height:1.35}
+.novid{aspect-ratio:16/9;display:grid;place-items:center;border-radius:12px;margin:18px 0;background:linear-gradient(135deg,#cfe8c9,#a9d6f5);color:#1d2a1f;font-weight:600;font-size:20px}
 .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--w,380px),1fr));gap:10px;margin:18px 0}
 .shots.tall{--w:180px}
 @media (max-width:420px){.shots{--w:100%}.shots.tall{--w:150px}}
@@ -243,7 +248,7 @@ function page(g) {
   const betaNote = g.status==="live"||g.status==="coming" ? "" : `<ol class="beta-note"><li>Tap <b>Become a beta tester</b> and join the SpaqiGames beta group with the Google account you use on the Play Store. It's instant, free, and covers all our beta games.</li><li>Tap <b>Install the beta</b>, signed in with that same account, then <b>Become a tester</b> and install ${esc(g.name)} from Google Play. It can take a few minutes after you join before Google Play lets you in.</li></ol><p class="beta-note">Trouble joining? <a href="${betaHref(g)}">Email us</a> and we'll add you by hand.</p>`;
   const video = g.yt
     ? `<button class="vid" aria-label="Play the ${esc(g.name)} trailer" data-yt="${g.yt}"><img alt="${esc(g.name)} trailer" src="https://i.ytimg.com/vi/${g.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${g.yt}/hqdefault.jpg'"><span class="pl"></span></button>`
-    : "";
+    : `<div class="novid">Trailer coming soon</div>`;
   const tut = g.tutorials;
   const tutorials = tut ? `<section class="tuts" id="tutorials">
 <h2>${esc(tut.title)}</h2>
