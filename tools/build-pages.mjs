@@ -23,7 +23,7 @@ const GAMES = [
    title:"Eldimir: Keepers of the Light – 3D Tower Defense Game for Android",
    genre:["Tower defense","Strategy"],
    meta:"A funny, gentle 3D tower defense game for Android: 14 chapters, 8 towers with upgrade choices, a wizard, a very good snail, and bosses who are redeemed, not destroyed."},
-  {id:"pip", name:"Pip & the Mumblewood", pkg:"pipwizard", yt:"-UE1Xa0MGX8", status:"live", app:false,
+  {id:"pip", name:"Pip & the Mumblewood", pkg:"pipwizard", yt:"-UE1Xa0MGX8", status:"live", app:false, langs:true,
    title:"Pip & the Mumblewood – Funny Wizard Adventure Game for Android",
    genre:["Adventure","Action","Puzzle"],
    meta:"A funny top-down wizard adventure for Android: 14 chapters of dungeons, puzzles and boss fights, five spells, dance-offs and a stolen moon. Plays offline."},
@@ -31,7 +31,7 @@ const GAMES = [
    title:"Eldimir & Mossback – 3D Wizard Adventure Game for Android",
    genre:["Adventure","Action"],
    meta:"A magical, funny 3D adventure for Android: an old wizard and his dog-sized snail bring the light back to an enchanted forest. 14 chapters, 5 bosses, Christian faith themes."},
-  {id:"lil-ribbit", name:"Lil' Ribbit", pkg:"lilribbit", yt:"N5pKOyZUUV8", status:"live", app:false,
+  {id:"lil-ribbit", name:"Lil' Ribbit", pkg:"lilribbit", yt:"N5pKOyZUUV8", status:"live", app:false, langs:true,
    title:"Lil' Ribbit – 3D Frog Pet Game for Kids on Android",
    genre:["Virtual pet","Casual","Kids"],
    meta:"A 3D virtual pet game for kids on Android: hatch an egg, raise a tadpole and grow your own silly frog. Your pet never dies. Pond Adventure, mini-games and 40 jokes."},
@@ -144,6 +144,12 @@ const GAMES = [
    genre:["Educational","Trivia","History"],
    meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, amendments and key dates of American history. Quiz game for students on Android."},];
 
+// The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
+const LANGS = [["en","English","English"],["es","Spanish","Español"],["pt","Portuguese","Português"],["fr","French","Français"],["de","German","Deutsch"],
+  ["it","Italian","Italiano"],["nl","Dutch","Nederlands"],["pl","Polish","Polski"],["hr","Croatian","Hrvatski"],["sq","Albanian","Shqip"],["el","Greek","Ελληνικά"],["tr","Turkish","Türkçe"],
+  ["ru","Russian","Русский"],["id","Indonesian","Bahasa Indonesia"],["fil","Filipino","Filipino"],["vi","Vietnamese","Tiếng Việt"],["th","Thai","ไทย"],
+  ["hi","Hindi","हिन्दी"],["ar","Arabic","العربية"],["he","Hebrew","עברית"],["ja","Japanese","日本語"],["ko","Korean","한국어"],["zh-CN","Chinese (Simplified)","简体中文"],["zh-TW","Chinese (Traditional)","繁體中文"]];
+
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
 // Play listing text -> HTML: blank-line paragraphs, ALL CAPS lines become headings, "• " lines become lists.
@@ -214,6 +220,11 @@ article ul{margin:.4rem 0;padding-left:1.3rem}
 article li{margin:.2rem 0}
 .more{margin-top:2.4rem;border-top:1px solid var(--line);padding-top:1rem}
 .more ul{columns:2 230px;padding-left:1.1rem}
+.langs{margin:28px 0;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.langs h2{margin:0 0 .3rem;font-size:1.15rem}.langs p{margin:.3rem 0 .6rem}
+.lang-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.lang-list li{padding:2px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:.92rem}
+.langs-soon{margin:24px 0;color:var(--soft)}
 footer{font-size:.9rem;color:var(--soft);margin-top:1.5rem}`;
 
 const VIDEO_JS = `document.addEventListener("click",e=>{const b=e.target.closest(".vid[data-yt]");if(!b)return;const f=document.createElement("iframe");f.className="vid";f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label");b.replaceWith(f)});`;
@@ -235,6 +246,7 @@ function page(g) {
     operatingSystem:"Android",
     applicationCategory: g.app ? g.category : "GameApplication",
     ...(g.app ? {} : {genre: g.genre, gamePlatform:"Android"}),
+    ...(g.langs ? {inLanguage: LANGS.map(l => l[0])} : {}),
     author:{"@type":"Organization", name:"SpaqiGames", url:`${SITE}/`},
     publisher:{"@type":"Organization", name:"SpaqiGames", url:`${SITE}/`},
     ...(g.status==="live" ? {installUrl: playUrl(g), offers:{"@type":"Offer", price:g.price ?? "0", priceCurrency:"USD"}} : {}),
@@ -261,6 +273,11 @@ function page(g) {
 ${tut.eps.map(([id,t],i) => `<li><button class="vid" aria-label="Play episode ${i+1}: ${esc(t)}" data-yt="${id}"><img alt="" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" loading="lazy"><span class="pl"></span></button><span class="tt"><b>${i+1}.</b> ${esc(t)}</span></li>`).join("\n")}
 </ol>
 </section>` : "";
+  const langs = g.langs
+    ? `<section class="langs"><h2>🌍 Plays in ${LANGS.length} languages</h2>
+<p>${esc(g.name)} picks your phone's language by itself, or choose one in Settings. More languages are on the way.</p>
+<ul class="lang-list">${LANGS.map(([c,en,own]) => `<li lang="${c}"${own!==en?` title="${esc(en)}"`:""}>${esc(own)}</li>`).join("")}</ul></section>`
+    : `<p class="langs-soon">🌍 More languages are coming to ${esc(g.name)} soon. <a href="../lil-ribbit/">Lil' Ribbit</a> and <a href="../pip/">Pip &amp; the Mumblewood</a> already play in ${LANGS.length}.</p>`;
   const others = GAMES.filter(o => o !== g).map(o => `<li><a href="../${o.id}/">${esc(o.name)}</a> – ${esc(o.genre[0].toLowerCase())}</li>`).join("");
   return `<!doctype html>
 <html lang="en">
@@ -299,6 +316,7 @@ ${shots.map((f,i) => `<img src="../img/${g.id}/${f}" alt="${esc(g.name)} screens
 <article>
 ${descHtml(txt)}
 </article>
+${langs}
 ${tutorials}
 <section class="more">
 <h2>More games from SpaqiGames</h2>
