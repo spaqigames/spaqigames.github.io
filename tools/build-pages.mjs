@@ -5,6 +5,7 @@
 // When a game goes live on Play, change its status here AND in index.html, then rerun.
 import fs from "node:fs";
 import path from "node:path";
+import { buildSpellingLists } from "./build-spelling-lists.mjs";
 
 const SITE = "https://spaqigames.github.io";
 const YT_CHANNEL = "https://www.youtube.com/channel/UCo7da2hQ9MoqaId3OvBrw-Q";
@@ -138,6 +139,8 @@ const GAMES = [
   {id:"spelling-quest", name:"Spelling Quest", pkg:"spellingquest", yt:"YDxxuSoBavQ", status:"soon", app:false,
    title:"Spelling Quest – Weekly Spelling List Practice for Kids",
    genre:["Educational","Spelling","Kids"],
+   extra:`<section class="how" style="margin:18px 0;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)"><h2 style="margin:0 0 .3rem;font-size:1.15rem">📝 Free spelling lists for the whole school year</h2><p style="margin:.3rem 0">36 weekly lists for every grade from Kindergarten to 5th grade, sorted by phonics pattern, with review weeks. Copy any list into Spelling Quest in two taps.</p><p style="margin:.3rem 0"><a href="lists/"><b>See all the lists →</b></a> &nbsp;<a href="lists/grade-k/">K</a> · <a href="lists/grade-1/">1st</a> · <a href="lists/grade-2/">2nd</a> · <a href="lists/grade-3/">3rd</a> · <a href="lists/grade-4/">4th</a> · <a href="lists/grade-5/">5th</a></p></section>`,
+   links:[["lists/","Free spelling lists"]],
    meta:"Practice this week's spelling list: hear each word read aloud, then spell it. Teacher and parent word lists with share codes, plus Dolch and Fry sight words."},
   {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", app:false,
    title:"Liberty Quest – U.S. Presidents and American History Quiz",
@@ -309,7 +312,7 @@ ${tut.eps.map(([id,t],i) => `<li><button class="vid" aria-label="Play episode ${
 </div></div>
 <div class="acts">${btn}<a class="btn btn-yt" href="${YT_CHANNEL}?sub_confirmation=1" rel="noopener">${YT_ICON}${g.status==="live"?"More on YouTube":"Get notified on YouTube"}</a></div>
 ${betaNote}
-${video}
+${g.extra ? g.extra+"\n" : ""}${video}
 <div class="shots${tall?" tall":""}">
 ${shots.map((f,i) => `<img src="../img/${g.id}/${f}" alt="${esc(g.name)} screenshot ${i+1}" width="${dims[i].w}" height="${dims[i].h}" loading="lazy">`).join("\n")}
 </div>
@@ -342,7 +345,7 @@ function jpegSize(b) {
 
 const today = new Date().toISOString().slice(0,10);
 for (const g of GAMES) fs.writeFileSync(path.join(g.id, "index.html"), page(g));
-const urls = [`${SITE}/`, ...GAMES.map(g => `${SITE}/${g.id}/`)];
+const urls = [`${SITE}/`, ...GAMES.map(g => `${SITE}/${g.id}/`), ...buildSpellingLists({SITE, esc, CSS, today})];
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join("\n")}
