@@ -16,11 +16,11 @@ const GAMES = [
    title:"Big Bass Chuck – 3D Fishing Game for Android",
    genre:["Fishing","Simulation","Sports"],
    meta:"Free 3D fishing game for Android. Fish 250+ real places built from real maps, from Lake Erie to Loch Ness, with lake monsters, Sasquatch and plenty of jokes."},
-  {id:"wally", name:"Wally and the Wobblelands", pkg:"wally", yt:"Oy1qVvWPEck", status:"live", app:false,
+  {id:"wally", name:"Wally and the Wobblelands", pkg:"wally", yt:"Oy1qVvWPEck", status:"live", app:false, langs:true,
    title:"Wally and the Wobblelands – Retro Side-Scrolling Action RPG for Android",
    genre:["Action","Adventure","Platformer","RPG"],
    meta:"A funny retro side-scrolling action RPG for Android in the classic Monster World style: 20 chapters, 20 bosses, swords, spells and offline play."},
-  {id:"eldimir-keepers", name:"Eldimir: Keepers of the Light", pkg:"eldimirkeepers", yt:"3RtMaeiSxco", status:"live", app:false,
+  {id:"eldimir-keepers", name:"Eldimir: Keepers of the Light", pkg:"eldimirkeepers", yt:"3RtMaeiSxco", status:"live", app:false, langs:true,
    title:"Eldimir: Keepers of the Light – 3D Tower Defense Game for Android",
    genre:["Tower defense","Strategy"],
    meta:"A funny, gentle 3D tower defense game for Android: 14 chapters, 8 towers with upgrade choices, a wizard, a very good snail, and bosses who are redeemed, not destroyed."},
@@ -40,7 +40,7 @@ const GAMES = [
    title:"Lil' Ribbit 2: The Great Giggle Heist – 3D Frog Platformer for Android",
    genre:["Platformer","Adventure","Kids"],
    meta:"A big, silly 3D frog platformer for Android: 10 worlds, 30 levels, 10 bosses and 12 hats. Rescue the tadpoles and stop Snivelwart the sneezing toad wizard."},
-  {id:"lil-ribbit-2d", name:"Lil' Ribbit 2D: Big Adventure", pkg:"lilribbit2d", yt:"fQJMmAGTXGY", status:"later", app:false,
+  {id:"lil-ribbit-2d", name:"Lil' Ribbit 2D: Big Adventure", pkg:"lilribbit2d", yt:"fQJMmAGTXGY", status:"later", app:false, langs:true,
    title:"Lil' Ribbit 2D: Big Adventure – Frog Platformer for Kids on Android",
    genre:["Platformer","Adventure","Kids"],
    meta:"A side-scrolling frog platformer for kids on Android: 15 levels, 5 worlds, 5 silly bosses and 75 baby Wigglets to rescue. Dress up your frog with hats and real-frog colours."},
@@ -276,11 +276,12 @@ function page(g) {
 ${tut.eps.map(([id,t],i) => `<li><button class="vid" aria-label="Play episode ${i+1}: ${esc(t)}" data-yt="${id}"><img alt="" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" loading="lazy"><span class="pl"></span></button><span class="tt"><b>${i+1}.</b> ${esc(t)}</span></li>`).join("\n")}
 </ol>
 </section>` : "";
+  const LANG_GAMES = GAMES.filter(o => o.langs);
   const langs = g.langs
     ? `<section class="langs"><h2>🌍 Plays in ${LANGS.length} languages</h2>
 <p>${esc(g.name)} picks your phone's language by itself, or choose one in Settings. More languages are on the way.</p>
 <ul class="lang-list">${LANGS.map(([c,en,own]) => `<li lang="${c}"${own!==en?` title="${esc(en)}"`:""}>${esc(own)}</li>`).join("")}</ul></section>`
-    : `<p class="langs-soon">🌍 More languages are coming to ${esc(g.name)} soon. <a href="../lil-ribbit/">Lil' Ribbit</a> and <a href="../pip/">Pip &amp; the Mumblewood</a> already play in ${LANGS.length}.</p>`;
+    : `<p class="langs-soon">🌍 More languages are coming to ${esc(g.name)} soon. ${LANG_GAMES.map(o => `<a href="../${o.id}/">${esc(o.name)}</a>`).join(", ").replace(/, ([^,]*)$/, " and $1")} already play in ${LANGS.length}.</p>`;
   const others = GAMES.filter(o => o !== g).map(o => `<li><a href="../${o.id}/">${esc(o.name)}</a> – ${esc(o.genre[0].toLowerCase())}</li>`).join("");
   return `<!doctype html>
 <html lang="en">
