@@ -84,6 +84,7 @@ footer{font-size:.9rem;color:var(--soft);margin-top:1.5rem}
 .copy button.alt{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
 .copy button.done{background:var(--soon-bg);color:var(--soon);box-shadow:none}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}
+.tools .dl{font-size:.9rem;font-weight:600;padding:.4rem .9rem;border-radius:999px;text-decoration:none;box-shadow:inset 0 0 0 2px var(--accent)}
 @media print{.top,.gnav,.jump,.copy,.code,.how,.tools,.more,footer{display:none!important}body{background:#fff;color:#000}.week{break-inside:avoid;border-color:#999}}
 </style>
 </head>
@@ -94,8 +95,9 @@ footer{font-size:.9rem;color:var(--soft);margin-top:1.5rem}
 <p class="lead">36 weekly lists for each grade from Kindergarten to 5th grade. Each week practices one spelling pattern, the way most phonics programs move through the year, and every ninth week reviews the hardest words from the eight before it.</p>
 <section class="how"><h2>How to load a list into Spelling Quest</h2>
 <ol><li>Tap <b>Copy code</b> under the week you want.</li>
-<li>In the Spelling Quest app, open <b>Word Lists</b> and tap <b>📥 Add from code</b>.</li>
-<li>Paste, then tap <b>Add list</b>. It arrives already named, like “Grade 2 - week 5”.</li></ol>
+<li>In the Spelling Quest app, open <b>Word Lists</b> and tap <b>📥 Import lists</b> (<b>Add from code</b> in older versions).</li>
+<li>Paste, then tap <b>Add</b>. It arrives already named, like “Grade 2 - week 5”.</li></ol>
+<p><b>Whole year at once</b> (Spelling Quest 1.1 or newer): tap <b>Copy all 36 codes</b> and paste them all in one go, or download the grade's text file and use <b>📂 Open a file</b> on the Import lists screen.</p>
 <p>Or tap <b>Copy words</b> and paste them into <b>➕ New list</b>, where you can edit the words and add a sentence after a dash (<i>chain - The dog pulled on its chain.</i>) to have it read aloud.</p></section>
 <ul class="grades">
 <li><a href="grade-k/"><b>Kindergarten</b><span>5 words a week · 160 words in all</span><span>Short vowel word families, first sight words, color and number words, and first digraphs.</span><i>Week 1: cat, hat, bat, sat, mat…</i></a></li>
@@ -110,6 +112,7 @@ footer{font-size:.9rem;color:var(--soft);margin-top:1.5rem}
 </main>
 <script>function cp(t,b){const ok=()=>{const o=b.textContent;b.textContent="Copied!";b.classList.add("done");setTimeout(()=>{b.textContent=o;b.classList.remove("done")},1600)};if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(t).then(ok,()=>fb(t,ok));else fb(t,ok)}
 function fb(t,ok){const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(e){prompt("Copy this:",t)}a.remove()}
-document.addEventListener("click",e=>{const b=e.target.closest("button[data-c]");if(!b)return;const w=b.closest(".week");cp(b.dataset.c==="code"?w.dataset.code:w.dataset.words.split(" ").join("\n"),b)});</script>
+document.addEventListener("click",e=>{const a=e.target.closest("button[data-all]");if(a){cp([...document.querySelectorAll(".week")].map(w=>w.dataset.code).join("
+"),a);return}const b=e.target.closest("button[data-c]");if(!b)return;const w=b.closest(".week");cp(b.dataset.c==="code"?w.dataset.code:w.dataset.words.split(" ").join("\n"),b)});</script>
 </body>
 </html>

@@ -51,16 +51,18 @@ const PAGE_CSS = `
 .copy button.alt{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
 .copy button.done{background:var(--soon-bg);color:var(--soon);box-shadow:none}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}
+.tools .dl{font-size:.9rem;font-weight:600;padding:.4rem .9rem;border-radius:999px;text-decoration:none;box-shadow:inset 0 0 0 2px var(--accent)}
 @media print{.top,.gnav,.jump,.copy,.code,.how,.tools,.more,footer{display:none!important}body{background:#fff;color:#000}.week{break-inside:avoid;border-color:#999}}
 `;
 const COPY_JS = `function cp(t,b){const ok=()=>{const o=b.textContent;b.textContent="Copied!";b.classList.add("done");setTimeout(()=>{b.textContent=o;b.classList.remove("done")},1600)};if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(t).then(ok,()=>fb(t,ok));else fb(t,ok)}
 function fb(t,ok){const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(e){prompt("Copy this:",t)}a.remove()}
-document.addEventListener("click",e=>{const b=e.target.closest("button[data-c]");if(!b)return;const w=b.closest(".week");cp(b.dataset.c==="code"?w.dataset.code:w.dataset.words.split(" ").join("\\n"),b)});`;
+document.addEventListener("click",e=>{const a=e.target.closest("button[data-all]");if(a){cp([...document.querySelectorAll(".week")].map(w=>w.dataset.code).join("\n"),a);return}const b=e.target.closest("button[data-c]");if(!b)return;const w=b.closest(".week");cp(b.dataset.c==="code"?w.dataset.code:w.dataset.words.split(" ").join("\\n"),b)});`;
 
 const HOW = (app, ex = "Grade 2 - week 5") => `<section class="how"><h2>How to load a list into Spelling Quest</h2>
 <ol><li>Tap <b>Copy code</b> under the week you want.</li>
-<li>In ${app}, open <b>Word Lists</b> and tap <b>📥 Add from code</b>.</li>
-<li>Paste, then tap <b>Add list</b>. It arrives already named, like “${ex}”.</li></ol>
+<li>In ${app}, open <b>Word Lists</b> and tap <b>📥 Import lists</b> (<b>Add from code</b> in older versions).</li>
+<li>Paste, then tap <b>Add</b>. It arrives already named, like “${ex}”.</li></ol>
+<p><b>Whole year at once</b> (Spelling Quest 1.1 or newer): tap <b>Copy all 36 codes</b> and paste them all in one go, or download the grade's text file and use <b>📂 Open a file</b> on the Import lists screen.</p>
 <p>Or tap <b>Copy words</b> and paste them into <b>➕ New list</b>, where you can edit the words and add a sentence after a dash (<i>chain - The dog pulled on its chain.</i>) to have it read aloud.</p></section>`;
 
 export function buildSpellingLists({ SITE, esc, CSS, today }) {
@@ -119,7 +121,10 @@ ${foot("../../")}`);
     const title = `${gname} Spelling Lists – 36 Weeks of Free Weekly Word Lists`;
     const desc = `Free ${gname.toLowerCase()} spelling words for the whole school year: 36 weekly lists of ${g.size} words, by phonics pattern, with review weeks. ${g.blurb}`;
     const label = g.short === "K" ? "Kindergarten" : `Grade ${g.short}`;
+    const fname = `spelling-lists-${g.short === "K" ? "kindergarten" : "grade-" + g.short}.txt`;
     fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, fname), `# Spelling lists: ${gname}, 36 weeks\n# From spaqigames.github.io/spelling-quest/lists. In Spelling Quest: Word Lists > Import lists > Open a file.\n\n` +
+      weeks.map((w) => `# ${label} - week ${w.n}\n${w.words.join("\n")}\n`).join("\n"));
     fs.writeFileSync(path.join(dir, "index.html"), `${head(title, desc, url, "../../../")}
 <nav class="top"><a href="../">← All grades</a></nav>
 <main>
@@ -127,7 +132,7 @@ ${foot("../../")}`);
 <p class="lead">36 weeks of ${g.size}-word lists. ${esc(g.blurb)}</p>
 ${gnav(g, "../../../")}
 ${HOW('<a href="../../">Spelling Quest</a>', `${label} - week 1`)}
-<div class="tools"><button class="copy-print" onclick="print()" style="font:inherit;font-weight:600;padding:.4rem .9rem;border-radius:999px;border:0;cursor:pointer;background:var(--accent);color:var(--accent-ink)">🖨️ Print all 36 weeks</button></div>
+<div class="tools copy"><button data-all="1">📋 Copy all 36 codes</button><a class="dl" href="${fname}" download>⬇️ Download as a text file</a><button class="alt" onclick="print()">🖨️ Print all 36 weeks</button></div>
 <ul class="jump" aria-label="Weeks">${weeks.map((w) => `<li><a href="#week-${w.n}"${w.review ? ' class="r" title="Review week"' : ""}>${w.n}</a></li>`).join("")}</ul>
 ${weeks.map((w) => {
   const code = encodeList(`${label} - Week ${w.n}`, w.words);

@@ -84,6 +84,7 @@ footer{font-size:.9rem;color:var(--soft);margin-top:1.5rem}
 .copy button.alt{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
 .copy button.done{background:var(--soon-bg);color:var(--soon);box-shadow:none}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}
+.tools .dl{font-size:.9rem;font-weight:600;padding:.4rem .9rem;border-radius:999px;text-decoration:none;box-shadow:inset 0 0 0 2px var(--accent)}
 @media print{.top,.gnav,.jump,.copy,.code,.how,.tools,.more,footer{display:none!important}body{background:#fff;color:#000}.week{break-inside:avoid;border-color:#999}}
 </style>
 </head>
@@ -95,10 +96,11 @@ footer{font-size:.9rem;color:var(--soft);margin-top:1.5rem}
 <nav class="gnav" aria-label="Grades"><a href="../../../spelling-quest/lists/grade-k/">Kindergarten</a><a href="../../../spelling-quest/lists/grade-1/">1st Grade</a><a href="../../../spelling-quest/lists/grade-2/">2nd Grade</a><a href="../../../spelling-quest/lists/grade-3/" class="on" aria-current="page">3rd Grade</a><a href="../../../spelling-quest/lists/grade-4/">4th Grade</a><a href="../../../spelling-quest/lists/grade-5/">5th Grade</a></nav>
 <section class="how"><h2>How to load a list into Spelling Quest</h2>
 <ol><li>Tap <b>Copy code</b> under the week you want.</li>
-<li>In <a href="../../">Spelling Quest</a>, open <b>Word Lists</b> and tap <b>📥 Add from code</b>.</li>
-<li>Paste, then tap <b>Add list</b>. It arrives already named, like “Grade 3 - week 1”.</li></ol>
+<li>In <a href="../../">Spelling Quest</a>, open <b>Word Lists</b> and tap <b>📥 Import lists</b> (<b>Add from code</b> in older versions).</li>
+<li>Paste, then tap <b>Add</b>. It arrives already named, like “Grade 3 - week 1”.</li></ol>
+<p><b>Whole year at once</b> (Spelling Quest 1.1 or newer): tap <b>Copy all 36 codes</b> and paste them all in one go, or download the grade's text file and use <b>📂 Open a file</b> on the Import lists screen.</p>
 <p>Or tap <b>Copy words</b> and paste them into <b>➕ New list</b>, where you can edit the words and add a sentence after a dash (<i>chain - The dog pulled on its chain.</i>) to have it read aloud.</p></section>
-<div class="tools"><button class="copy-print" onclick="print()" style="font:inherit;font-weight:600;padding:.4rem .9rem;border-radius:999px;border:0;cursor:pointer;background:var(--accent);color:var(--accent-ink)">🖨️ Print all 36 weeks</button></div>
+<div class="tools copy"><button data-all="1">📋 Copy all 36 codes</button><a class="dl" href="spelling-lists-grade-3.txt" download>⬇️ Download as a text file</a><button class="alt" onclick="print()">🖨️ Print all 36 weeks</button></div>
 <ul class="jump" aria-label="Weeks"><li><a href="#week-1">1</a></li><li><a href="#week-2">2</a></li><li><a href="#week-3">3</a></li><li><a href="#week-4">4</a></li><li><a href="#week-5">5</a></li><li><a href="#week-6">6</a></li><li><a href="#week-7">7</a></li><li><a href="#week-8">8</a></li><li><a href="#week-9" class="r" title="Review week">9</a></li><li><a href="#week-10">10</a></li><li><a href="#week-11">11</a></li><li><a href="#week-12">12</a></li><li><a href="#week-13">13</a></li><li><a href="#week-14">14</a></li><li><a href="#week-15">15</a></li><li><a href="#week-16">16</a></li><li><a href="#week-17">17</a></li><li><a href="#week-18" class="r" title="Review week">18</a></li><li><a href="#week-19">19</a></li><li><a href="#week-20">20</a></li><li><a href="#week-21">21</a></li><li><a href="#week-22">22</a></li><li><a href="#week-23">23</a></li><li><a href="#week-24">24</a></li><li><a href="#week-25">25</a></li><li><a href="#week-26">26</a></li><li><a href="#week-27" class="r" title="Review week">27</a></li><li><a href="#week-28">28</a></li><li><a href="#week-29">29</a></li><li><a href="#week-30">30</a></li><li><a href="#week-31">31</a></li><li><a href="#week-32">32</a></li><li><a href="#week-33">33</a></li><li><a href="#week-34">34</a></li><li><a href="#week-35">35</a></li><li><a href="#week-36" class="r" title="Review week">36</a></li></ul>
 <section class="week" id="week-1" data-code="SPELL2-BWML80FCIJSOD9TGHN5N2P5XKCJMZYL5EA60LVMB04ADFD0GA9MZJ2U95CC1JOUU0YZDWGE414HOMB4LZS3U5I0PRNZV87TEEGQXNQHVBAOVXGNOM" data-words="crash chest drink plump blond trust swift scrap sketch clock thick trunk stick fresh shrimp">
 <h2>Week 1 <small>· Short vowels</small></h2>
@@ -285,6 +287,7 @@ footer{font-size:.9rem;color:var(--soft);margin-top:1.5rem}
 </main>
 <script>function cp(t,b){const ok=()=>{const o=b.textContent;b.textContent="Copied!";b.classList.add("done");setTimeout(()=>{b.textContent=o;b.classList.remove("done")},1600)};if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(t).then(ok,()=>fb(t,ok));else fb(t,ok)}
 function fb(t,ok){const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(e){prompt("Copy this:",t)}a.remove()}
-document.addEventListener("click",e=>{const b=e.target.closest("button[data-c]");if(!b)return;const w=b.closest(".week");cp(b.dataset.c==="code"?w.dataset.code:w.dataset.words.split(" ").join("\n"),b)});</script>
+document.addEventListener("click",e=>{const a=e.target.closest("button[data-all]");if(a){cp([...document.querySelectorAll(".week")].map(w=>w.dataset.code).join("
+"),a);return}const b=e.target.closest("button[data-c]");if(!b)return;const w=b.closest(".week");cp(b.dataset.c==="code"?w.dataset.code:w.dataset.words.split(" ").join("\n"),b)});</script>
 </body>
 </html>

@@ -1,0 +1,254 @@
+# Spelling lists: Kindergarten, 36 weeks
+# From spaqigames.github.io/spelling-quest/lists. In Spelling Quest: Word Lists > Import lists > Open a file.
+
+# Kindergarten - week 1
+cat
+hat
+bat
+sat
+mat
+
+# Kindergarten - week 2
+can
+man
+fan
+pan
+ran
+
+# Kindergarten - week 3
+dad
+bag
+map
+cap
+had
+
+# Kindergarten - week 4
+sit
+hit
+big
+pig
+dig
+
+# Kindergarten - week 5
+fin
+pin
+win
+lip
+him
+
+# Kindergarten - week 6
+hot
+pot
+dog
+log
+top
+
+# Kindergarten - week 7
+mom
+box
+fox
+hop
+not
+
+# Kindergarten - week 8
+the
+a
+to
+and
+is
+
+# Kindergarten - week 9
+cat
+dad
+fin
+mom
+can
+
+# Kindergarten - week 10
+cup
+pup
+bug
+rug
+sun
+
+# Kindergarten - week 11
+run
+fun
+bus
+mud
+hug
+
+# Kindergarten - week 12
+bed
+red
+men
+hen
+pet
+
+# Kindergarten - week 13
+get
+wet
+leg
+yes
+web
+
+# Kindergarten - week 14
+it
+in
+he
+we
+up
+
+# Kindergarten - week 15
+me
+be
+see
+my
+you
+
+# Kindergarten - week 16
+jam
+kid
+mop
+nut
+net
+
+# Kindergarten - week 17
+go
+no
+so
+look
+said
+
+# Kindergarten - week 18
+cup
+bed
+it
+jam
+run
+
+# Kindergarten - week 19
+blue
+green
+black
+pink
+white
+
+# Kindergarten - week 20
+one
+two
+three
+four
+five
+
+# Kindergarten - week 21
+six
+seven
+eight
+nine
+ten
+
+# Kindergarten - week 22
+ship
+shop
+fish
+wish
+dish
+
+# Kindergarten - week 23
+chin
+chop
+much
+rich
+chip
+
+# Kindergarten - week 24
+this
+that
+them
+then
+with
+
+# Kindergarten - week 25
+was
+are
+have
+they
+of
+
+# Kindergarten - week 26
+like
+come
+here
+she
+what
+
+# Kindergarten - week 27
+green
+seven
+chin
+have
+three
+
+# Kindergarten - week 28
+bell
+hill
+doll
+kiss
+mess
+
+# Kindergarten - week 29
+duck
+back
+sock
+kick
+neck
+
+# Kindergarten - week 30
+stop
+frog
+sled
+clap
+drum
+
+# Kindergarten - week 31
+for
+from
+all
+out
+down
+
+# Kindergarten - week 32
+make
+ride
+home
+cute
+game
+
+# Kindergarten - week 33
+sing
+ring
+king
+wing
+thing
+
+# Kindergarten - week 34
+good
+play
+jump
+help
+funny
+
+# Kindergarten - week 35
+where
+there
+who
+into
+saw
+
+# Kindergarten - week 36
+bell
+stop
+make
+funny
+duck
