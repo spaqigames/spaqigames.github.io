@@ -207,8 +207,8 @@ const GAMES = [
    text:"Beat monsters with your times tables! Plus division, skip counting, Roman numerals and fractions."},
   {id:"spelling-quest", name:"Spelling Quest", pkg:"spellingquest", yt:"YDxxuSoBavQ", status:"soon",
    text:"Practice this week's spelling list: hear each word, then spell it. Share lists with a code."},
-  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon",
-   text:"Learn the presidents in order, the 13 colonies, the Bill of Rights and more."}
+  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", langs:"English & Español",
+   text:"Learn the presidents in order, the 13 colonies, the Bill of Rights, the founding documents and more."}
 ];
 const PLAY_ICON='<svg viewBox="0 0 24 24"><path d="M4 2.6v18.8c0 .4.4.7.8.5L21 12.5c.4-.2.4-.8 0-1L4.8 2.1c-.4-.2-.8.1-.8.5Z"/></svg>';
 const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
@@ -226,7 +226,7 @@ for (const g of GAMES) {
     : g.status==="live"
     ? `<a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.spaqigames.${g.pkg}" target="_blank" rel="noopener">${PLAY_ICON}Get it on Google Play</a>`
     : `<a class="btn btn-beta" href="${GROUP}" target="_blank" rel="noopener">${BETA_ICON}Become a beta tester</a>`;
-  el.innerHTML = `${video}<div class="body"><div class="head"><img src="img/${g.id}.png" alt=""><div><h3><a href="${g.id}/">${esc(g.name)}</a></h3><span class="tag ${tags[g.status][1]}">${tags[g.status][0]}</span>${g.langs ? `<span class="tag lang">🌍 ${g.langs} languages</span>` : ""}</div></div><p>${esc(g.text)}</p><div class="acts">${play}<a class="muted" href="${g.id}/">More about ${esc(g.name)} →</a></div>${g.status==="live"||g.status==="coming" ? "" : `<p class="beta-link">Joined the beta group? <a href="${testHref(g)}" target="_blank" rel="noopener">Install the beta →</a></p>`}</div>`;
+  el.innerHTML = `${video}<div class="body"><div class="head"><img src="img/${g.id}.png" alt=""><div><h3><a href="${g.id}/">${esc(g.name)}</a></h3><span class="tag ${tags[g.status][1]}">${tags[g.status][0]}</span>${g.langs ? `<span class="tag lang">🌍 ${typeof g.langs === "number" ? g.langs + " languages" : g.langs}</span>` : ""}</div></div><p>${esc(g.text)}</p><div class="acts">${play}<a class="muted" href="${g.id}/">More about ${esc(g.name)} →</a></div>${g.status==="live"||g.status==="coming" ? "" : `<p class="beta-link">Joined the beta group? <a href="${testHref(g)}" target="_blank" rel="noopener">Install the beta →</a></p>`}</div>`;
   document.getElementById(g.status).appendChild(el);
 }
 for (const id of ["soon","later","coming"]) if (!document.getElementById(id).children.length)

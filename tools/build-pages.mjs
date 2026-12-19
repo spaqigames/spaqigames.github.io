@@ -142,12 +142,14 @@ const GAMES = [
    extra:`<section class="how" style="margin:18px 0;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)"><h2 style="margin:0 0 .3rem;font-size:1.15rem">📝 Free spelling lists for the whole school year</h2><p style="margin:.3rem 0">36 weekly lists for every grade from Kindergarten to 5th grade, sorted by phonics pattern, with review weeks. Copy any list into Spelling Quest in two taps.</p><p style="margin:.3rem 0"><a href="lists/"><b>See all the lists →</b></a> &nbsp;<a href="lists/grade-k/">K</a> · <a href="lists/grade-1/">1st</a> · <a href="lists/grade-2/">2nd</a> · <a href="lists/grade-3/">3rd</a> · <a href="lists/grade-4/">4th</a> · <a href="lists/grade-5/">5th</a></p></section>`,
    links:[["lists/","Free spelling lists"]],
    meta:"Practice this week's spelling list: hear each word read aloud, then spell it. Teacher and parent word lists with share codes, plus Dolch and Fry sight words."},
-  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", app:false,
+  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", app:false, langs:["en","es"],
    title:"Liberty Quest – U.S. Presidents and American History Quiz",
    genre:["Educational","Trivia","History"],
-   meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, amendments and key dates of American history. Quiz game for students on Android."},];
+   meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, the Constitution and other founding documents, and key dates of American history. Quiz game for students on Android, in English or Spanish."},];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
+// langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
+const gameLangs = g => g.langs === true ? LANGS : Array.isArray(g.langs) ? LANGS.filter(l => g.langs.includes(l[0])) : [];
 const LANGS = [["en","English","English"],["es","Spanish","Español"],["pt","Portuguese","Português"],["fr","French","Français"],["de","German","Deutsch"],
   ["it","Italian","Italiano"],["nl","Dutch","Nederlands"],["pl","Polish","Polski"],["hr","Croatian","Hrvatski"],["sq","Albanian","Shqip"],["el","Greek","Ελληνικά"],["tr","Turkish","Türkçe"],
   ["ru","Russian","Русский"],["id","Indonesian","Bahasa Indonesia"],["fil","Filipino","Filipino"],["vi","Vietnamese","Tiếng Việt"],["th","Thai","ไทย"],
@@ -249,7 +251,7 @@ function page(g) {
     operatingSystem:"Android",
     applicationCategory: g.app ? g.category : "GameApplication",
     ...(g.app ? {} : {genre: g.genre, gamePlatform:"Android"}),
-    ...(g.langs ? {inLanguage: LANGS.map(l => l[0])} : {}),
+    ...(g.langs ? {inLanguage: gameLangs(g).map(l => l[0])} : {}),
     author:{"@type":"Organization", name:"SpaqiGames", url:`${SITE}/`},
     publisher:{"@type":"Organization", name:"SpaqiGames", url:`${SITE}/`},
     ...(g.status==="live" ? {installUrl: playUrl(g), offers:{"@type":"Offer", price:g.price ?? "0", priceCurrency:"USD"}} : {}),
@@ -276,11 +278,12 @@ function page(g) {
 ${tut.eps.map(([id,t],i) => `<li><button class="vid" aria-label="Play episode ${i+1}: ${esc(t)}" data-yt="${id}"><img alt="" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" loading="lazy"><span class="pl"></span></button><span class="tt"><b>${i+1}.</b> ${esc(t)}</span></li>`).join("\n")}
 </ol>
 </section>` : "";
-  const LANG_GAMES = GAMES.filter(o => o.langs);
+  const LANG_GAMES = GAMES.filter(o => o.langs === true);
+  const GL = gameLangs(g);
   const langs = g.langs
-    ? `<section class="langs"><h2>🌍 Plays in ${LANGS.length} languages</h2>
+    ? `<section class="langs"><h2>🌍 Plays in ${GL.length === 2 ? GL.map(l => l[1]).join(" and ") : GL.length + " languages"}</h2>
 <p>${esc(g.name)} picks your phone's language by itself, or choose one in Settings. More languages are on the way.</p>
-<ul class="lang-list">${LANGS.map(([c,en,own]) => `<li lang="${c}"${own!==en?` title="${esc(en)}"`:""}>${esc(own)}</li>`).join("")}</ul></section>`
+<ul class="lang-list">${GL.map(([c,en,own]) => `<li lang="${c}"${own!==en?` title="${esc(en)}"`:""}>${esc(own)}</li>`).join("")}</ul></section>`
     : `<p class="langs-soon">🌍 More languages are coming to ${esc(g.name)} soon. ${LANG_GAMES.map(o => `<a href="../${o.id}/">${esc(o.name)}</a>`).join(", ").replace(/, ([^,]*)$/, " and $1")} already play in ${LANGS.length}.</p>`;
   const others = GAMES.filter(o => o !== g).map(o => `<li><a href="../${o.id}/">${esc(o.name)}</a> – ${esc(o.genre[0].toLowerCase())}</li>`).join("");
   return `<!doctype html>
