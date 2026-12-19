@@ -131,7 +131,8 @@ const GAMES = [
   {id:"clock-coin", name:"Clock & Coin Quest", pkg:"clockcoin", yt:"Hl0NF5yAcUU", status:"later", app:false,
    title:"Clock & Coin Quest – Learn to Tell Time and Count Money",
    genre:["Educational","Math","Kids"],
-   meta:"Learn to tell time and count money with real clocks and real U.S. coins and bills. Set the clock, shop with coins and make change, with questions read aloud. A kids' math game on Android."},
+   langs:["en","es","pt","fr","de","it","nl","el","hr","sq","fi","et","lv","lt","sk","sl"],
+   meta:"Learn to tell time and count money with real clocks, coins and bills: U.S. dollars, euros, pounds, pesos and more. Set the clock, shop with coins and make change, with questions read aloud. A kids' math game on Android."},
   {id:"times-quest", name:"Times Table Quest", pkg:"timesquest", yt:"nObLc8MQn_I", status:"soon", app:false,
    title:"Times Table Quest – Multiplication Practice Game for Kids",
    genre:["Educational","Math","Kids"],
@@ -149,11 +150,13 @@ const GAMES = [
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
-const gameLangs = g => g.langs === true ? LANGS : Array.isArray(g.langs) ? LANGS.filter(l => g.langs.includes(l[0])) : [];
+const gameLangs = g => g.langs === true ? LANGS : Array.isArray(g.langs) ? [...LANGS, ...MORE_LANGS].filter(l => g.langs.includes(l[0])) : [];
 const LANGS = [["en","English","English"],["es","Spanish","Español"],["pt","Portuguese","Português"],["fr","French","Français"],["de","German","Deutsch"],
   ["it","Italian","Italiano"],["nl","Dutch","Nederlands"],["pl","Polish","Polski"],["hr","Croatian","Hrvatski"],["sq","Albanian","Shqip"],["el","Greek","Ελληνικά"],["tr","Turkish","Türkçe"],
   ["ru","Russian","Русский"],["id","Indonesian","Bahasa Indonesia"],["fil","Filipino","Filipino"],["vi","Vietnamese","Tiếng Việt"],["th","Thai","ไทย"],
   ["hi","Hindi","हिन्दी"],["ar","Arabic","العربية"],["he","Hebrew","עברית"],["ja","Japanese","日本語"],["ko","Korean","한국어"],["zh-CN","Chinese (Simplified)","简体中文"],["zh-TW","Chinese (Traditional)","繁體中文"]];
+// Newer euro-zone languages (Clock & Coin first); a game lists them by code in langs.
+const MORE_LANGS = [["fi","Finnish","Suomi"],["et","Estonian","Eesti"],["lv","Latvian","Latviešu"],["lt","Lithuanian","Lietuvių"],["sk","Slovak","Slovenčina"],["sl","Slovenian","Slovenščina"]];
 
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
