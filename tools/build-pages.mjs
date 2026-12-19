@@ -108,7 +108,7 @@ const GAMES = [
    title:"Mach Strike – Fighter Jet Combat Game with 140+ Real Jets for Android",
    genre:["Action","Flight","Shooter"],
    meta:"Fly 140+ real fighter jets, bombers and drones: dogfight any air force, fly two campaigns and a near-future air war. 3D arcade jet combat for Android, plays offline."},
-  {id:"element-quest", name:"Element Quest", pkg:"elementquest", yt:"iMkUx6Yh_Vk", status:"later", app:false,
+  {id:"element-quest", name:"Element Quest", pkg:"elementquest", yt:"iMkUx6Yh_Vk", status:"later", app:false, langs:true,
    title:"Element Quest – Periodic Table Quiz and Atom Builder for Android",
    genre:["Educational","Trivia","Chemistry"],
    meta:"Learn the periodic table: element symbols, names, families and atoms, step by step. Atom builder, trends, daily challenge and custom class lists. Android."},
