@@ -73,6 +73,7 @@ const GAMES = [
    genre:["Productivity","Alarm clock","Calendar"],
    meta:"An Android alarm clock that rings at different times on different dates: shifts, flights, every-other-week trash day. Calendar, birthdays, holidays. No ads, no tracking."},
   {id:"scorebloom", name:"Scorebloom", pkg:"scorebloom", yt:"G2iwVVErqb0", status:"soon", app:true, category:"MultimediaApplication", price:"2.49",
+   langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl"],
    links:[["#tutorials","Video tutorials"],["guide.html","User guide"],["terms.html","Terms of use"]],
    tutorials:{list:"PLQL9aCaOWSgg", title:"Learn Scorebloom", note:"Nine short videos, from your first score to sharing it. There's no narration: on-screen captions walk you through each step while the music plays.", eps:[
      ["xjxTyVUxXrQ","Your first score in 2 minutes"],
