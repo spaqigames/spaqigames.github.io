@@ -52,7 +52,7 @@ const GAMES = [
    title:"Songbird Safari – Relaxing 3D Birdwatching Game with Real Bird Songs",
    genre:["Simulation","Educational","Nature"],
    meta:"A calm 3D birdwatching game for Android: six habitats, 62 real bird species of the northeastern US, real recorded bird songs, a field guide, birdsong sleep sounds and a bird alarm clock."},
-  {id:"frogeffects", name:"FrogEffects", pkg:"frogeffects", yt:"50kgJY3Cljk", status:"later", app:true, category:"EducationalApplication", langWhere:"About", langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl"],
+  {id:"frogeffects", name:"FrogEffects", pkg:"frogeffects", yt:"50kgJY3Cljk", status:"later", app:true, category:"EducationalApplication", langWhere:"About", langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"FrogEffects – 3D Frogs with Real Frog Calls and Facts",
    genre:["Education","Science","Animals"],
    meta:"Meet 52 species of frogs and toads in 3D on Android. Tap for facts, hear each species' real recorded call, take the frog quiz, and fall asleep or wake up to real frog calls. Great for kids and teachers."},
@@ -160,7 +160,7 @@ const LANGS = [["en","English","English"],["es","Spanish","Español"],["pt","Por
   ["ru","Russian","Русский"],["id","Indonesian","Bahasa Indonesia"],["fil","Filipino","Filipino"],["vi","Vietnamese","Tiếng Việt"],["th","Thai","ไทย"],
   ["hi","Hindi","हिन्दी"],["ar","Arabic","العربية"],["he","Hebrew","עברית"],["ja","Japanese","日本語"],["ko","Korean","한국어"],["zh-CN","Chinese (Simplified)","简体中文"],["zh-TW","Chinese (Traditional)","繁體中文"]];
 // Newer euro-zone languages (Clock & Coin first); a game lists them by code in langs.
-const MORE_LANGS = [["fi","Finnish","Suomi"],["et","Estonian","Eesti"],["lv","Latvian","Latviešu"],["lt","Lithuanian","Lietuvių"],["sk","Slovak","Slovenčina"],["sl","Slovenian","Slovenščina"]];
+const MORE_LANGS = [["fi","Finnish","Suomi"],["et","Estonian","Eesti"],["lv","Latvian","Latviešu"],["lt","Lithuanian","Lietuvių"],["sk","Slovak","Slovenčina"],["sl","Slovenian","Slovenščina"],["uk","Ukrainian","Українська"],["ur","Urdu","اردو"],["bn","Bengali","বাংলা"],["ms","Malay","Bahasa Melayu"],["sv","Swedish","Svenska"],["da","Danish","Dansk"],["nb","Norwegian","Norsk"],["ro","Romanian","Română"],["cs","Czech","Čeština"],["hu","Hungarian","Magyar"]];
 
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
