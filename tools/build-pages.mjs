@@ -15,7 +15,7 @@ const GAMES = [
   {id:"big-bass-chuck", name:"Big Bass Chuck", pkg:"bigbasschuck", yt:"lF2-GQLeyz8", status:"live", app:false,
    title:"Big Bass Chuck – 3D Fishing Game for Android",
    genre:["Fishing","Simulation","Sports"],
-   meta:"Free 3D fishing game for Android. Fish 250+ real places built from real maps, from Lake Erie to Loch Ness, with lake monsters, Sasquatch and plenty of jokes."},
+   meta:"Free 3D fishing game for Android. Fish 280+ real places built from real maps, from Lake Erie to Loch Ness, with lake monsters, Sasquatch and plenty of jokes."},
   {id:"wally", name:"Wally and the Wobblelands", pkg:"wally", yt:"Oy1qVvWPEck", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl"],
    title:"Wally and the Wobblelands – Retro Side-Scrolling Action RPG for Android",
    genre:["Action","Adventure","Platformer","RPG"],
