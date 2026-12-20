@@ -48,11 +48,11 @@ const GAMES = [
    title:"Capital Quest – US State Capitals Quiz Game for Android",
    genre:["Trivia","Educational","Geography"],
    meta:"Learn all 50 US state capitals on a real map, then world capitals and flags. Daily challenge, map quiz and custom quizzes for teachers and parents. Android, works offline."},
-  {id:"birdwatch", name:"Songbird Safari", pkg:"birdwatch", yt:"T767CXsbol0", status:"later", app:false,
+  {id:"birdwatch", name:"Songbird Safari", pkg:"birdwatch", yt:"T767CXsbol0", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl"],
    title:"Songbird Safari – Relaxing 3D Birdwatching Game with Real Bird Songs",
    genre:["Simulation","Educational","Nature"],
    meta:"A calm 3D birdwatching game for Android: six habitats, 62 real bird species of the northeastern US, real recorded bird songs, a field guide, birdsong sleep sounds and a bird alarm clock."},
-  {id:"frogeffects", name:"FrogEffects", pkg:"frogeffects", yt:"50kgJY3Cljk", status:"later", app:true, category:"EducationalApplication",
+  {id:"frogeffects", name:"FrogEffects", pkg:"frogeffects", yt:"50kgJY3Cljk", status:"later", app:true, category:"EducationalApplication", langWhere:"About", langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl"],
    title:"FrogEffects – 3D Frogs with Real Frog Calls and Facts",
    genre:["Education","Science","Animals"],
    meta:"Meet 52 species of frogs and toads in 3D on Android. Tap for facts, hear each species' real recorded call, take the frog quiz, and fall asleep or wake up to real frog calls. Great for kids and teachers."},
@@ -289,7 +289,7 @@ ${tut.eps.map(([id,t],i) => `<li><button class="vid" aria-label="Play episode ${
   const GL = gameLangs(g);
   const langs = g.langs
     ? `<section class="langs"><h2>🌍 Plays in ${GL.length === 2 ? GL.map(l => l[1]).join(" and ") : GL.length + " languages"}</h2>
-<p>${esc(g.name)} picks your phone's language by itself, or choose one in Settings. More languages are on the way.</p>
+<p>${esc(g.name)} picks your phone's language by itself, or choose one in ${esc(g.langWhere || 'Settings')}. More languages are on the way.</p>
 <ul class="lang-list">${GL.map(([c,en,own]) => `<li lang="${c}"${own!==en?` title="${esc(en)}"`:""}>${esc(own)}</li>`).join("")}</ul></section>`
     : `<p class="langs-soon">🌍 More languages are coming to ${esc(g.name)} soon. ${LANG_GAMES.map(o => `<a href="../${o.id}/">${esc(o.name)}</a>`).join(", ").replace(/, ([^,]*)$/, " and $1")} already play in ${LANGS.length}.</p>`;
   const others = GAMES.filter(o => o !== g).map(o => `<li><a href="../${o.id}/">${esc(o.name)}</a> – ${esc(o.genre[0].toLowerCase())}</li>`).join("");
