@@ -12,7 +12,7 @@ const YT_CHANNEL = "https://www.youtube.com/channel/UCo7da2hQ9MoqaId3OvBrw-Q";
 
 // title = what shows in Google results: game name + the words people search for.
 const GAMES = [
-  {id:"big-bass-chuck", name:"Big Bass Chuck", pkg:"bigbasschuck", yt:"lF2-GQLeyz8", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl"],
+  {id:"big-bass-chuck", name:"Big Bass Chuck", pkg:"bigbasschuck", yt:"lF2-GQLeyz8", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"Big Bass Chuck – 3D Fishing Game for Android",
    genre:["Fishing","Simulation","Sports"],
    meta:"Free 3D fishing game for Android. Fish 280+ real places built from real maps, from Lake Erie to Loch Ness, with lake monsters, Sasquatch and plenty of jokes."},
@@ -48,7 +48,7 @@ const GAMES = [
    title:"Capital Quest – US State Capitals Quiz Game for Android",
    genre:["Trivia","Educational","Geography"],
    meta:"Learn all 50 US state capitals on a real map, then world capitals and flags. Daily challenge, map quiz and custom quizzes for teachers and parents. Android, works offline."},
-  {id:"birdwatch", name:"Songbird Safari", pkg:"birdwatch", yt:"T767CXsbol0", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl"],
+  {id:"birdwatch", name:"Songbird Safari", pkg:"birdwatch", yt:"T767CXsbol0", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"Songbird Safari – Relaxing 3D Birdwatching Game with Real Bird Songs",
    genre:["Simulation","Educational","Nature"],
    meta:"A calm 3D birdwatching game for Android: six habitats, 62 real bird species of the northeastern US, real recorded bird songs, a field guide, birdsong sleep sounds and a bird alarm clock."},
