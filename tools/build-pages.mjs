@@ -32,7 +32,7 @@ const GAMES = [
    title:"Eldimir & Mossback – 3D Wizard Adventure Game for Android",
    genre:["Adventure","Action"],
    meta:"A magical, funny 3D adventure for Android: an old wizard and his dog-sized snail bring the light back to an enchanted forest. 14 chapters, 5 bosses, Christian faith themes."},
-  {id:"lil-ribbit", name:"Lil' Ribbit", pkg:"lilribbit", yt:"N5pKOyZUUV8", status:"live", app:false, langs:true,
+  {id:"lil-ribbit", name:"Lil' Ribbit", pkg:"lilribbit", yt:"N5pKOyZUUV8", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"Lil' Ribbit – 3D Frog Pet Game for Kids on Android",
    genre:["Virtual pet","Casual","Kids"],
    meta:"A 3D virtual pet game for kids on Android: hatch an egg, raise a tadpole and grow your own silly frog. Your pet never dies. Pond Adventure, mini-games and 40 jokes."},
@@ -285,13 +285,13 @@ function page(g) {
 ${tut.eps.map(([id,t],i) => `<li><button class="vid" aria-label="Play episode ${i+1}: ${esc(t)}" data-yt="${id}"><img alt="" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" loading="lazy"><span class="pl"></span></button><span class="tt"><b>${i+1}.</b> ${esc(t)}</span></li>`).join("\n")}
 </ol>
 </section>` : "";
-  const LANG_GAMES = GAMES.filter(o => o.langs === true);
+  const LANG_GAMES = GAMES.filter(o => gameLangs(o).length >= LANGS.length);
   const GL = gameLangs(g);
   const langs = g.langs
     ? `<section class="langs"><h2>🌍 Plays in ${GL.length === 2 ? GL.map(l => l[1]).join(" and ") : GL.length + " languages"}</h2>
 <p>${esc(g.name)} picks your phone's language by itself, or choose one in ${esc(g.langWhere || 'Settings')}. More languages are on the way.</p>
 <ul class="lang-list">${GL.map(([c,en,own]) => `<li lang="${c}"${own!==en?` title="${esc(en)}"`:""}>${esc(own)}</li>`).join("")}</ul></section>`
-    : `<p class="langs-soon">🌍 More languages are coming to ${esc(g.name)} soon. ${LANG_GAMES.map(o => `<a href="../${o.id}/">${esc(o.name)}</a>`).join(", ").replace(/, ([^,]*)$/, " and $1")} already play in ${LANGS.length}.</p>`;
+    : `<p class="langs-soon">🌍 More languages are coming to ${esc(g.name)} soon. ${LANG_GAMES.map(o => `<a href="../${o.id}/">${esc(o.name)}</a>`).join(", ").replace(/, ([^,]*)$/, " and $1")} already play in ${LANGS.length} or more.</p>`;
   const others = GAMES.filter(o => o !== g).map(o => `<li><a href="../${o.id}/">${esc(o.name)}</a> – ${esc(o.genre[0].toLowerCase())}</li>`).join("");
   return `<!doctype html>
 <html lang="en">
