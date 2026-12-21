@@ -28,7 +28,7 @@ const GAMES = [
    title:"Pip & the Mumblewood – Funny Wizard Adventure Game for Android",
    genre:["Adventure","Action","Puzzle"],
    meta:"A funny top-down wizard adventure for Android: 14 chapters of dungeons, puzzles and boss fights, five spells, dance-offs and a stolen moon. Plays offline."},
-  {id:"eldimir", name:"Eldimir & Mossback", pkg:"eldimir", yt:"nrk4Mkl9e9g", status:"live", app:false, langs:true,
+  {id:"eldimir", name:"Eldimir & Mossback", pkg:"eldimir", yt:"nrk4Mkl9e9g", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"Eldimir & Mossback – 3D Wizard Adventure Game for Android",
    genre:["Adventure","Action"],
    meta:"A magical, funny 3D adventure for Android: an old wizard and his dog-sized snail bring the light back to an enchanted forest. 14 chapters, 5 bosses, Christian faith themes."},
