@@ -24,7 +24,7 @@ const GAMES = [
    title:"Eldimir: Keepers of the Light – 3D Tower Defense Game for Android",
    genre:["Tower defense","Strategy"],
    meta:"A funny, gentle 3D tower defense game for Android: 14 chapters, 8 towers with upgrade choices, a wizard, a very good snail, and bosses who are redeemed, not destroyed."},
-  {id:"pip", name:"Pip & the Mumblewood", pkg:"pipwizard", yt:"-UE1Xa0MGX8", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl"],
+  {id:"pip", name:"Pip & the Mumblewood", pkg:"pipwizard", yt:"-UE1Xa0MGX8", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"Pip & the Mumblewood – Funny Wizard Adventure Game for Android",
    genre:["Adventure","Action","Puzzle"],
    meta:"A funny top-down wizard adventure for Android: 14 chapters of dungeons, puzzles and boss fights, five spells, dance-offs and a stolen moon. Plays offline."},
