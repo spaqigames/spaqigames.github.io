@@ -363,3 +363,21 @@ ${urls.map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join(
 </urlset>
 `);
 console.log(`built ${GAMES.length} game pages + sitemap.xml`);
+
+// Home page: keep the card badges (langs:N) and the "now play in X to Y languages" line in step with GAMES above.
+{
+  const { readFileSync: rd, writeFileSync: wr } = await import('node:fs');
+  const home = new URL('../index.html', import.meta.url);
+  let s = rd(home, 'utf8');
+  const counts = [];
+  for (const g of GAMES) {
+    const n = gameLangs(g).length;
+    if (n < 2) continue;
+    const re = new RegExp(`(\\{id:"${g.id}",[^\\n]*?langs:)\\d+`);
+    if (!re.test(s)) { if (n > 2) console.warn('home page: no langs count for', g.id); continue; }
+    s = s.replace(re, `$1${n}`);
+    if (n >= LANGS.length) counts.push(n);
+  }
+  s = s.replace(/now play in \d+ to \d+ languages/, `now play in ${Math.min(...counts)} to ${Math.max(...counts)} languages`);
+  wr(home, s);
+}
