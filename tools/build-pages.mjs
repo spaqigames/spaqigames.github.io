@@ -36,7 +36,7 @@ const GAMES = [
    title:"Lil' Ribbit – 3D Frog Pet Game for Kids on Android",
    genre:["Virtual pet","Casual","Kids"],
    meta:"A 3D virtual pet game for kids on Android: hatch an egg, raise a tadpole and grow your own silly frog. Your pet never dies. Pond Adventure, mini-games and 40 jokes."},
-  {id:"lil-ribbit-2", name:"Lil' Ribbit 2", pkg:"lilribbit2", yt:"hKwjEPnQjnY", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+  {id:"lil-ribbit-2", name:"Lil' Ribbit 2", pkg:"lilribbit2", yt:"hKwjEPnQjnY", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"Lil' Ribbit 2: The Great Giggle Heist – 3D Frog Platformer for Android",
    genre:["Platformer","Adventure","Kids"],
    meta:"A big, silly 3D frog platformer for Android: 10 worlds, 30 levels, 10 bosses and 12 hats. Rescue the tadpoles and stop Snivelwart the sneezing toad wizard."},
