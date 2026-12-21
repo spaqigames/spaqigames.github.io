@@ -60,7 +60,7 @@ const GAMES = [
    title:"Kitchen Catastrophe – 3D Cooking Game for Kids on Android",
    genre:["Cooking","Action","Kids"],
    meta:"A funny 3D cooking game for kids: cook 20 real recipes with mini-games, then fight the food that comes alive. Real recipe cards to make at home. Android and Chromebook."},
-  {id:"petalwing", name:"Petalwing: My Butterfly Garden", pkg:"petalwing", yt:"hTV5OB6ZlBM", status:"soon", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+  {id:"petalwing", name:"Petalwing: My Butterfly Garden", pkg:"petalwing", yt:"hTV5OB6ZlBM", status:"soon", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"Petalwing – Butterfly Pet Game for Kids on Android",
    genre:["Simulation","Pets","Educational","Kids"],
    meta:"Raise a real butterfly from egg to caterpillar, chrysalis and wings. 8 real species, 8 gardens, 6 mini-games and real butterfly facts. A gentle 3D pet game for kids on Android."},
