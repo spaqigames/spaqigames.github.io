@@ -40,7 +40,7 @@ const GAMES = [
    title:"Lil' Ribbit 2: The Great Giggle Heist – 3D Frog Platformer for Android",
    genre:["Platformer","Adventure","Kids"],
    meta:"A big, silly 3D frog platformer for Android: 10 worlds, 30 levels, 10 bosses and 12 hats. Rescue the tadpoles and stop Snivelwart the sneezing toad wizard."},
-  {id:"lil-ribbit-2d", name:"Lil' Ribbit 2D: Big Adventure", pkg:"lilribbit2d", yt:"fQJMmAGTXGY", status:"later", app:false, langs:true,
+  {id:"lil-ribbit-2d", name:"Lil' Ribbit 2D: Big Adventure", pkg:"lilribbit2d", yt:"fQJMmAGTXGY", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"Lil' Ribbit 2D: Big Adventure – Frog Platformer for Kids on Android",
    genre:["Platformer","Adventure","Kids"],
    meta:"A side-scrolling frog platformer for kids on Android: 15 levels, 5 worlds, 5 silly bosses and 75 baby Wigglets to rescue. Dress up your frog with hats and real-frog colours."},
