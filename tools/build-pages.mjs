@@ -147,7 +147,7 @@ const GAMES = [
    extra:`<section class="how" style="margin:18px 0;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)"><h2 style="margin:0 0 .3rem;font-size:1.15rem">📝 Free spelling lists for the whole school year</h2><p style="margin:.3rem 0">36 weekly lists for every grade from Kindergarten to 5th grade, sorted by phonics pattern, with review weeks. Copy any list into Spelling Quest in two taps.</p><p style="margin:.3rem 0"><a href="lists/"><b>See all the lists →</b></a> &nbsp;<a href="lists/grade-k/">K</a> · <a href="lists/grade-1/">1st</a> · <a href="lists/grade-2/">2nd</a> · <a href="lists/grade-3/">3rd</a> · <a href="lists/grade-4/">4th</a> · <a href="lists/grade-5/">5th</a></p></section>`,
    links:[["lists/","Free spelling lists"]],
    meta:"Practice this week's spelling list: hear each word read aloud, then spell it. Teacher and parent word lists with share codes, plus Dolch and Fry sight words."},
-  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", app:false, langs:["en","es"],
+  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", app:false, langs:["en","es","zh-CN","zh-TW","vi","fil","ar"],
    title:"Liberty Quest – U.S. Presidents and American History Quiz",
    genre:["Educational","Trivia","History"],
    meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, the Constitution and other founding documents, and key dates of American history. Quiz game for students on Android, in English or Spanish."},];
