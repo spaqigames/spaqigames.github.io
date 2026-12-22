@@ -114,7 +114,7 @@ const GAMES = [
    title:"Element Quest – Periodic Table Quiz and Atom Builder for Android",
    genre:["Educational","Trivia","Chemistry"],
    meta:"Learn the periodic table: element symbols, names, families and atoms, step by step. Atom builder, trends, daily challenge and custom class lists. Android."},
-  {id:"formula-quest", name:"Formula Quest", pkg:"formulaquest", yt:"DQ8O64IkThc", status:"soon", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+  {id:"formula-quest", name:"Formula Quest", pkg:"formulaquest", yt:"DQ8O64IkThc", status:"soon", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
    title:"Formula Quest – Chemistry Equations and Formulas Practice for Android",
    genre:["Educational","Trivia","Chemistry"],
    meta:"Balance chemical equations, build compounds, learn formulas, ions and pH, one step at a time. Chemistry practice for students on Android."},
