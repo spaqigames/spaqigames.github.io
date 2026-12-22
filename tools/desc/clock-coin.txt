@@ -3,7 +3,7 @@ Learn to tell time and count money, one small step at a time.
 Clock & Coin Quest teaches reading a clock from o'clock to any minute, and counting money from the smallest coin to making change, with real-looking clocks, coins and bills.
 
 YOUR OWN MONEY
-• Pick your money in Settings: U.S. dollar, euro, British pound, Canadian, Australian and New Zealand dollars, South African rand, Mexican peso and the money of every Spanish-speaking country
+• Pick your money in Settings: U.S. dollar, euro, British pound, Canadian, Australian and New Zealand dollars, South African rand, Mexican peso and the money of every Spanish-speaking country. New: Indian rupee, Indonesian rupiah and Japanese yen.
 • Real coin values, sizes and colors for each currency
 
 TELLING TIME
@@ -25,6 +25,6 @@ MORE
 • Practice Mistakes and a Custom Quiz for teachers, shared with a short class code
 • Questions read aloud for early readers
 
-Play in English, Spanish, Portuguese, French, German, Italian, Dutch, Greek, Croatian, Albanian, Finnish, Estonian, Latvian, Lithuanian, Slovak or Slovenian.
+Play in English, Spanish, Portuguese, French, German, Italian, Dutch, Greek, Croatian, Albanian, Finnish, Estonian, Latvian, Lithuanian, Slovak or Slovenian. New: Hindi, Indonesian and Japanese.
 
 Works on phones, tablets and Chromebooks, in portrait or landscape, with no account and no internet needed to play. Free with ads, or remove them with one purchase.
