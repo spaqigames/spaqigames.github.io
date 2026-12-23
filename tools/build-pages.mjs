@@ -127,7 +127,7 @@ const GAMES = [
    genre:["Educational","Trivia","Space"],
    meta:"Fly through a 3D solar system and learn the planets, moons and dwarf planets. Space facts, quizzes and a daily challenge for kids and students on Android."},
   {id:"note-quest", name:"Note Quest", pkg:"notequest", yt:"17cywMU-11k", status:"later", app:false,
-   langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa"],
+   langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Note Quest – Learn to Read Music: Treble and Bass Clef Notes",
    genre:["Educational","Music","Trivia"],
    meta:"Learn to read music: treble and bass clef notes, ledger lines, sharps and flats, rhythms and music symbols. Note Rush game and a piano that plays every note."},
