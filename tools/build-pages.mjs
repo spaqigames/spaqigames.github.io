@@ -44,7 +44,7 @@ const GAMES = [
    title:"Lil' Ribbit 2D: Big Adventure – Frog Platformer for Kids on Android",
    genre:["Platformer","Adventure","Kids"],
    meta:"A side-scrolling frog platformer for kids on Android: 15 levels, 5 worlds, 5 silly bosses and 75 baby Wigglets to rescue. Dress up your frog with hats and real-frog colours."},
-  {id:"capital-quest", name:"Capital Quest", pkg:"statesandcapitals", yt:"09aeS_hQgv0", status:"live", app:false, langs:true,
+  {id:"capital-quest", name:"Capital Quest", pkg:"statesandcapitals", yt:"09aeS_hQgv0", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Capital Quest – US State Capitals Quiz Game for Android",
    genre:["Trivia","Educational","Geography"],
    meta:"Learn all 50 US state capitals on a real map, then world capitals and flags. Daily challenge, map quiz and custom quizzes for teachers and parents. Android, works offline."},
