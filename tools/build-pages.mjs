@@ -118,7 +118,7 @@ const GAMES = [
    title:"Formula Quest – Chemistry Equations and Formulas Practice for Android",
    genre:["Educational","Trivia","Chemistry"],
    meta:"Balance chemical equations, build compounds, learn formulas, ions and pH, one step at a time. Chemistry practice for students on Android."},
-  {id:"body-quest", name:"Body Quest", pkg:"bodyquest", yt:"kQdASx9Kgfc", status:"soon", app:false, langs:true,
+  {id:"body-quest", name:"Body Quest", pkg:"bodyquest", yt:"kQdASx9Kgfc", status:"soon", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Body Quest – Human Body 3D Anatomy Quiz for Android",
    genre:["Educational","Trivia","Science"],
    meta:"Explore a 3D human body and learn bones, organs, muscles and body systems. Turn it, tap it, then quiz yourself. Anatomy for kids and students on Android."},
