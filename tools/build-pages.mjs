@@ -20,7 +20,7 @@ const GAMES = [
    title:"Wally and the Wobblelands – Retro Side-Scrolling Action RPG for Android",
    genre:["Action","Adventure","Platformer","RPG"],
    meta:"A funny retro side-scrolling action RPG for Android in the classic Monster World style: 20 chapters, 20 bosses, swords, spells and offline play."},
-  {id:"eldimir-keepers", name:"Eldimir: Keepers of the Light", pkg:"eldimirkeepers", yt:"3RtMaeiSxco", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+  {id:"eldimir-keepers", name:"Eldimir: Keepers of the Light", pkg:"eldimirkeepers", yt:"3RtMaeiSxco", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Eldimir: Keepers of the Light – 3D Tower Defense Game for Android",
    genre:["Tower defense","Strategy"],
    meta:"A funny, gentle 3D tower defense game for Android: 14 chapters, 8 towers with upgrade choices, a wizard, a very good snail, and bosses who are redeemed, not destroyed."},
