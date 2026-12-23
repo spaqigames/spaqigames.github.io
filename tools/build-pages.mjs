@@ -137,7 +137,7 @@ const GAMES = [
    langs:["en","es","pt","fr","de","it","nl","el","hr","sq","fi","et","lv","lt","sk","sl","hi","id","ja"],
    meta:"Learn to tell time and count money with real clocks, coins and bills: U.S. dollars, euros, pounds, pesos, rupees, yen and more. Set the clock, shop with coins and make change, with questions read aloud. A kids' math game on Android."},
   {id:"times-quest", name:"Times Table Quest", pkg:"timesquest", yt:"nObLc8MQn_I", status:"soon", app:false,
-   langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa"],
+   langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Times Table Quest – Multiplication Practice Game for Kids",
    genre:["Educational","Math","Kids"],
    meta:"Beat monsters with your times tables! Multiplication and division practice plus skip counting, Roman numerals and fractions. A math game for kids on Android."},
