@@ -32,7 +32,7 @@ const GAMES = [
    title:"Eldimir & Mossback – 3D Wizard Adventure Game for Android",
    genre:["Adventure","Action"],
    meta:"A magical, funny 3D adventure for Android: an old wizard and his dog-sized snail bring the light back to an enchanted forest. 14 chapters, 5 bosses, Christian faith themes."},
-  {id:"lil-ribbit", name:"Lil' Ribbit", pkg:"lilribbit", yt:"N5pKOyZUUV8", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+  {id:"lil-ribbit", name:"Lil' Ribbit", pkg:"lilribbit", yt:"N5pKOyZUUV8", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Lil' Ribbit – 3D Frog Pet Game for Kids on Android",
    genre:["Virtual pet","Casual","Kids"],
    meta:"A 3D virtual pet game for kids on Android: hatch an egg, raise a tadpole and grow your own silly frog. Your pet never dies. Pond Adventure, mini-games and 40 jokes."},
@@ -40,7 +40,7 @@ const GAMES = [
    title:"Lil' Ribbit 2: The Great Giggle Heist – 3D Frog Platformer for Android",
    genre:["Platformer","Adventure","Kids"],
    meta:"A big, silly 3D frog platformer for Android: 10 worlds, 30 levels, 10 bosses and 12 hats. Rescue the tadpoles and stop Snivelwart the sneezing toad wizard."},
-  {id:"lil-ribbit-2d", name:"Lil' Ribbit 2D: Big Adventure", pkg:"lilribbit2d", yt:"fQJMmAGTXGY", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+  {id:"lil-ribbit-2d", name:"Lil' Ribbit 2D: Big Adventure", pkg:"lilribbit2d", yt:"fQJMmAGTXGY", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Lil' Ribbit 2D: Big Adventure – Frog Platformer for Kids on Android",
    genre:["Platformer","Adventure","Kids"],
    meta:"A side-scrolling frog platformer for kids on Android: 15 levels, 5 worlds, 5 silly bosses and 75 baby Wigglets to rescue. Dress up your frog with hats and real-frog colours."},
@@ -160,7 +160,7 @@ const LANGS = [["en","English","English"],["es","Spanish","Español"],["pt","Por
   ["ru","Russian","Русский"],["id","Indonesian","Bahasa Indonesia"],["fil","Filipino","Filipino"],["vi","Vietnamese","Tiếng Việt"],["th","Thai","ไทย"],
   ["hi","Hindi","हिन्दी"],["ar","Arabic","العربية"],["he","Hebrew","עברית"],["ja","Japanese","日本語"],["ko","Korean","한국어"],["zh-CN","Chinese (Simplified)","简体中文"],["zh-TW","Chinese (Traditional)","繁體中文"]];
 // Newer euro-zone languages (Clock & Coin first); a game lists them by code in langs.
-const MORE_LANGS = [["fi","Finnish","Suomi"],["et","Estonian","Eesti"],["lv","Latvian","Latviešu"],["lt","Lithuanian","Lietuvių"],["sk","Slovak","Slovenčina"],["sl","Slovenian","Slovenščina"],["uk","Ukrainian","Українська"],["ur","Urdu","اردو"],["bn","Bengali","বাংলা"],["ms","Malay","Bahasa Melayu"],["sv","Swedish","Svenska"],["da","Danish","Dansk"],["nb","Norwegian","Norsk"],["ro","Romanian","Română"],["cs","Czech","Čeština"],["hu","Hungarian","Magyar"],["ht","Haitian Creole","Kreyòl ayisyen"],["fa","Persian","فارسی"]];
+const MORE_LANGS = [["fi","Finnish","Suomi"],["et","Estonian","Eesti"],["lv","Latvian","Latviešu"],["lt","Lithuanian","Lietuvių"],["sk","Slovak","Slovenčina"],["sl","Slovenian","Slovenščina"],["uk","Ukrainian","Українська"],["ur","Urdu","اردو"],["bn","Bengali","বাংলা"],["ms","Malay","Bahasa Melayu"],["sv","Swedish","Svenska"],["da","Danish","Dansk"],["nb","Norwegian","Norsk"],["ro","Romanian","Română"],["cs","Czech","Čeština"],["hu","Hungarian","Magyar"],["ht","Haitian Creole","Kreyòl ayisyen"],["fa","Persian","فارسی"],["sw","Swahili","Kiswahili"],["ig","Igbo","Igbo"],["ml","Malayalam","മലയാളം"],["ta","Tamil","தமிழ்"],["rw","Kinyarwanda","Ikinyarwanda"],["rn","Kirundi","Ikirundi"],["mg","Malagasy","Malagasy"],["ceb","Cebuano","Cebuano"],["ca","Catalan","Català"]];
 
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
