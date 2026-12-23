@@ -127,7 +127,7 @@ const GAMES = [
    genre:["Educational","Trivia","Space"],
    meta:"Fly through a 3D solar system and learn the planets, moons and dwarf planets. Space facts, quizzes and a daily challenge for kids and students on Android."},
   {id:"note-quest", name:"Note Quest", pkg:"notequest", yt:"17cywMU-11k", status:"later", app:false,
-   langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+   langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa"],
    title:"Note Quest – Learn to Read Music: Treble and Bass Clef Notes",
    genre:["Educational","Music","Trivia"],
    meta:"Learn to read music: treble and bass clef notes, ledger lines, sharps and flats, rhythms and music symbols. Note Rush game and a piano that plays every note."},
@@ -137,7 +137,7 @@ const GAMES = [
    langs:["en","es","pt","fr","de","it","nl","el","hr","sq","fi","et","lv","lt","sk","sl","hi","id","ja"],
    meta:"Learn to tell time and count money with real clocks, coins and bills: U.S. dollars, euros, pounds, pesos, rupees, yen and more. Set the clock, shop with coins and make change, with questions read aloud. A kids' math game on Android."},
   {id:"times-quest", name:"Times Table Quest", pkg:"timesquest", yt:"nObLc8MQn_I", status:"soon", app:false,
-   langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+   langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa"],
    title:"Times Table Quest – Multiplication Practice Game for Kids",
    genre:["Educational","Math","Kids"],
    meta:"Beat monsters with your times tables! Multiplication and division practice plus skip counting, Roman numerals and fractions. A math game for kids on Android."},
@@ -147,7 +147,7 @@ const GAMES = [
    extra:`<section class="how" style="margin:18px 0;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)"><h2 style="margin:0 0 .3rem;font-size:1.15rem">📝 Free spelling lists for the whole school year</h2><p style="margin:.3rem 0">36 weekly lists for every grade from Kindergarten to 5th grade, sorted by phonics pattern, with review weeks. Copy any list into Spelling Quest in two taps.</p><p style="margin:.3rem 0"><a href="lists/"><b>See all the lists →</b></a> &nbsp;<a href="lists/grade-k/">K</a> · <a href="lists/grade-1/">1st</a> · <a href="lists/grade-2/">2nd</a> · <a href="lists/grade-3/">3rd</a> · <a href="lists/grade-4/">4th</a> · <a href="lists/grade-5/">5th</a></p></section>`,
    links:[["lists/","Free spelling lists"]],
    meta:"Practice this week's spelling list: hear each word read aloud, then spell it. Teacher and parent word lists with share codes, plus Dolch and Fry sight words."},
-  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", app:false, langs:["en","es","zh-CN","zh-TW","vi","fil","ar"],
+  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", app:false, langs:["en","es","zh-CN","zh-TW","vi","fil","ar","fr","ko","ru","de","pt","hi","ht","pl","ja","it","ur","fa"],
    title:"Liberty Quest – U.S. Presidents and American History Quiz",
    genre:["Educational","Trivia","History"],
    meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, the Constitution and other founding documents, and key dates of American history. Quiz game for students on Android, in English or Spanish."},];
@@ -160,7 +160,7 @@ const LANGS = [["en","English","English"],["es","Spanish","Español"],["pt","Por
   ["ru","Russian","Русский"],["id","Indonesian","Bahasa Indonesia"],["fil","Filipino","Filipino"],["vi","Vietnamese","Tiếng Việt"],["th","Thai","ไทย"],
   ["hi","Hindi","हिन्दी"],["ar","Arabic","العربية"],["he","Hebrew","עברית"],["ja","Japanese","日本語"],["ko","Korean","한국어"],["zh-CN","Chinese (Simplified)","简体中文"],["zh-TW","Chinese (Traditional)","繁體中文"]];
 // Newer euro-zone languages (Clock & Coin first); a game lists them by code in langs.
-const MORE_LANGS = [["fi","Finnish","Suomi"],["et","Estonian","Eesti"],["lv","Latvian","Latviešu"],["lt","Lithuanian","Lietuvių"],["sk","Slovak","Slovenčina"],["sl","Slovenian","Slovenščina"],["uk","Ukrainian","Українська"],["ur","Urdu","اردو"],["bn","Bengali","বাংলা"],["ms","Malay","Bahasa Melayu"],["sv","Swedish","Svenska"],["da","Danish","Dansk"],["nb","Norwegian","Norsk"],["ro","Romanian","Română"],["cs","Czech","Čeština"],["hu","Hungarian","Magyar"]];
+const MORE_LANGS = [["fi","Finnish","Suomi"],["et","Estonian","Eesti"],["lv","Latvian","Latviešu"],["lt","Lithuanian","Lietuvių"],["sk","Slovak","Slovenčina"],["sl","Slovenian","Slovenščina"],["uk","Ukrainian","Українська"],["ur","Urdu","اردو"],["bn","Bengali","বাংলা"],["ms","Malay","Bahasa Melayu"],["sv","Swedish","Svenska"],["da","Danish","Dansk"],["nb","Norwegian","Norsk"],["ro","Romanian","Română"],["cs","Czech","Čeština"],["hu","Hungarian","Magyar"],["ht","Haitian Creole","Kreyòl ayisyen"],["fa","Persian","فارسی"]];
 
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
