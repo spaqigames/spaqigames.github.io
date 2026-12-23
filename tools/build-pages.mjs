@@ -48,7 +48,7 @@ const GAMES = [
    title:"Capital Quest – US State Capitals Quiz Game for Android",
    genre:["Trivia","Educational","Geography"],
    meta:"Learn all 50 US state capitals on a real map, then world capitals and flags. Daily challenge, map quiz and custom quizzes for teachers and parents. Android, works offline."},
-  {id:"birdwatch", name:"Songbird Safari", pkg:"birdwatch", yt:"T767CXsbol0", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+  {id:"birdwatch", name:"Songbird Safari", pkg:"birdwatch", yt:"T767CXsbol0", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Songbird Safari – Relaxing 3D Birdwatching Game with Real Bird Songs",
    genre:["Simulation","Educational","Nature"],
    meta:"A calm 3D birdwatching game for Android: six habitats, 62 real bird species of the northeastern US, real recorded bird songs, a field guide, birdsong sleep sounds and a bird alarm clock."},
