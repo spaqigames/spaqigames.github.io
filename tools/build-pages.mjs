@@ -16,7 +16,7 @@ const GAMES = [
    title:"Big Bass Chuck – 3D Fishing Game for Android",
    genre:["Fishing","Simulation","Sports"],
    meta:"Free 3D fishing game for Android. Fish 280+ real places built from real maps, from Lake Erie to Loch Ness, with lake monsters, Sasquatch and plenty of jokes."},
-  {id:"wally", name:"Wally and the Wobblelands", pkg:"wally", yt:"Oy1qVvWPEck", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+  {id:"wally", name:"Wally and the Wobblelands", pkg:"wally", yt:"Oy1qVvWPEck", status:"live", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Wally and the Wobblelands – Retro Side-Scrolling Action RPG for Android",
    genre:["Action","Adventure","Platformer","RPG"],
    meta:"A funny retro side-scrolling action RPG for Android in the classic Monster World style: 20 chapters, 20 bosses, swords, spells and offline play."},
