@@ -52,7 +52,7 @@ const GAMES = [
    title:"Songbird Safari – Relaxing 3D Birdwatching Game with Real Bird Songs",
    genre:["Simulation","Educational","Nature"],
    meta:"A calm 3D birdwatching game for Android: six habitats, 62 real bird species of the northeastern US, real recorded bird songs, a field guide, birdsong sleep sounds and a bird alarm clock."},
-  {id:"frogeffects", name:"FrogEffects", pkg:"frogeffects", yt:"50kgJY3Cljk", status:"later", app:true, category:"EducationalApplication", langWhere:"About", langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu"],
+  {id:"frogeffects", name:"FrogEffects", pkg:"frogeffects", yt:"50kgJY3Cljk", status:"later", app:true, category:"EducationalApplication", langWhere:"About", langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"FrogEffects – 3D Frogs with Real Frog Calls and Facts",
    genre:["Education","Science","Animals"],
    meta:"Meet 52 species of frogs and toads in 3D on Android. Tap for facts, hear each species' real recorded call, take the frog quiz, and fall asleep or wake up to real frog calls. Great for kids and teachers."},
