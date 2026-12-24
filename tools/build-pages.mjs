@@ -154,7 +154,11 @@ const GAMES = [
   {id:"dino-quest", name:"Dino Quest", pkg:"dinoquest", status:"coming", app:false,
    title:"Dino Quest – Dinosaur and Prehistoric Animal Quiz for Kids on Android",
    genre:["Educational","Trivia","Dinosaurs"],
-   meta:"Learn 92 dinosaurs and prehistoric animals: names and what they mean, sizes, periods, fossils and fossil science. Fossil dig, timeline, size showdown, daily challenge and class codes. Android."},];
+   meta:"Learn 92 dinosaurs and prehistoric animals: names and what they mean, sizes, periods, fossils and fossil science. Fossil dig, timeline, size showdown, daily challenge and class codes. Android."},
+  {id:"fraction-quest", name:"Fraction Quest", pkg:"fractionquest", status:"coming", app:false,
+   title:"Fraction Quest – Fractions Practice Game for Kids on Android",
+   genre:["Educational","Math","Fractions"],
+   meta:"Learn fractions step by step: shade pies and bars, number lines, equivalent fractions, comparing, mixed numbers, adding, multiplying, dividing, decimals and percents. Android."},];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
