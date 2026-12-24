@@ -150,7 +150,11 @@ const GAMES = [
   {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", app:false, langs:["en","es","zh-CN","zh-TW","vi","fil","ar","fr","ko","ru","de","pt","hi","ht","pl","ja","it","ur","fa"],
    title:"Liberty Quest – U.S. Presidents and American History Quiz",
    genre:["Educational","Trivia","History"],
-   meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, the Constitution and other founding documents, and key dates of American history. Quiz game for students on Android, in English or Spanish."},];
+   meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, the Constitution and other founding documents, and key dates of American history. Quiz game for students on Android, in English or Spanish."},
+  {id:"dino-quest", name:"Dino Quest", pkg:"dinoquest", status:"coming", app:false,
+   title:"Dino Quest – Dinosaur and Prehistoric Animal Quiz for Kids on Android",
+   genre:["Educational","Trivia","Dinosaurs"],
+   meta:"Learn 92 dinosaurs and prehistoric animals: names and what they mean, sizes, periods, fossils and fossil science. Fossil dig, timeline, size showdown, daily challenge and class codes. Android."},];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
