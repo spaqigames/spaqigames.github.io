@@ -162,7 +162,11 @@ const GAMES = [
   {id:"addsub-quest", name:"Add & Subtract Quest", pkg:"addsubquest", status:"coming", app:false,
    title:"Add & Subtract Quest – Addition and Subtraction Game for Kids on Android",
    genre:["Educational","Math","Addition","Subtraction"],
-   meta:"Practice adding and subtracting step by step: ten frames, number bonds, make 10, number line hops, tens and ones, carrying, borrowing, three-digit numbers, mental math and word problems. Android."},];
+   meta:"Practice adding and subtracting step by step: ten frames, number bonds, make 10, number line hops, tens and ones, carrying, borrowing, three-digit numbers, mental math and word problems. Android."},
+  {id:"animal-quest", name:"Animal Quest", pkg:"animalquest", status:"coming", app:false,
+   title:"Animal Quest – Animal Quiz for Kids on Android",
+   genre:["Educational","Trivia","Animals","Science"],
+   meta:"Meet 88 animals: habitats, baby animal names, food chains, life cycles, mammals, birds, reptiles, sea life and bugs, hide and seek and animal science for kids. Android."},];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
