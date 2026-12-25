@@ -1,0 +1,28 @@
+Learn to subnet in your head. Subnet Quest starts with what an IP address is and takes you, step by step, to cutting a /16 without a calculator. IPv4 only, and every answer shows the sum.
+
+Get one wrong and you see why: the mask, the block size, and which block your address is in. The questions are made fresh each time, so you learn the method, not the answers.
+
+GAME MODES
+• Gateway Guard: which gateway could work for this PC?
+• Same Subnet?: can these two addresses talk without a router?
+• Bit Switches: flip 128, 64, 32... to make the number
+• Exam Practice: 20 mixed questions on networks, broadcasts, ranges, gateways and sizes
+• Network Path: 12 sections, from first words to bigger networks
+• Daily Challenge: 10 new questions every day
+• Beat the Clock and Endless: how far can you get?
+
+SUBNET CALCULATOR
+Type any IPv4 address and slide the prefix. See the mask, wildcard mask, network, broadcast, first and last host, and the bits in color.
+
+WHAT YOU WILL LEARN
+CIDR and subnet masks, usable hosts, network and broadcast addresses, host ranges, default gateways, private, loopback and link-local addresses, VLSM, route summaries, NAT and DHCP.
+
+Handy for anyone studying for a networking exam or working on a help desk.
+
+PRACTICE YOUR MISTAKES
+Every question you miss goes on your practice list. Get it right and it comes off.
+
+CUSTOM QUIZ FOR CLASSES AND TEAMS
+Pick exactly which sizes and words to drill, and share them with a class or team as a short code.
+
+30 awards to earn.

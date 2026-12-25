@@ -1,0 +1,29 @@
+Which door is 443? What lives on 3389? Port Quest makes port numbers stick, with riddles, pictures and quick drills.
+
+Learn 72 common TCP and UDP ports: web, email, files, remote control, logins, VPNs, databases, printing and more. Start with the big twelve that everyone has to know, then open every door.
+
+GAME MODES
+• Type the Port: no choices to help you, just the keypad
+• Match Up: match five ports to five services
+• Fix the Firewall: real problems. Which port do you open, close or check?
+• TCP or UDP?: careful, or just fast?
+• Port Path: 12 sections, from the big twelve to everything
+• Daily Challenge: 10 new questions every day
+• Port of the Day: a new one to learn each day
+• Beat the Clock and Endless: how far can you get?
+
+LOCK IT UP
+Learn the plain ports and their encrypted partners: 80 and 443, 143 and 993, 389 and 636, and why Telnet has to go.
+
+THE PORT BOOK
+Every port has a page: its number, TCP or UDP, full name, what it does, whether it is encrypted, and a tip from real networks.
+
+Handy for anyone studying for a networking or security exam, or working on a help desk.
+
+PRACTICE YOUR MISTAKES
+Every question you miss goes on your practice list. Get it right and it comes off.
+
+CUSTOM QUIZ FOR CLASSES AND TEAMS
+Pick exactly which ports to drill, and share them with a class or team as a short code.
+
+30 awards to earn.

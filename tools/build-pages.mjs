@@ -166,7 +166,31 @@ const GAMES = [
   {id:"animal-quest", name:"Animal Quest", pkg:"animalquest", status:"coming", app:false,
    title:"Animal Quest – Animal Quiz for Kids on Android",
    genre:["Educational","Trivia","Animals","Science"],
-   meta:"Meet 88 animals: habitats, baby animal names, food chains, life cycles, mammals, birds, reptiles, sea life and bugs, hide and seek and animal science for kids. Android."},];
+   meta:"Meet 88 animals: habitats, baby animal names, food chains, life cycles, mammals, birds, reptiles, sea life and bugs, hide and seek and animal science for kids. Android."},
+  {id:"timeline-quest", name:"Timeline Quest", pkg:"timelinequest", status:"coming", app:false,
+   title:"Timeline Quest – History Timeline Quiz for Kids and Families on Android",
+   genre:["Educational", "Trivia", "History"],
+   meta:"Which came first? Put 119 moments in history in order, from the first farms to helicopters on Mars, and build your own timeline. Android."},
+  {id:"earth-quest", name:"Earth Quest", pkg:"earthquest", status:"coming", app:false,
+   title:"Earth Quest – Rocks, Clouds and Volcanoes Quiz for Kids on Android",
+   genre:["Educational", "Trivia", "Science"],
+   meta:"Rocks, minerals, clouds, storms, landforms and volcanoes: name them, find the parts and put nature in order. Android."},
+  {id:"mythology-quest", name:"Mythology Quest", pkg:"mythologyquest", status:"coming", app:false,
+   title:"Mythology Quest – Greek, Roman, Norse and Egyptian Myths Quiz on Android",
+   genre:["Educational", "Trivia", "Mythology"],
+   meta:"Meet 69 gods, heroes and monsters of Greece, Rome, the Norse lands and Egypt, with riddles, match-ups and famous stories. Android."},
+  {id:"subnet-quest", name:"Subnet Quest", pkg:"subnetquest", status:"coming", app:false,
+   title:"Subnet Quest – IPv4 Subnetting Practice and Subnet Calculator on Android",
+   genre:["Educational", "Networking", "IT"],
+   meta:"Learn IPv4 subnetting step by step: masks, hosts, ranges and gateways, with worked answers and a subnet calculator. Android."},
+  {id:"port-quest", name:"Port Quest", pkg:"portquest", status:"coming", app:false,
+   title:"Port Quest – Common TCP and UDP Port Numbers Quiz on Android",
+   genre:["Educational", "Networking", "IT"],
+   meta:"Which door is 443? Learn 72 common TCP and UDP ports with riddles, match-ups, typing drills and firewall problems. Android."},
+  {id:"quantum-quest", name:"Quantum Quest", pkg:"quantumquest", status:"coming", app:false,
+   title:"Quantum Quest – Physics Quiz from Forces to Quarks on Android",
+   genre:["Educational", "Trivia", "Science"],
+   meta:"Physics one step at a time: forces, light, simple machines, Newton, electricity, relativity and the quantum world. Android."},];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
