@@ -106,7 +106,7 @@ const GAMES = [
    title:"Sketchbloom – Drawing and Painting App for Android Tablets",
    genre:["Art & Design","Drawing","Painting"],
    meta:"Draw and paint on your Android tablet with 38 real brushes, stylus pressure, layers, pixel art, animation, coloring pages and kids mode. One price, no ads, no internet needed."},
-  {id:"mach-strike", name:"Mach Strike", pkg:"machstrike", status:"later", app:false,
+  {id:"mach-strike", name:"Mach Strike", pkg:"machstrike", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    title:"Mach Strike – Fighter Jet Combat Game with 140+ Real Jets for Android",
    genre:["Action","Flight","Shooter"],
    meta:"Fly 140+ real fighter jets, bombers and drones: dogfight any air force, fly two campaigns and a near-future air war. 3D arcade jet combat for Android, plays offline."},
@@ -190,7 +190,11 @@ const GAMES = [
   {id:"quantum-quest", name:"Quantum Quest", pkg:"quantumquest", status:"coming", app:false,
    title:"Quantum Quest – Physics Quiz from Forces to Quarks on Android",
    genre:["Educational", "Trivia", "Science"],
-   meta:"Physics one step at a time: forces, light, simple machines, Newton, electricity, relativity and the quantum world. Android."},];
+   meta:"Physics one step at a time: forces, light, simple machines, Newton, electricity, relativity and the quantum world. Android."},
+  {id:"sign-quest", name:"Sign Quest", pkg:"signquest", status:"coming", app:false,
+   title:"Sign Quest – Learn the ASL Alphabet and First Signs on Android",
+   genre:["Educational", "Language", "Kids"],
+   meta:"Learn the ASL alphabet with clear hand drawings, read and spell words with your hands, and pick up numbers and 51 first signs. Android."},];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
