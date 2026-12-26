@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iron Vesper – Flying Robot Shooter Game for Android</title>
+<meta name="description" content="A 3D robot shooter for Android: fly a winged war robot whose back weapons track and shoot by themselves. 20 missions, 10 giant bosses, touch or controller, plays offline.">
+<link rel="canonical" href="https://spaqigames.github.io/iron-vesper/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SpaqiGames">
+<meta property="og:title" content="Iron Vesper – Flying Robot Shooter Game for Android">
+<meta property="og:description" content="A 3D robot shooter for Android: fly a winged war robot whose back weapons track and shoot by themselves. 20 missions, 10 giant bosses, touch or controller, plays offline.">
+<meta property="og:image" content="https://spaqigames.github.io/img/iron-vesper/1.jpg">
+<meta property="og:url" content="https://spaqigames.github.io/iron-vesper/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/favicon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"name":"Iron Vesper","url":"https://spaqigames.github.io/iron-vesper/","description":"A 3D robot shooter for Android: fly a winged war robot whose back weapons track and shoot by themselves. 20 missions, 10 giant bosses, touch or controller, plays offline.","image":"https://spaqigames.github.io/img/iron-vesper.png","screenshot":["https://spaqigames.github.io/img/iron-vesper/1.jpg","https://spaqigames.github.io/img/iron-vesper/2.jpg","https://spaqigames.github.io/img/iron-vesper/3.jpg","https://spaqigames.github.io/img/iron-vesper/4.jpg","https://spaqigames.github.io/img/iron-vesper/5.jpg","https://spaqigames.github.io/img/iron-vesper/6.jpg","https://spaqigames.github.io/img/iron-vesper/7.jpg","https://spaqigames.github.io/img/iron-vesper/8.jpg"],"operatingSystem":"Android","applicationCategory":"GameApplication","genre":["Action","Shooter","Sci-fi"],"gamePlatform":"Android","author":{"@type":"Organization","name":"SpaqiGames","url":"https://spaqigames.github.io/"},"publisher":{"@type":"Organization","name":"SpaqiGames","url":"https://spaqigames.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SpaqiGames","item":"https://spaqigames.github.io/"},{"@type":"ListItem","position":2,"name":"Iron Vesper","item":"https://spaqigames.github.io/iron-vesper/"}]}</script>
+<style>:root{--bg:#f4f8f2;--card:#fff;--ink:#1d2a1f;--soft:#56655a;--line:#dbe5d8;--accent:#2f8f3a;--accent-ink:#fff;--soon:#b86b00;--soon-bg:#fff2dd;--yt:#d62828}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121714;--card:#1b221d;--ink:#e8efe8;--soft:#a3b2a6;--line:#2c3830;--accent:#4cb55a;--accent-ink:#08130a;--soon:#ffb24d;--soon-bg:#3a2a10}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.top{max-width:920px;margin:0 auto;padding:14px 16px 0;font-size:.95rem}
+.top a{text-decoration:none;font-weight:600}
+main{max-width:920px;margin:0 auto;padding:8px 16px 40px}
+.head{display:flex;gap:16px;align-items:center;margin:10px 0 14px}
+.head img{width:88px;height:88px;border-radius:20px;flex:none;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+h1{margin:0;font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.2}
+.tagline{margin:.2rem 0 0;color:var(--soft)}
+.tag{display:inline-block;margin-top:6px;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--soon-bg);color:var(--soon)}
+.tag.live{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.65rem 1.1rem;border-radius:999px;font-weight:600;text-decoration:none;font-size:1rem}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.btn-play{background:var(--accent);color:var(--accent-ink)}
+.btn-yt{background:var(--yt);color:#fff}
+.btn-beta{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.beta-note{margin:.6rem 0 0;font-size:.92rem;color:var(--soft)}
+ol.beta-note{padding-left:1.3rem}ol.beta-note li{margin:.25rem 0}
+.vid{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer;border:0;padding:0;width:100%;display:block;border-radius:14px;overflow:hidden}
+.vid img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+.vid .pl{position:absolute;inset:0;margin:auto;width:72px;height:50px;border-radius:12px;background:var(--yt);display:grid;place-items:center}
+.vid .pl::after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:4px}
+iframe.vid{border:0}
+.tuts{margin:28px 0}.tut-grid{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.tut-grid .vid{border-radius:10px}.tut-grid .pl{width:52px;height:36px;border-radius:9px}.tut-grid .pl::after{border-left-width:14px;border-top-width:8px;border-bottom-width:8px}
+.tut-grid .tt{display:block;margin-top:6px;font-size:.95em;line-height:1.35}
+.novid{aspect-ratio:16/9;display:grid;place-items:center;border-radius:12px;margin:18px 0;background:linear-gradient(135deg,#cfe8c9,#a9d6f5);color:#1d2a1f;font-weight:600;font-size:20px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--w,380px),1fr));gap:10px;margin:18px 0}
+.shots.tall{--w:180px}
+@media (max-width:420px){.shots{--w:100%}.shots.tall{--w:150px}}
+.shots img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
+article h2{font-size:1.15rem;margin:1.6rem 0 .4rem}
+article p{margin:.6rem 0}
+article ul{margin:.4rem 0;padding-left:1.3rem}
+article li{margin:.2rem 0}
+.more{margin-top:2.4rem;border-top:1px solid var(--line);padding-top:1rem}
+.more ul{columns:2 230px;padding-left:1.1rem}
+.langs{margin:28px 0;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.langs h2{margin:0 0 .3rem;font-size:1.15rem}.langs p{margin:.3rem 0 .6rem}
+.lang-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.lang-list li{padding:2px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:.92rem}
+.langs-soon{margin:24px 0;color:var(--soft)}
+footer{font-size:.9rem;color:var(--soft);margin-top:1.5rem}</style>
+</head>
+<body>
+<nav class="top"><a href="../">← All SpaqiGames</a></nav>
+<main>
+<div class="head"><img src="../img/iron-vesper.png" alt="Iron Vesper icon" width="88" height="88"><div>
+<h1>Iron Vesper</h1>
+<p class="tagline">Action · Shooter · Sci-fi · Android</p>
+<span class="tag ">Coming soon to Google Play</span>
+</div></div>
+<div class="acts"><a class="btn btn-yt" href="https://www.youtube.com/channel/UCo7da2hQ9MoqaId3OvBrw-Q?sub_confirmation=1" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12a31 31 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8ZM9.7 15.1V8.9l5.8 3.1Z"/></svg>Get notified on YouTube</a></div>
+
+<div class="novid">Trailer coming soon</div>
+<div class="shots">
+<img src="../img/iron-vesper/1.jpg" alt="Iron Vesper screenshot 1" width="1280" height="720" loading="lazy">
+<img src="../img/iron-vesper/2.jpg" alt="Iron Vesper screenshot 2" width="1280" height="720" loading="lazy">
+<img src="../img/iron-vesper/3.jpg" alt="Iron Vesper screenshot 3" width="1280" height="720" loading="lazy">
+<img src="../img/iron-vesper/4.jpg" alt="Iron Vesper screenshot 4" width="1280" height="720" loading="lazy">
+<img src="../img/iron-vesper/5.jpg" alt="Iron Vesper screenshot 5" width="1280" height="720" loading="lazy">
+<img src="../img/iron-vesper/6.jpg" alt="Iron Vesper screenshot 6" width="1280" height="720" loading="lazy">
+<img src="../img/iron-vesper/7.jpg" alt="Iron Vesper screenshot 7" width="1280" height="720" loading="lazy">
+<img src="../img/iron-vesper/8.jpg" alt="Iron Vesper screenshot 8" width="1280" height="720" loading="lazy">
+</div>
+<article>
+<p>Thirty-one years ago, every army on Earth was handed to one mind, so nobody could ever start a war again. This morning it started one. With everybody.</p>
+<p>You fly Vesper, a winged war robot and the last machine built for a human pilot. Your rifle goes where you aim. The guns on his back think for themselves: they track, turn and fire while you dodge.</p>
+<h2>Back weapons that pick their own targets</h2>
+<ul><li>Aim the rifle yourself while his back weapons cover every side</li><li>Sweep over up to six machines to lock on, then let go to send a homing missile at each</li><li>Fill your energy for three specials: Overdrive, the Sunlance beam and a Hailstorm of missiles</li><li>His blade cuts down anything that gets too close</li></ul>
+<h2>An army of machines</h2>
+<ul><li>Tanks, walkers, helicopter gunships, jets, drones and trooper robots</li><li>Destroyers, submarines and aircraft carriers out on Stormbreak Sea</li><li>10 sectors from a burning harbor city to a battle in orbit</li></ul>
+<h2>10 bosses, all different</h2>
+<ul><li>Bulwark, a siege fortress you can tip over</li><li>Ouroboros, an armoured train that burrows like a worm</li><li>Admiral Kraken, who has to surface to mend his claws</li><li>Forgemaster, who rebuilds himself from scrap</li><li>Strix, a cloaked sniper you find by following the laser</li><li>Castor and Pollux, twins who repair each other</li><li>And Nemesis, built just like you</li></ul>
+<h2>4 war frames</h2>
+<ul><li>Unlock Ember, Talon and Wraith, each with its own back weapons</li><li>Spend salvage on armour, rifle, back weapons and reactor</li></ul>
+<h2>A story with a secret</h2>
+<ul><li>20 missions with Juno on the radio</li><li>Every boss has a weak spot nobody would design by accident. Why?</li></ul>
+<h2>Play your way</h2>
+<ul><li>Touch, keyboard and mouse, or a controller</li><li>Free aim or one-hand aim, and three difficulty levels</li><li>Plays offline, no account needed</li></ul>
+<p>Free with ads, or remove them with one purchase. Watching an ad for a second chance or double salvage is always your choice.</p>
+</article>
+<p class="langs-soon">🌍 More languages are coming to Iron Vesper soon. <a href="../big-bass-chuck/">Big Bass Chuck</a>, <a href="../wally/">Wally and the Wobblelands</a>, <a href="../eldimir-keepers/">Eldimir: Keepers of the Light</a>, <a href="../pip/">Pip &amp; the Mumblewood</a>, <a href="../eldimir/">Eldimir &amp; Mossback</a>, <a href="../lil-ribbit/">Lil' Ribbit</a>, <a href="../lil-ribbit-2/">Lil' Ribbit 2</a>, <a href="../lil-ribbit-2d/">Lil' Ribbit 2D: Big Adventure</a>, <a href="../capital-quest/">Capital Quest</a>, <a href="../birdwatch/">Songbird Safari</a>, <a href="../frogeffects/">FrogEffects</a>, <a href="../kitchen-catastrophe/">Kitchen Catastrophe</a>, <a href="../petalwing/">Petalwing: My Butterfly Garden</a>, <a href="../prism-wings/">Prism Wings</a>, <a href="../scorebloom/">Scorebloom</a>, <a href="../sketchbloom/">Sketchbloom</a>, <a href="../mach-strike/">Mach Strike</a>, <a href="../element-quest/">Element Quest</a>, <a href="../formula-quest/">Formula Quest</a>, <a href="../body-quest/">Body Quest</a>, <a href="../orbit-quest/">Orbit Quest</a>, <a href="../note-quest/">Note Quest</a> and <a href="../times-quest/">Times Table Quest</a> already play in 24 or more.</p>
+
+<section class="more">
+<h2>More games from SpaqiGames</h2>
+<ul><li><a href="../big-bass-chuck/">Big Bass Chuck</a> – fishing</li><li><a href="../wally/">Wally and the Wobblelands</a> – action</li><li><a href="../eldimir-keepers/">Eldimir: Keepers of the Light</a> – tower defense</li><li><a href="../pip/">Pip &amp; the Mumblewood</a> – adventure</li><li><a href="../eldimir/">Eldimir &amp; Mossback</a> – adventure</li><li><a href="../lil-ribbit/">Lil' Ribbit</a> – virtual pet</li><li><a href="../lil-ribbit-2/">Lil' Ribbit 2</a> – platformer</li><li><a href="../lil-ribbit-2d/">Lil' Ribbit 2D: Big Adventure</a> – platformer</li><li><a href="../capital-quest/">Capital Quest</a> – trivia</li><li><a href="../birdwatch/">Songbird Safari</a> – simulation</li><li><a href="../frogeffects/">FrogEffects</a> – education</li><li><a href="../kitchen-catastrophe/">Kitchen Catastrophe</a> – cooking</li><li><a href="../petalwing/">Petalwing: My Butterfly Garden</a> – simulation</li><li><a href="../prism-wings/">Prism Wings</a> – action</li><li><a href="../datewake/">DateWake</a> – productivity</li><li><a href="../scorebloom/">Scorebloom</a> – music</li><li><a href="../sketchbloom/">Sketchbloom</a> – art &amp; design</li><li><a href="../mach-strike/">Mach Strike</a> – action</li><li><a href="../element-quest/">Element Quest</a> – educational</li><li><a href="../formula-quest/">Formula Quest</a> – educational</li><li><a href="../body-quest/">Body Quest</a> – educational</li><li><a href="../orbit-quest/">Orbit Quest</a> – educational</li><li><a href="../note-quest/">Note Quest</a> – educational</li><li><a href="../clock-coin/">Clock &amp; Coin Quest</a> – educational</li><li><a href="../times-quest/">Times Table Quest</a> – educational</li><li><a href="../spelling-quest/">Spelling Quest</a> – educational</li><li><a href="../liberty-quest/">Liberty Quest</a> – educational</li><li><a href="../dino-quest/">Dino Quest</a> – educational</li><li><a href="../fraction-quest/">Fraction Quest</a> – educational</li><li><a href="../addsub-quest/">Add &amp; Subtract Quest</a> – educational</li><li><a href="../animal-quest/">Animal Quest</a> – educational</li><li><a href="../timeline-quest/">Timeline Quest</a> – educational</li><li><a href="../earth-quest/">Earth Quest</a> – educational</li><li><a href="../mythology-quest/">Mythology Quest</a> – educational</li><li><a href="../subnet-quest/">Subnet Quest</a> – educational</li><li><a href="../port-quest/">Port Quest</a> – educational</li><li><a href="../quantum-quest/">Quantum Quest</a> – educational</li><li><a href="../sign-quest/">Sign Quest</a> – educational</li></ul>
+</section>
+<footer><a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:SpaqiGames@gmail.com">SpaqiGames@gmail.com</a> · <a href="https://www.youtube.com/channel/UCo7da2hQ9MoqaId3OvBrw-Q" rel="noopener">YouTube</a></footer>
+</main>
+<script>document.addEventListener("click",e=>{const b=e.target.closest(".vid[data-yt]");if(!b)return;const f=document.createElement("iframe");f.className="vid";f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label");b.replaceWith(f)});</script>
+</body>
+</html>
