@@ -151,7 +151,7 @@ const GAMES = [
    title:"Liberty Quest – U.S. Presidents and American History Quiz",
    genre:["Educational","Trivia","History"],
    meta:"Learn the U.S. presidents in order, the 13 colonies, the Bill of Rights, the Constitution and other founding documents, and key dates of American history. Quiz game for students on Android, in English or Spanish."},
-  {id:"iron-vesper", name:"Iron Vesper", pkg:"ironvesper", yt:"PXEtqt5OC74", ytDate:"2026-12-27", status:"soon", review:true, app:false,
+  {id:"iron-vesper", name:"Iron Vesper", pkg:"ironvesper", yt:"PXEtqt5OC74", ytDate:"2026-12-27", status:"soon", app:false,
    title:"Iron Vesper – Flying Robot Shooter Game for Android",
    genre:["Action","Shooter","Sci-fi"],
    meta:"A 3D robot shooter for Android: fly a winged war robot whose back weapons track and shoot by themselves. 20 missions, 10 giant bosses, touch or controller, plays offline."},
