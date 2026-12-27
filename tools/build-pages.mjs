@@ -404,7 +404,7 @@ function jpegSize(b) {
 
 const today = new Date().toISOString().slice(0,10);
 for (const g of GAMES) fs.writeFileSync(path.join(g.id, "index.html"), page(g));
-const urls = [`${SITE}/`, ...GAMES.map(g => `${SITE}/${g.id}/`), ...buildSpellingLists({SITE, esc, CSS, today})];
+const urls = [`${SITE}/`, `${SITE}/testers/`, ...GAMES.map(g => `${SITE}/${g.id}/`), ...buildSpellingLists({SITE, esc, CSS, today})];
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join("\n")}
