@@ -210,7 +210,11 @@ const GAMES = [
   {id:"vocab-quest", name:"Vocab Quest", pkg:"vocabquest", status:"coming", app:false,
    title:"Vocab Quest – Vocabulary, Synonyms, Prefixes and Roots Quiz on Android",
    genre:["Educational", "Word", "Kids"],
-   meta:"Learn stronger words, build them from prefixes and roots, and work out hard words from clues. Android."},];
+   meta:"Learn stronger words, build them from prefixes and roots, and work out hard words from clues. Android."},
+  {id:"typing-quest", name:"Typing Quest", pkg:"typingquest", status:"coming", app:false,
+   title:"Typing Quest – Learn Touch Typing with Lessons and Games on Android",
+   genre:["Educational", "Word", "Kids"],
+   meta:"Learn to type two keys at a time, catch falling words and watch your speed grow. Android."},];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
