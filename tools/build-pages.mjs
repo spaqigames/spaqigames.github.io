@@ -202,7 +202,11 @@ const GAMES = [
   {id:"measure-quest", name:"Measure Quest", pkg:"measurequest", status:"coming", app:false,
    title:"Measure Quest – Metric and US Units, Rulers and Conversions Quiz on Android",
    genre:["Educational", "Math", "Kids"],
-   meta:"Read rulers, scales, thermometers and jugs, convert metric and US units, and make a really good guess. Android."},];
+   meta:"Read rulers, scales, thermometers and jugs, convert metric and US units, and make a really good guess. Android."},
+  {id:"grammar-quest", name:"Grammar Quest", pkg:"grammarquest", status:"coming", app:false,
+   title:"Grammar Quest – Nouns, Verbs, Commas and Punctuation Quiz on Android",
+   genre:["Educational", "Word", "Kids"],
+   meta:"Hunt for nouns and verbs, drop commas, rescue capital letters and fix mistakes in real sentences. Android."},];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
