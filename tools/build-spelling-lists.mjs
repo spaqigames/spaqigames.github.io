@@ -96,14 +96,14 @@ export function buildSpellingLists({ SITE, esc, CSS, today }) {
 
   // Overview page
   const ovUrl = `${SITE}/${base}/`;
-  const ovTitle = "Free Weekly Spelling Lists for Kindergarten to 5th Grade – 36 Weeks Each";
-  const ovDesc = "A full school year of weekly spelling lists for kindergarten, 1st, 2nd, 3rd, 4th and 5th grade, sorted by phonics pattern with review weeks. Copy any list straight into the Spelling Quest app.";
+  const ovTitle = "Free Weekly Spelling Lists for Kindergarten to 8th Grade – 36 Weeks Each";
+  const ovDesc = "A full school year of weekly spelling lists for kindergarten through 8th grade, sorted by phonics pattern with review weeks. Copy any list straight into the Spelling Quest app.";
   fs.mkdirSync(base, { recursive: true });
   fs.writeFileSync(path.join(base, "index.html"), `${head(ovTitle, ovDesc, ovUrl, "../../")}
 <nav class="top"><a href="../">← Spelling Quest</a></nav>
 <main>
 <h1>Free spelling lists for a whole school year</h1>
-<p class="lead">36 weekly lists for each grade from Kindergarten to 5th grade. Each week practices one spelling pattern, the way most phonics programs move through the year, and every ninth week reviews the hardest words from the eight before it.</p>
+<p class="lead">36 weekly lists for each grade from Kindergarten to 8th grade. Each week practices one spelling pattern, the way most phonics programs move through the year, and every ninth week reviews the hardest words from the eight before it.</p>
 ${HOW('the Spelling Quest app')}
 <ul class="grades">
 ${GRADES.map((g) => { const w = expand(g); return `<li><a href="grade-${g.id}/"><b>${esc(g.name)}</b><span>${g.size} words a week · ${w.filter((x) => !x.review).length * g.size} words in all</span><span>${esc(g.blurb)}</span><i>Week 1: ${esc(w[0].words.slice(0, 5).join(", "))}…</i></a></li>`; }).join("\n")}

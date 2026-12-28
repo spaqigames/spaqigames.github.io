@@ -1,6 +1,7 @@
-// A school year of weekly spelling lists for Spelling Quest, Kindergarten to 5th grade.
+// A school year of weekly spelling lists for Spelling Quest, Kindergarten to 8th grade (grades 6 to 8 are in spelling-lists-68.mjs).
 // Each grade: 36 weeks. "R" = review week (built from the 8 weeks before it).
 // Words: lowercase a-z, ' and - only (the app's share code keeps no capitals).
+import { GRADES68 } from "./spelling-lists-68.mjs";
 export const GRADES = [
 { id: "k", name: "Kindergarten", short: "K", size: 5, blurb: "Short vowel word families, first sight words, color and number words, and first digraphs.",
 weeks: [
@@ -236,6 +237,7 @@ weeks: [
 ["Challenge words", "abbreviation accomplishment acknowledge circumstance consequence controversy correspondence deteriorate disappointment enthusiastic exhilarating extravagant hippopotamus hypothesis inconvenience kaleidoscope miscellaneous perseverance phenomenon sophisticated"],
 "R",
 ]},
+...GRADES68,
 ];
 
 // Expand review weeks: the longest words from each of the 8 weeks before, taken in turns.
