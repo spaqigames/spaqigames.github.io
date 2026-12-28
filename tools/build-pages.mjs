@@ -198,7 +198,11 @@ const GAMES = [
   {id:"sign-quest", name:"Sign Quest", pkg:"signquest", yt:"YNTRxn_5qb8", ytDate:"2026-12-26", status:"soon", app:false,
    title:"Sign Quest – Learn the ASL Alphabet and First Signs on Android",
    genre:["Educational", "Language", "Kids"],
-   meta:"Learn the ASL alphabet with clear hand drawings, read and spell words with your hands, and pick up numbers and 51 first signs. Android."},];
+   meta:"Learn the ASL alphabet with clear hand drawings, read and spell words with your hands, and pick up numbers and 51 first signs. Android."},
+  {id:"measure-quest", name:"Measure Quest", pkg:"measurequest", status:"coming", app:false,
+   title:"Measure Quest – Metric and US Units, Rulers and Conversions Quiz on Android",
+   genre:["Educational", "Math", "Kids"],
+   meta:"Read rulers, scales, thermometers and jugs, convert metric and US units, and make a really good guess. Android."},];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
