@@ -211,7 +211,7 @@ const GAMES = [
    title:"Vocab Quest – Vocabulary, Synonyms, Prefixes and Roots Quiz on Android",
    genre:["Educational", "Word", "Kids"],
    meta:"Learn stronger words, build them from prefixes and roots, and work out hard words from clues. Android."},
-  {id:"typing-quest", name:"Typing Quest", pkg:"typingquest", status:"coming", app:false,
+  {id:"typing-quest", name:"Typing Quest", pkg:"typingquest", yt:"xT0vGm8gduA", ytDate:"2026-12-29", status:"coming", app:false,
    title:"Typing Quest – Learn Touch Typing with Lessons and Games on Android",
    genre:["Educational", "Word", "Kids"],
    meta:"Learn to type two keys at a time, catch falling words and watch your speed grow. Android."},];
