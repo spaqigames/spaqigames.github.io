@@ -88,10 +88,10 @@ const GAMES = [
    title:"Scorebloom – Music Notation and Sheet Music Editor for Android",
    genre:["Music","Sheet music","Notation"],
    meta:"Write sheet music by touch on Android: 52 instruments, band and orchestra templates, dynamics, lyrics, real-instrument playback, printed parts, and MusicXML, MIDI, PDF and WAV export. One price, no ads."},
-  {id:"sketchbloom", name:"Sketchbloom", pkg:"sketchbloom", yt:"o82c7_bNX-I", status:"soon", app:true, category:"DesignApplication", price:"2.49",
+  {id:"drawloft", name:"DrawLoft", pkg:"sketchbloom", extra:"<p class=\"beta-note\"><b>DrawLoft used to be called Sketchbloom.</b> It is the same app with a new name, and your drawings stay where they are. Google Play may show the old name until the next update arrives.</p>", yt:"o82c7_bNX-I", status:"soon", app:true, category:"DesignApplication", price:"2.49",
    langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","uk","fi","et","lv","lt","sk","sl","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    links:[["#tutorials","Video tutorials"],["guide.html","User guide"],["terms.html","Terms of use"]],
-   tutorials:{list:"PLPGio_J1P6O4", title:"Learn Sketchbloom", note:"Eleven short videos, from your first drawing to saving and sharing it, with on-screen captions for each step.", eps:[
+   tutorials:{list:"PLPGio_J1P6O4", title:"Learn DrawLoft", note:"Eleven short videos, from your first drawing to saving and sharing it, with on-screen captions for each step.", eps:[
      ["SYZdLJEnscI","Your first drawing"],
      ["wzpkX8ZTPzA","Brushes: pencils, paint and ink"],
      ["VjV0cozNjGA","Wet paint and blending"],
@@ -103,7 +103,7 @@ const GAMES = [
      ["-LOQj5f-sVU","Turn into… any art style"],
      ["dNfkljsScos","For kids: Simple mode, coloring pages and lessons"],
      ["aS6hwDaekBo","Saving, exporting and backing up"]]},
-   title:"Sketchbloom – Drawing and Painting App for Android Tablets",
+   title:"DrawLoft: Sketch & Paint – Drawing App for Android Tablets",
    genre:["Art & Design","Drawing","Painting"],
    meta:"Draw and paint on your Android tablet with 38 real brushes, stylus pressure, layers, pixel art, animation, coloring pages and kids mode. One price, no ads, no internet needed."},
   {id:"mach-strike", name:"Mach Strike", pkg:"machstrike", status:"later", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],

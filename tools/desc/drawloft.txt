@@ -1,4 +1,4 @@
-Sketchbloom is a drawing and painting studio made for your tablet and stylus. Pencils that feel like pencils, paint that mixes like paint, and simple enough for kids to pick up in seconds.
+DrawLoft is a drawing and painting studio made for your tablet and stylus. Pencils that feel like pencils, paint that mixes like paint, and simple enough for kids to pick up in seconds.
 
 38 REAL BRUSHES
 • Pencils: HB, 6B, mechanical, coloured pencil and charcoal, with paper grain that builds up as you shade
@@ -24,6 +24,13 @@ A REAL ART STUDIO
 • Mirror, radial and kaleidoscope symmetry, plus 1, 2 and 3-point perspective guides
 • Colour disc, sliders, 20 palettes and colour harmony
 • A floating reference picture you can pick colours from
+• Open Photoshop (.psd) files
+• Comic panels and speech bubbles
+• Text you can change later
+• Layer masks and tone curves
+• Import Procreate and Photoshop brushes
+• Print sizes and PDF
+• Save animations as MP4 video
 
 PIXEL ART AND ANIMATION
 • Pixel canvases from 16 × 16 up to 1024 × 1024, with pixel-perfect lines, dither and shading pens
