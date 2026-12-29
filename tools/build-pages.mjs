@@ -88,7 +88,7 @@ const GAMES = [
    title:"Scorebloom – Music Notation and Sheet Music Editor for Android",
    genre:["Music","Sheet music","Notation"],
    meta:"Write sheet music by touch on Android: 52 instruments, band and orchestra templates, dynamics, lyrics, real-instrument playback, printed parts, and MusicXML, MIDI, PDF and WAV export. One price, no ads."},
-  {id:"drawloft", name:"DrawLoft", pkg:"sketchbloom", extra:"<p class=\"beta-note\"><b>DrawLoft used to be called Sketchbloom.</b> It is the same app with a new name, and your drawings stay where they are. Google Play may show the old name until the next update arrives.</p>", yt:"80tzVSS0Ik4", status:"soon", app:true, category:"DesignApplication", price:"2.49",
+  {id:"drawloft", name:"DrawLoft", pkg:"sketchbloom", extra:"<p class=\"beta-note\"><b>DrawLoft used to be called Sketchbloom.</b> Another drawing app with nearly the same name reached Google Play's public store before ours, so we changed our name to avoid mix-ups. It's the same app, and your drawings are safe.</p>", yt:"80tzVSS0Ik4", status:"soon", app:true, category:"DesignApplication", price:"2.49",
    langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","uk","fi","et","lv","lt","sk","sl","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
    links:[["#tutorials","Video tutorials"],["guide.html","User guide"],["terms.html","Terms of use"]],
    tutorials:{list:"PLMJ_u2T2n7Qc", title:"Learn DrawLoft", note:"Fourteen short videos, from your first drawing to saving and sharing it, with on-screen captions for each step.", eps:[
