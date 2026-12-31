@@ -75,6 +75,10 @@ footer ul{columns:2 220px;padding-left:1.1rem;margin:.4rem 0 1rem}
   <p class="sub">Free to play, with one purchase to remove the ads.</p>
   <div class="grid" id="live"></div>
 
+  <h2 data-for="early">Early access: install them now</h2>
+  <p class="sub" data-for="early">Open to everyone on Google Play while I finish them. Want to help them launch? Become a beta tester too.</p>
+  <div class="grid" id="early"></div>
+
   <h2 data-for="soon">Early access, coming in the next few days</h2>
   <p class="sub" data-for="soon">In review at Google Play now. Watch the trailers, and subscribe on YouTube to hear when they're out.</p>
   <div class="grid" id="soon"></div>
@@ -186,7 +190,7 @@ footer ul{columns:2 220px;padding-left:1.1rem;margin:.4rem 0 1rem}
 
 <script>
 // review:true = sent to Google, not approved yet: beta-group button but no install link. Remove it once approved.
-// status: "live" = public on Play, "soon" = early access in review, "later" = still testing, "coming" = not on Play yet (no beta links).
+// status: "live" = public on Play, "early" = public in Early Access (Play button + beta button), "soon" = early access in review, "later" = still testing, "coming" = not on Play yet (no beta links).
 // When a game goes live, change its status to "live". The Play button appears automatically.
 const GAMES = [
   {id:"big-bass-chuck", name:"Big Bass Chuck", pkg:"bigbasschuck", yt:"lF2-GQLeyz8", status:"live", langs:50,
@@ -203,19 +207,19 @@ const GAMES = [
    text:"Hatch an egg, raise a tadpole and grow a very silly 3D frog of your own. Made for kids."},
   {id:"lil-ribbit-2", name:"Lil' Ribbit 2", pkg:"lilribbit2", yt:"hKwjEPnQjnY", status:"live", langs:50,
    text:"A giant 3D frog platformer: 10 worlds, 30 levels and 10 big silly bosses."},
-  {id:"lil-ribbit-2d", name:"Lil' Ribbit 2D", pkg:"lilribbit2d", yt:"fQJMmAGTXGY", status:"later", langs:50,
+  {id:"lil-ribbit-2d", name:"Lil' Ribbit 2D", pkg:"lilribbit2d", yt:"fQJMmAGTXGY", status:"early", langs:50,
    text:"Run, jump and flutter through 15 levels and 5 worlds to rescue the baby Wigglets from Baron Von Bogglesnort."},
   {id:"capital-quest", name:"Capital Quest", pkg:"statesandcapitals", yt:"09aeS_hQgv0", status:"live", langs:50,
    text:"Learn all 50 state capitals on a real map, then take on the world's capitals. Custom quizzes for teachers and parents."},
-  {id:"birdwatch", name:"Songbird Safari", pkg:"birdwatch", yt:"T767CXsbol0", status:"soon", langs:50,
+  {id:"birdwatch", name:"Songbird Safari", pkg:"birdwatch", yt:"T767CXsbol0", status:"early", langs:50,
    text:"Relax in 3D nature, find 100 real bird species from around the world and hear their real songs. Fall asleep to evening birdsong and wake up to a dawn chorus."},
-  {id:"frogeffects", name:"FrogEffects", pkg:"frogeffects", yt:"50kgJY3Cljk", status:"soon", langs:50,
+  {id:"frogeffects", name:"FrogEffects", pkg:"frogeffects", yt:"50kgJY3Cljk", status:"early", langs:50,
    text:"Meet 52 frogs and toads in 3D. Tap to learn facts and hear their real calls, then fall asleep to a night-time frog pond."},
-  {id:"kitchen-catastrophe", name:"Kitchen Catastrophe", pkg:"kitchencatastrophe", yt:"p6combgngYM", status:"later", langs:50,
+  {id:"kitchen-catastrophe", name:"Kitchen Catastrophe", pkg:"kitchencatastrophe", yt:"p6combgngYM", status:"early", langs:50,
    text:"Cook 20 real recipes, then fight the food. A 3D kitchen adventure for young chefs."},
-  {id:"petalwing", name:"Petalwing: My Butterfly Garden", pkg:"petalwing", yt:"hTV5OB6ZlBM", status:"soon", langs:50,
+  {id:"petalwing", name:"Petalwing: My Butterfly Garden", pkg:"petalwing", yt:"hTV5OB6ZlBM", status:"early", langs:50,
    text:"Raise a real butterfly from a tiny egg: feed your caterpillar, guard its chrysalis, then fly. 8 species and 6 mini-games."},
-  {id:"prism-wings", name:"Prism Wings", pkg:"prismwings", yt:"hGLbEV_9uNg", status:"soon", langs:50,
+  {id:"prism-wings", name:"Prism Wings", pkg:"prismwings", yt:"hGLbEV_9uNg", status:"early", langs:50,
    text:"A magical butterfly rail shooter: fly 10 realms, cast spells in your butterfly's own colours and beat 10 bosses."},
   {id:"datewake", name:"DateWake", pkg:"datewake", yt:"VHJtuRPDDC8", status:"later", langs:16,
    text:"Alarms for the exact dates you choose, with your calendar and a big clock. No ads."},
@@ -225,47 +229,47 @@ const GAMES = [
    text:"Draw and paint with 38 real brushes, layers, pixel art and animation, plus a simple kids mode and coloring pages. One price, no ads."},
   {id:"mach-strike", name:"Mach Strike", pkg:"machstrike", yt:"XTcOXBTHt08", status:"later", langs:50,
    text:"3D jet combat with 140+ real fighters, bombers and drones. Dogfight any air force and fly two campaigns."},
-  {id:"element-quest", name:"Element Quest", pkg:"elementquest", yt:"iMkUx6Yh_Vk", status:"later", langs:50,
+  {id:"element-quest", name:"Element Quest", pkg:"elementquest", yt:"iMkUx6Yh_Vk", status:"early", langs:50,
    text:"Learn the periodic table one step at a time: symbols, names, families, and build your own atoms."},
-  {id:"formula-quest", name:"Formula Quest", pkg:"formulaquest", yt:"DQ8O64IkThc", status:"soon", langs:50,
+  {id:"formula-quest", name:"Formula Quest", pkg:"formulaquest", yt:"DQ8O64IkThc", status:"early", langs:50,
    text:"Balance equations, build compounds and learn formulas and pH, one step at a time."},
-  {id:"body-quest", name:"Body Quest", pkg:"bodyquest", yt:"kQdASx9Kgfc", status:"soon", langs:50,
+  {id:"body-quest", name:"Body Quest", pkg:"bodyquest", yt:"kQdASx9Kgfc", status:"early", langs:50,
    text:"Explore a 3D human body and learn the bones, organs, muscles and body systems."},
-  {id:"orbit-quest", name:"Orbit Quest", pkg:"orbitquest", yt:"js23uRTZwJE", status:"later", langs:50,
+  {id:"orbit-quest", name:"Orbit Quest", pkg:"orbitquest", yt:"js23uRTZwJE", status:"early", langs:50,
    text:"Fly through a 3D solar system and learn the planets, their moons and the dwarf planets."},
-  {id:"note-quest", name:"Note Quest", pkg:"notequest", yt:"17cywMU-11k", status:"soon", langs:50,
+  {id:"note-quest", name:"Note Quest", pkg:"notequest", yt:"17cywMU-11k", status:"early", langs:50,
    text:"Learn to read music: treble and bass clef notes, rhythms and symbols, with a game of Note Rush."},
-  {id:"clock-coin", name:"Clock & Coin Quest", pkg:"clockcoin", yt:"Hl0NF5yAcUU", status:"later", langs:23,
+  {id:"clock-coin", name:"Clock & Coin Quest", pkg:"clockcoin", yt:"Hl0NF5yAcUU", status:"early", langs:23,
    text:"Learn to tell time and count money with real clocks and coins: dollars, euros, pounds, pesos and more."},
   {id:"times-quest", name:"Times Table Quest", pkg:"timesquest", yt:"nObLc8MQn_I", status:"soon", langs:50,
    text:"Beat monsters with your times tables! Plus division, skip counting, Roman numerals and fractions."},
-  {id:"spelling-quest", name:"Spelling Quest", pkg:"spellingquest", yt:"YDxxuSoBavQ", status:"soon",
+  {id:"spelling-quest", name:"Spelling Quest", pkg:"spellingquest", yt:"YDxxuSoBavQ", status:"early",
    text:"Practice this week's spelling list: hear each word, then spell it. Share lists with a code."},
-  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"soon", langs:19,
+  {id:"liberty-quest", name:"Liberty Quest", pkg:"libertyquest", yt:"QHLwA7gt8Z4", status:"early", langs:19,
    text:"Learn the presidents in order, the 13 colonies, the Bill of Rights, the founding documents and more."},
-  {id:"iron-vesper", name:"Iron Vesper", pkg:"ironvesper", yt:"PXEtqt5OC74", status:"soon",
+  {id:"iron-vesper", name:"Iron Vesper", pkg:"ironvesper", yt:"PXEtqt5OC74", status:"early",
    text:"Fly a winged war robot whose back weapons track and shoot by themselves. 20 missions against tanks, warships and 10 giant bosses."},
-  {id:"dino-quest", name:"Dino Quest", pkg:"dinoquest", yt:"ETUUJgSDyB4", status:"soon",
+  {id:"dino-quest", name:"Dino Quest", pkg:"dinoquest", yt:"ETUUJgSDyB4", status:"early",
    text:"Meet 92 dinosaurs and prehistoric animals: dig up fossils, put them on a timeline and see how big they really were."},
-  {id:"fraction-quest", name:"Fraction Quest", pkg:"fractionquest", yt:"o8BZ0U_snmw", status:"soon",
+  {id:"fraction-quest", name:"Fraction Quest", pkg:"fractionquest", yt:"o8BZ0U_snmw", status:"early",
    text:"Learn fractions one slice at a time: shade pies, find them on number lines, then add, multiply and divide them."},
-  {id:"addsub-quest", name:"Add & Subtract Quest", pkg:"addsubquest", yt:"4hllohy9pCI", status:"soon",
+  {id:"addsub-quest", name:"Add & Subtract Quest", pkg:"addsubquest", yt:"4hllohy9pCI", status:"early",
    text:"Plus, minus and everything in between: ten frames, make 10, number line hops, then carrying and borrowing with big numbers."},
   {id:"animal-quest", name:"Animal Quest", pkg:"animalquest", yt:"ai61cgZKQGw", status:"soon",
    text:"Meet 88 animals: who lives where, what their babies are called, who eats who, and a game of hide and seek in the leaves."},
-  {id:"timeline-quest", name:"Timeline Quest", pkg:"timelinequest", yt:"ama6aqqCdE4", status:"soon",
+  {id:"timeline-quest", name:"Timeline Quest", pkg:"timelinequest", yt:"ama6aqqCdE4", status:"early",
    text:"Which came first? Put 119 moments in history in order, from the first farms to helicopters on Mars, and build your own timeline."},
-  {id:"earth-quest", name:"Earth Quest", pkg:"earthquest", yt:"4vgE1aTv2l8", status:"soon",
+  {id:"earth-quest", name:"Earth Quest", pkg:"earthquest", yt:"4vgE1aTv2l8", status:"early",
    text:"Rocks, minerals, clouds, storms, landforms and volcanoes: name them, find the parts and put nature in order."},
   {id:"mythology-quest", name:"Mythology Quest", pkg:"mythologyquest", yt:"PUxmlLr4HRM", status:"soon",
    text:"Meet 69 gods, heroes and monsters of Greece, Rome, the Norse lands and Egypt, with riddles, match-ups and famous stories."},
-  {id:"subnet-quest", name:"Subnet Quest", pkg:"subnetquest", yt:"dfuP1ILQZjE", status:"soon",
+  {id:"subnet-quest", name:"Subnet Quest", pkg:"subnetquest", yt:"dfuP1ILQZjE", status:"early",
    text:"Learn IPv4 subnetting step by step: masks, hosts, ranges and gateways, with worked answers and a subnet calculator."},
-  {id:"port-quest", name:"Port Quest", pkg:"portquest", yt:"vw9xt8nYxjk", status:"soon",
+  {id:"port-quest", name:"Port Quest", pkg:"portquest", yt:"vw9xt8nYxjk", status:"early",
    text:"Which door is 443? Learn 72 common TCP and UDP ports with riddles, match-ups, typing drills and firewall problems."},
-  {id:"quantum-quest", name:"Quantum Quest", pkg:"quantumquest", yt:"MDGAzugdMlU", status:"soon",
+  {id:"quantum-quest", name:"Quantum Quest", pkg:"quantumquest", yt:"MDGAzugdMlU", status:"early",
    text:"Physics one step at a time: forces, light, simple machines, Newton, electricity, relativity and the quantum world."},
-  {id:"sign-quest", name:"Sign Quest", pkg:"signquest", yt:"YNTRxn_5qb8", status:"soon",
+  {id:"sign-quest", name:"Sign Quest", pkg:"signquest", yt:"YNTRxn_5qb8", status:"early",
    text:"Learn the ASL alphabet with clear hand drawings, read and spell words with your hands, and pick up numbers and 51 first signs."},
   {id:"measure-quest", name:"Measure Quest", pkg:"measurequest", yt:"8vGDHnd0JK0", status:"soon", review:true,
    text:"Read rulers, scales, thermometers and jugs, convert metric and US units, and make a really good guess."},
@@ -282,7 +286,7 @@ const BETA_ICON='<svg viewBox="0 0 24 24"><path d="M9 2h6v2h-1v5.2l5.6 9.7A2 2 0
 const betaHref=g=>"mailto:SpaqiGames@gmail.com?subject="+encodeURIComponent("Beta tester: "+g.name)+"&body="+encodeURIComponent("Hi SpaqiGames,\n\nI'd like to beta test "+g.name+".\n\nThe Google account email I use on the Play Store (needed to add me as a tester):\n\nMy device (phone/tablet model, optional):\n\nThanks!");
 const GROUP="https://groups.google.com/g/spaqigames"; // the beta testers' Google Group: joining it is what lets Play's closed tests accept them (all beta games)
 const testHref=g=>"https://play.google.com/apps/testing/com.spaqigames."+g.pkg; // Play closed-test opt-in: works once the tester's Google account is on the list
-const tags={live:["Out now","live"],soon:["Early access soon",""],later:["Coming later",""],coming:["Coming soon",""]};
+const tags={live:["Out now","live"],early:["Early access","live"],soon:["Early access soon",""],later:["Coming later",""],coming:["Coming soon",""]};
 for (const g of GAMES) {
   const el=document.createElement("article"); el.className="card"; el.id=g.id;
   const video = g.yt
@@ -291,11 +295,12 @@ for (const g of GAMES) {
   const play = g.status==="coming" ? ""
     : g.status==="live"
     ? `<a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.spaqigames.${g.pkg}" target="_blank" rel="noopener">${PLAY_ICON}Get it on Google Play</a>`
-    : `<a class="btn btn-beta" href="${GROUP}" target="_blank" rel="noopener">${BETA_ICON}Become a beta tester</a>`;
+    : (g.status==="early" ? `<a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.spaqigames.${g.pkg}" target="_blank" rel="noopener">${PLAY_ICON}Get it on Google Play</a>` : "")
+    + `<a class="btn btn-beta" href="${GROUP}" target="_blank" rel="noopener">${BETA_ICON}Become a beta tester</a>`;
   el.innerHTML = `${video}<div class="body"><div class="head"><img src="img/${g.id}.png" alt=""><div><h3><a href="${g.id}/">${esc(g.name)}</a></h3><span class="tag ${tags[g.status][1]}">${tags[g.status][0]}</span>${g.langs ? `<span class="tag lang">🌍 ${typeof g.langs === "number" ? g.langs + " languages" : g.langs}</span>` : ""}</div></div><p>${esc(g.text)}</p><div class="acts">${play}<a class="muted" href="${g.id}/">More about ${esc(g.name)} →</a></div>${g.status==="live"||g.status==="coming" ? "" : g.review ? `<p class="beta-link">In review at Google Play. Join the beta group now, and the install link will be here once it's approved.</p>` : `<p class="beta-link">Joined the beta group? <a href="${testHref(g)}" target="_blank" rel="noopener">Install the beta →</a></p>`}</div>`;
   document.getElementById(g.status).appendChild(el);
 }
-for (const id of ["soon","later","coming"]) if (!document.getElementById(id).children.length)
+for (const id of ["early","soon","later","coming"]) if (!document.getElementById(id).children.length)
   document.querySelectorAll(`#${id},[data-for="${id}"]`).forEach(e=>e.hidden=true);
 document.addEventListener("click",e=>{
   const b=e.target.closest(".vid[data-yt]"); if(!b) return;
