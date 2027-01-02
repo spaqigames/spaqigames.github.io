@@ -217,7 +217,12 @@ const GAMES = [
   {id:"typing-quest", name:"Typing Quest", pkg:"typingquest", yt:"xT0vGm8gduA", ytDate:"2026-12-29", status:"coming", app:false,
    title:"Typing Quest – Learn Touch Typing with Lessons and Games on Android",
    genre:["Educational", "Word", "Kids"],
-   meta:"Learn to type two keys at a time, catch falling words and watch your speed grow. Android."},];
+   meta:"Learn to type two keys at a time, catch falling words and watch your speed grow. Android."},
+  {id:"butterfly-safari", name:"Butterfly Safari", pkg:"butterflysafari", status:"coming", app:false, langs:["en","es","pt","fr","de","it","nl","pl","hr","sq","el","tr","ru","id","fil","vi","th","hi","ar","he","ja","ko","zh-CN","zh-TW","fi","et","lv","lt","sk","sl","uk","ur","bn","ms","sv","da","nb","ro","cs","hu","fa","sw","ig","ml","ta","rw","rn","mg","ceb","ca"],
+   title:"Butterfly Safari – Relaxing 3D Butterfly Watching Game and Field Guide",
+   genre:["Simulation","Educational","Nature"],
+   meta:"A calm 3D butterfly game for Android: 72 real butterflies and moths, every caterpillar and chrysalis, eight places from a flower garden to a Japanese garden, a 3D field guide, sleep sounds and a nature alarm."},
+];
 
 // The languages translated games play in (same list as i18n.js in each game). [BCP-47 code, English name, own name]
 // langs: true = all of LANGS; an array of codes = only those (e.g. ["en","es"]).
@@ -241,7 +246,7 @@ function descHtml(txt) {
     if (line.startsWith("•")) { (list ??= []).push(`<li>${esc(line.slice(1).trim())}</li>`); continue; }
     flush();
     if (/^[A-Z0-9 ,'&!./-]+$/.test(line) && /[A-Z]{3}/.test(line)) {
-      const t = line.toLowerCase().replace(/^./, c => c.toUpperCase()).replace(/\bus\b/g,"US");
+      const t = line.toLowerCase().replace(/^./, c => c.toUpperCase()).replace(/\bus\b/g,"US").replace(/\b3d\b/gi,"3D");
       out.push(`<h2>${esc(t)}</h2>`);
     } else out.push(`<p>${esc(line)}</p>`);
   }
